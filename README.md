@@ -110,7 +110,7 @@ python -m survey.search openalex
 | `coding/papers.csv` | Paper ID, BibTeX Key, Short Name and Key Idea |
 | `coding/technique_groups.csv` | Technique Group of Every Screened Paper and Whether It States a Numeric Tolerance (TOL) |
 | `coding/mechanistic_codes.csv` | Method, Use and Location of the 62 Papers With Mechanistic Evidence |
-| `coding/lessons_threshold5.csv` | Whether Each of the 84 Papers Scoring 5 Supports (S), Contradicts (C) or Does Not Address (N) Each of the Four Cross-Lens Lessons of Section 5 (Compression, Scale, Surface Form, Evaluator), With the Evidence for Each Code |
+| `coding/lessons_threshold5.csv` | Whether Each of the 84 Papers Scoring 5 Supports (S), Contradicts (C) or Does Not Address (N) Each of the Four Cross-Lens Lessons of Section 5 (Compression, Scale, Surface Form, Evaluator, Where the Paper Calls Surface Form Wording), With the Evidence for Each Code |
 | `coding/number_check.csv` | Independent Check of the 278 Numbers and Facts Section 5 Attributes to 54 Papers, Against Their Anthology PDFs, With the Correction Made for Each (Section 3.3) |
 | `coding/author_overlap_ids.txt` | Papers Co-Authored by Authors of the Review (Flagged With † in the Paper) |
 | `recall/gold_set.json` | 90 Papers Sampled With Seed 20261215 From the 1,692-Paper Frame, With Relevance and Query Outcome |
