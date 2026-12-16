@@ -28,6 +28,7 @@ data/
 ├── coding/                # Codebooks, Abstract Codes, Full-Text Codes, Second-Pass Codes, Paper Keys
 ├── recall/                # Gold Set (90 Papers), Codes of the Missed Relevant Papers and of the ICLR Sample
 ├── human_check/           # Blank Templates for an Independent Human Re-Check
+├── screened_papers.csv    # All 261 Screened Papers: Title, Venue, Lens, Technique Group, Quality Score, Selected, URL
 └── prisma_2020_checklist.csv
 results/                   # Written by the Scripts (Git-Ignored)
 requirements.txt
@@ -96,6 +97,7 @@ python -m survey.search s2 "Computer Speech & Language" 2025-2026
 
 | File | Content |
 |---|---|
+| `screened_papers.csv` | All 261 Screened Papers: ID, BibTeX Key, Title, Venue, Year, Lens, Technique Group, Quality Score (Q1–Q7), Selected, States a Tolerance, Anthology ID and URL. Rebuilt by `python -m survey.supplement`, and the tests check it matches |
 | `screening/records.csv` | All 457 Identified Records: Bibliographic Data, Abstract, Stage 1–3 Decisions and Reasons, Lenses, Verifier of Each Decision |
 | `screening/stage3_fulltext_checks.csv` | The 27 Uncertain Records With Both Screeners' Full-Text Decisions |
 | `screening/search_log.csv`, `screening/venues.csv` | Search Date, Sources, Query, Stage Rules, the 20 Venues |

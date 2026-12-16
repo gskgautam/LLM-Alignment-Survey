@@ -5,6 +5,7 @@ The technique groups and the tolerance code (TOL = the paper states a numeric to
 threshold or target ASR, before reading a result as aligned) are in data/coding/technique_groups.csv.
 
 Run: python -m survey.supplement   ->  results/screened_papers.csv, results/landscape.json
+A released copy of the table is data/screened_papers.csv; tests/test_paper_numbers.py checks it matches.
 """
 import collections
 import csv
@@ -23,7 +24,8 @@ def main():
         q, r = qa[i], rec[i]
         rows.append(dict(id=i, bibkey=q['bibkey'], title=r['Title'], venue=r['Venue'], year=r['Year/Date'][:4],
                          lens=lens, technique_group=group, qa_score=q['score'], selected=int(q['selected']),
-                         states_tolerance=int(tol == 'Y'), anthology_id=r['Identifier']))
+                         states_tolerance=int(tol == 'Y'), anthology_id=r['Identifier'],
+                         url='https://aclanthology.org/' + r['Identifier'] + '/'))
     with open(out('screened_papers.csv'), 'w', newline='', encoding='utf-8') as f:
         w = csv.DictWriter(f, fieldnames=list(rows[0]))
         w.writeheader()

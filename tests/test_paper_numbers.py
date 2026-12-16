@@ -86,6 +86,11 @@ def test_supplement():
     t5 = land['threshold5_lessons']
     assert t5['papers'] == 84 and t5['evaluator'] == {'S': 14, 'C': 9, 'N': 61}
     assert land['groups']['Preferences']['Preference-Optimization Objectives (DPO Variants)'] == {'screened': 19, 'selected': 0}
+    import csv
+    from survey.common import data
+    with open(data('screened_papers.csv'), encoding='utf-8') as f:
+        released = list(csv.DictReader(f))
+    assert released == [{k: str(v) for k, v in r.items()} for r in rows], 'data/screened_papers.csv is out of date'
 
 
 def test_recall_weighted():
