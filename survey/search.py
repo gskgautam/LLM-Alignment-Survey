@@ -2,8 +2,8 @@
 
   python -m survey.search                 # rerun on the shipped snapshot (17 Nov 2026) -> 457 records
   python -m survey.search --bib FILE      # rerun on a fresh anthology+abstracts.bib.gz download
-  python -m survey.search s2 VENUE YEAR   # Semantic Scholar bulk search for the five venues the
-                                          # Anthology does not index (no record passed the query)
+  python -m survey.search openalex        # every 2025-2026 paper of the five venues the Anthology
+                                          # does not index, through OpenAlex (none passes the query)
 
 Writes results/search.json and results/search_hits.csv.
 """
@@ -83,28 +83,31 @@ def snapshot():
         return json.load(f)
 
 
-def s2_bulk(venue, year, query='alignment | aligning | misalignment | misaligned'):
-    """Semantic Scholar bulk search with a venue filter (needs internet)."""
-    hits, token = [], None
-    while True:
-        p = dict(query=query, venue=venue, year=year, fields='title,abstract,venue,year,externalIds')
-        if token:
-            p['token'] = token
-        url = 'https://api.semanticscholar.org/graph/v1/paper/search/bulk?' + urllib.parse.urlencode(p)
-        for t in range(40):
-            try:
-                req = urllib.request.Request(url, headers={'User-Agent': 'academic-survey-script'})
-                d = json.load(urllib.request.urlopen(req, timeout=60))
-                break
-            except Exception:
-                time.sleep(min(60, 10 * (t + 1)))
-        else:
-            raise SystemExit('failed: ' + url)
-        hits += d.get('data', [])
-        token = d.get('token')
-        if not token:
-            return hits
-        time.sleep(2)
+# The five top-20 venues outside the ACL Anthology, as OpenAlex sources (Natural Language Engineering
+# was renamed Natural Language Processing in 2025, so both are listed).
+OPENALEX_SOURCES = {'Computer Speech & Language': 'S91252481', 'IEEE SLT': 'S4363605953',
+                    'ACM TALLIP': 'S4306421405', 'Language Resources and Evaluation': 'S4306424877',
+                    'Natural Language Engineering': 'S18088403', 'Natural Language Processing (CUP)': 'S4404676627'}
+
+
+def openalex_venue(source, start='2025-01-01', end='2026-11-17'):
+    """Every work of one OpenAlex source in the window, with title and abstract (needs internet)."""
+    works, page = [], 1
+    while page:
+        p = dict(filter=f'primary_location.source.id:{source},from_publication_date:{start},to_publication_date:{end}',
+                 select='id,doi,title,abstract_inverted_index,publication_date', page=page)
+        p['per-page'] = 200
+        url = 'https://api.openalex.org/works?' + urllib.parse.urlencode(p)
+        req = urllib.request.Request(url, headers={'User-Agent': 'academic-survey-script'})
+        d = json.load(urllib.request.urlopen(req, timeout=60))
+        for w in d['results']:
+            inv = w.get('abstract_inverted_index') or {}
+            pos = sorted((i, tok) for tok, ix in inv.items() for i in ix)
+            works.append(dict(title=w.get('title') or '', abstract=' '.join(tok for _, tok in pos),
+                              doi=w.get('doi'), date=w.get('publication_date')))
+        page = page + 1 if len(d['results']) == 200 else None
+        time.sleep(0.2)
+    return works
 
 
 def main(entries):
@@ -129,13 +132,18 @@ def main(entries):
 
 
 if __name__ == '__main__':
-    if len(sys.argv) > 1 and sys.argv[1] == 's2':
-        venue, year = sys.argv[2], sys.argv[3]
-        H = s2_bulk(venue, year)
-        keep = [h for h in H if q_title(dict(title=h.get('title') or '', abstract=h.get('abstract') or ''))]
-        print(f'{venue} {year}: {len(H)} results, {len(keep)} pass the title query')
-        for h in keep:
-            print('  ', h.get('title'))
+    if len(sys.argv) > 1 and sys.argv[1] == 'openalex':
+        # Full listing of the five non-Anthology venues, filtered with the same title query
+        total = []
+        for name, src in OPENALEX_SOURCES.items():
+            W = openalex_venue(src)
+            keep = [w for w in W if q_title(w)]
+            align = [w for w in W if re.search(ALIGN, w['title'].lower())]
+            print(f'{name}: {len(W)} works, {len(align)} with align/misalign in the title, {len(keep)} pass the title query')
+            for w in align:
+                print('   ', 'PASS' if w in keep else 'fail', '|', w['title'][:110])
+            total += keep
+        print('total passing:', len(total))
         sys.exit()
     ap = argparse.ArgumentParser()
     ap.add_argument('--bib', help='path to anthology+abstracts.bib.gz (default: shipped snapshot)')
