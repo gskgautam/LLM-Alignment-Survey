@@ -63,7 +63,7 @@ SPLITS = r'(helpful|harmless)(-?base|-?online|-?rejection)?|red-?team(ing)?|test
 def normalize(name):
     """Merge spelling, version and split variants of one dataset name (Section 6.4)."""
     s = name.lower()
-    new = bool(re.search(r'\((new|ours|introduced|proposed)', s))
+    new = bool(re.search(r'\((new|ours|introduced|proposed|authors|constructed)', s) or re.match(r'\s*own\b', s))
     s = re.sub(r'\(.*?(\)|$)', ' ', s)                       # drop parentheticals, closed or not
     s = re.sub(r'\b(' + SPLITS + r')\b', ' ', s)              # drop split names
     s = re.sub(r'[\s-]*(v\d+(\.\d+)*|\d+\.\d+|2)\s*$', '', s.strip())  # drop version suffixes

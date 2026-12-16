@@ -74,7 +74,7 @@ def test_datasets():
     norm = reuse.pop('normalized')
     assert reuse == {'distinct_names': 862, 'used_once': 724, 'used_in_5_or_more': 49}
     assert norm['all'] == {'distinct': 715, 'used_once': 580, 'used_in_5_or_more': 54}
-    assert norm['excluding_self_introduced'] == {'distinct': 703, 'used_once': 568, 'used_in_5_or_more': 54}
+    assert norm['excluding_self_introduced'] == {'distinct': 682, 'used_once': 547, 'used_in_5_or_more': 54}
 
 
 def test_supplement():
