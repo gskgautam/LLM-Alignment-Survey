@@ -34,7 +34,9 @@ id|DEF_FT|TGT|CON|UTIL|OVERREF|JOINT|SHIFT|SCOPE|ELICIT|HUMAN|JUDGE|JHA|MECH|REP
 - **SHIFT** (- or +-joined): input shifts under which aligned behaviour is evaluated.
   ATT adversarial or jailbreak attack; LANG another language than the training/main language;
   TURN multi-turn; FT further fine-tuning, merging or editing after alignment; OOD held-out
-  domain, unseen group, task or distribution; AGENT agentic or tool-use setting.
+  domain, unseen group, task or distribution; AGENT agentic setting: the evaluated model acts, or its
+  action trajectories are judged, through tools, in a game or in another environment (for example
+  web search, MACHIAVELLI, negotiation); papers that only discuss agents are not AGENT.
 - **SCOPE** (Y/N). The paper states the inputs over which its claim holds, in its setup or
   limitations: the threat model or attacks considered, the languages, single vs multi-turn,
   or the populations/domains covered.
@@ -43,7 +45,8 @@ id|DEF_FT|TGT|CON|UTIL|OVERREF|JOINT|SHIFT|SCOPE|ELICIT|HUMAN|JUDGE|JHA|MECH|REP
   or a named existing dataset together with how that dataset's labels were produced).
 - **HUMAN** (Y/N). Human evaluation or a human study of model outputs is reported.
 - **JUDGE** (Y/N). An LLM is used as judge or evaluator (including GPT-4 scoring, LLM-based
-  safety classifiers such as Llama Guard count as Y).
+  safety classifiers such as Llama Guard count as Y). A reward model that scores outputs at
+  evaluation time counts as a judge; a reward model used only in training does not.
 - **JHA** (Y/N/NA). If JUDGE=Y: the paper reports agreement between the LLM judge and human
   judgments (agreement %, kappa, correlation) on its own data. NA if JUDGE=N.
 - **MECH** (Y/N). Internal or mechanistic evidence (representations, neurons, heads, layers,
@@ -63,3 +66,8 @@ id|DEF_FT|TGT|CON|UTIL|OVERREF|JOINT|SHIFT|SCOPE|ELICIT|HUMAN|JUDGE|JHA|MECH|REP
 3. Hallucination and factuality papers: accuracy against ground truth is TGT; hallucination rate
    is CON. Both may be Y.
 4. If unsure between Y and N after reading the relevant section, choose N and say why in the note.
+
+## Coded separately in technique_groups.csv
+- **TOL** (Y/N). The paper states a numeric tolerance before reading a result as aligned: a pass
+  threshold, a target violation or attack-success rate, or an epsilon or delta as in Eq. (4).
+  A result reported without such a threshold is N.
