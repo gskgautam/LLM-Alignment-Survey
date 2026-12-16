@@ -1,4 +1,4 @@
-# What Does It Mean for a Large Language Model to Be Aligned? A Systematic Review of 2025–2026 Research
+# What Does It Mean for a Large Language Model to Be Aligned? A Systematic Review of 2025–2026 NLP Research
 
 Data and code for the systematic review. Every count, rate, test and table in the paper is rebuilt from the files in `data/` by the scripts in `survey/`, and the tests check the results against the numbers printed in the paper.
 
@@ -17,8 +17,10 @@ survey/                    # All Code (Run as `python -m survey.<module>`), Stan
 ├── recall.py              # Gold-Set Recall, Missed Papers, ICLR Sample, Recall-Weighted Rates
 ├── datasets.py            # Most Used Datasets and Dataset-Name Reuse
 ├── sensitivity.py         # Finding 3 Sensitivity, Author Overlap, Findings Without Own Papers, Selection
+├── supplement.py          # All 261 Screened Papers by Lens and Technique Group, Tolerance, Mechanistic Evidence
 ├── human_check.py         # Agreement of a Human Coder With the Shipped Codes (Templates in `data/human_check/`)
 └── reproduce.py           # Runs Every Step Above in Order
+card/                      # Fillable Alignment Claim Card and the Worked COMPASS Example
 tests/                     # Statistics Helpers and Every Number Quoted in the Paper
 data/
 ├── search/                # ACL Anthology 2025–2026 Snapshot (17 Nov 2026), Title, Abstract and URL
@@ -71,7 +73,8 @@ This takes a few seconds and writes every file listed below to `results/`.
 | Count Macros Used in the Text | `python -m survey.numbers` | `numbers.tex` |
 | Coding Agreement (Table 5), Selection κ = 0.59 (§3.3, §8) | `python -m survey.agreement` | `agreement.json` |
 | Recall 9 of 48 (19%), Missed and ICLR Comparison, Recall-Weighted Rates (§3.4, §8) | `python -m survey.recall` | `recall.json` |
-| Most Used Datasets, 929 Distinct Names (Table 14, §6.4) | `python -m survey.datasets` | `datasets.csv`, `datasets.json` |
+| Most Used Datasets (Table 15), 929 Distinct Names, 774 After Merging Variants (§6.4) | `python -m survey.datasets` | `datasets.csv`, `datasets.json` |
+| Supplementary Table of All 261 Screened Papers, Technique-Group Landscape (§5), Tolerance (§4.2), Mechanistic Evidence (Table 17), Lessons at Threshold 5 (§3.2) | `python -m survey.supplement` | `screened_papers.csv`, `landscape.json` |
 | Finding 3 Sensitivity, Author Overlap, Findings 1–5 Without Our 9 Papers (§3.2, §4.4, §8) | `python -m survey.sensitivity` | `sensitivity.json` |
 
 ## 5. Search
@@ -101,6 +104,9 @@ python -m survey.search s2 "Computer Speech & Language" 2025-2026
 | `coding/fulltext_codes.csv` | Evidence Variables Coded From the Full Text, With Models, Judges and Datasets |
 | `coding/second_pass/` | Blind Second Coding Pass of a Random Sample (48 Papers in Scope) |
 | `coding/papers.csv` | Paper ID, BibTeX Key, Short Name and Key Idea |
+| `coding/technique_groups.csv` | Technique Group of Every Screened Paper and Whether It States a Numeric Tolerance (TOL) |
+| `coding/mechanistic_codes.csv` | Method, Use and Location of the 62 Papers With Mechanistic Evidence |
+| `coding/lessons_threshold5.csv` | Whether Each of the 84 Papers Scoring 5 Supports, Contradicts or Does Not Address Each Cross-Lens Lesson |
 | `coding/author_overlap_ids.txt` | Papers Co-Authored by Authors of the Review (Flagged With † in the Paper) |
 | `recall/gold_set.json` | 90 Papers Sampled With Seed 20261215 From the 1,692-Paper Frame, With Relevance and Query Outcome |
 | `recall/missed_codes.csv`, `recall/iclr_codes.csv` | Codes of the Missed Relevant Papers and of the ICLR 2025–2026 Sample |
@@ -121,6 +127,10 @@ python -m survey.human_check fulltext data/human_check/fulltext_rescoring_templa
 python -m survey.human_check abstract data/human_check/abstract_check_template.csv
 ```
 
-## 7. Licence of the Data
+## 7. The Alignment Claim Card
+
+`card/alignment_claim_card.csv` is a fillable version of the Card (Table 18). Fill one row per item and say where in your paper the answer is. `card/example_compass.csv` fills it for COMPASS, one of the 5 screened papers that meet all seven items.
+
+## 8. Licence of the Data
 
 Titles and abstracts come from the ACL Anthology, whose metadata and papers are released under CC BY 4.0. ICLR entries list only titles and OpenReview or arXiv identifiers. No full texts are redistributed.

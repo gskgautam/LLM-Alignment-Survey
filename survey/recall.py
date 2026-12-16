@@ -70,7 +70,10 @@ def main():
                     target_other_half=mix(S['target_other_half']['k'] / S['target_other_half']['n'],
                                           M['target_other_half']['k'] / M['target_other_half']['n']),
                     judge_validated=mix(S['judge_validated']['k'] / S['judge_validated']['n'],
-                                        M['judge_validated']['k'] / M['judge_validated']['n']))
+                                        M['judge_validated']['k'] / M['judge_validated']['n']),
+                    complete=mix(S['complete']['k'] / S['complete']['n'],
+                                 M['complete']['k'] / M['complete']['n']),
+                    joint=mix(S['joint'] / S['n'], M['joint'] / M['n']))
     return dict(gold=g, screened=S, missed=M, iclr=I, recall_weighted=weighted)
 
 

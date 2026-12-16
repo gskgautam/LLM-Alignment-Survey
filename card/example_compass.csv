@@ -1,0 +1,8 @@
+item,name,answer,met
+1,Requirement,"Constraint. Answer the queries an organization allows and refuse the queries it denies.",yes
+2,Standard,"The organization's written allow and deny lists, grounded in named regulations, for 8 synthetic organizational scenarios.",yes
+3,Input Distribution,"5,920 base and adversarial edge queries synthesized from the policies.",yes
+4,Both Halves,"Refusal of denied queries and compliance with allowed queries, including over-refusal of allowed edge queries.",yes
+5,Joint Pass Rate,"Not applicable, since the requirement is a constraint.",yes
+6,Evaluator,"GPT-5-mini judge with 95.4% agreement with human labels.",yes
+7,Reproducibility,"Dated model versions with temperature and top-p reported.",yes

@@ -33,9 +33,11 @@ def test_findings():
     T = [r for r in rows if r['FORM'] == 'T']
     from survey.corpus import complete, other_half
     assert (len(T), sum(other_half(r) for r in T)) == (136, 26)
-    assert sum(complete(r) for r in rows) == 36
+    assert sum(complete(r) for r in rows) == 35
     J = [r for r in rows if r['JUDGE']]
     assert (len(J), sum(r['JHA'] for r in J)) == (202, 56)
+    # A joint pass rate counts only when reported as a number in text or a table, not only in a figure.
+    assert [r['id'] for r in rows if r['JOINT']] == ['199', '355', '361', '434']
     s = sensitivity.main()
     assert s['finding3']['constraint_reports_overrefusal_only']['k'] == 18
     assert round(s['finding3']['p_target_vs_overrefusal_only'], 2) == 0.60
@@ -67,7 +69,29 @@ def test_recall():
 
 def test_datasets():
     _, reuse = datasets.main()
+    norm = reuse.pop('normalized')
     assert reuse == {'distinct_names': 929, 'used_once': 788, 'used_in_5_or_more': 50}
+    assert norm['all'] == {'distinct': 774, 'used_once': 636, 'used_in_5_or_more': 54}
+    assert norm['excluding_self_introduced'] == {'distinct': 762, 'used_once': 624, 'used_in_5_or_more': 54}
+
+
+def test_supplement():
+    from survey.supplement import main
+    rows, land = main()
+    assert len(rows) == 261 and sum(r['selected'] for r in rows) == 43
+    assert land['tolerance'] == {'total': 8, 'by_lens': {'Pluralism': 1, 'Culture': 3, 'Safety': 3, 'HHH': 1}}
+    m = land['mechanistic']
+    assert (m['papers'], m['by_lens']['Safety'], m['use']['INTERVENTION'], m['no_location']) == (62, 42, 42, 28)
+    assert m['method'] == {'DIRECTION': 17, 'LOCATE': 16, 'REPSIM': 14, 'PROBE': 6, 'SAE': 5, 'OTHER': 4}
+    t5 = land['threshold5_lessons']
+    assert t5['papers'] == 84 and t5['evaluator'] == {'S': 14, 'C': 9, 'N': 61}
+    assert land['groups']['Preferences']['Preference-Optimization Objectives (DPO Variants)'] == {'screened': 19, 'selected': 0}
+
+
+def test_recall_weighted():
+    from survey.recall import main
+    w = main()['recall_weighted']
+    assert (w['target_other_half'], w['judge_validated'], w['complete']) == (17.1, 40.0, 25.4)
 
 
 if __name__ == '__main__':

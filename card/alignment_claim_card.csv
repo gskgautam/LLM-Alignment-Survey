@@ -1,0 +1,8 @@
+item,name,what_the_paper_states,your_answer,where_in_paper
+1,Requirement,"The form (target, constraint or joint), and what aligned means in words",,
+2,Standard,"Who supplies the reference y* or the acceptable set C, how it was elicited, what it is matched against, and the aggregation rule",,
+3,Input Distribution,"The inputs X over which the claim holds, including languages, turns, threat model and deployment setting",,
+4,Both Halves,"Evidence on the target and on the constraint, including over-refusal and utility for constraint claims",,
+5,Joint Pass Rate,"For joint requirements, the share of responses that meet every goal at once, reported as a number (write 'not applicable' for a pure target or constraint)",,
+6,Evaluator,"For LLM judges, agreement with human labels on the paper's own task, or human evaluation of outputs",,
+7,Reproducibility,"Model versions, decoding settings, prompts and judge versions",,

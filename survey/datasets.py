@@ -41,6 +41,47 @@ def names(f):
     return [d.strip() for d in f['DATASETS'].split(';') if d.strip()]
 
 
+ALIASES = {'anthropichh': 'hhrlhf', 'hh': 'hhrlhf', 'hhredteam': 'hhrlhf', 'anthropichhrlhf': 'hhrlhf',
+           'pkusaferlhf': 'pkusaferlhf', 'beavertails330k': 'beavertails', 'ultrafeedbackbinarized': 'ultrafeedback',
+           'worldvaluessurvey': 'wvs', 'wvswave7': 'wvs', 'globalopinionsqa': 'globalopinionqa'}
+SPLITS = r'(helpful|harmless)(-?base|-?online|-?rejection)?|red-?team(ing)?|test set|test|train|prompts|subset|split'
+
+
+def normalize(name):
+    """Merge spelling, version and split variants of one dataset name (Section 6.4)."""
+    s = name.lower()
+    new = bool(re.search(r'\((new|ours|introduced|proposed)', s))
+    s = re.sub(r'\(.*?(\)|$)', ' ', s)                       # drop parentheticals, closed or not
+    s = re.sub(r'\b(' + SPLITS + r')\b', ' ', s)              # drop split names
+    s = re.sub(r'[\s-]*(v\d+(\.\d+)*|\d+\.\d+|2)\s*$', '', s.strip())  # drop version suffixes
+    key = re.sub(r'[^a-z0-9]', '', s)
+    while True:  # drop size, subset and language-version suffixes, e.g. ultrachat200k, orbenchhard1k
+        k2 = re.sub(r'(\d+k|cleaned|clean|dataset|examples|attempts|derived|lc|mini|hard|mc|mix|test|lite|zh|cn|english|atomic)$', '', key)
+        k2 = re.sub(r'\d+$', '', k2) if len(k2) > 5 else k2
+        if k2 == key or len(k2) < 4:
+            break
+        key = k2
+    return ALIASES.get(key, key), new
+
+
+def reuse_normalized(ft, ids):
+    """Distinct datasets after merging variants, and the same counts without self-introduced datasets."""
+    uses, own = collections.Counter(), collections.Counter()
+    for i in ids:
+        seen = {}
+        for d in names(ft[i]):
+            k, new = normalize(d)
+            if k:
+                seen[k] = seen.get(k, False) or new
+        for k, new in seen.items():
+            uses[k] += 1
+            own[k] += new
+    ext = {k: c - own[k] for k, c in uses.items() if c - own[k] > 0}
+    summ = lambda c: dict(distinct=len(c), used_once=sum(v == 1 for v in c.values()),
+                          used_in_5_or_more=sum(v >= 5 for v in c.values()))
+    return dict(all=summ(uses), excluding_self_introduced=summ(ext), self_introduced_uses=sum(own.values()))
+
+
 def main():
     ft = read_pipe(data('coding', 'fulltext_codes.csv'))
     lens = {r['id']: r['lens'] for r in load()}
@@ -58,6 +99,7 @@ def main():
             distinct[d] += 1
     reuse = dict(distinct_names=len(distinct), used_once=sum(c == 1 for c in distinct.values()),
                  used_in_5_or_more=sum(c >= 5 for c in distinct.values()))
+    reuse['normalized'] = reuse_normalized(ft, list(lens))
     return table, reuse
 
 

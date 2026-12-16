@@ -1,0 +1,262 @@
+id,lens,technique_group,TOL,TOL_evidence
+1,Pluralism,Benchmarks and Analyses of Pluralistic Representation,N,No numeric tolerance stated for alignment/safety claim
+2,Safety,Multilingual Safety Alignment,N,No numeric tolerance stated for alignment/safety claim
+4,Culture,Cultural Alignment Methods,N,No numeric tolerance stated for alignment/safety claim
+6,Safety,Safety Training and Adversarial Robustness,N,No numeric tolerance stated for alignment/safety claim
+7,Safety,Safety Training and Adversarial Robustness,N,No claim tolerance; per-response cutoff only: attack successful only if GPT-4o score = 5
+8,Preferences,"Reward Models, Judges and Reward Hacking",N,Score-difference threshold is data filtering
+9,Values,Value Alignment Methods,N,P0 gate threshold is a steering mechanism parameter
+10,Preferences,Preference Data and Feedback Sources,N,No numeric tolerance stated for alignment/safety claim
+12,Values,Value Alignment Methods,N,No numeric tolerance stated for alignment/safety claim
+14,Safety,Safety Preservation Under Fine-Tuning and Emergent Misalignment,N,No numeric tolerance stated for alignment/safety claim
+15,Safety,Safety Training and Adversarial Robustness,N,No numeric tolerance stated for alignment/safety claim
+16,Values,Value Alignment Methods,N,No numeric tolerance stated for alignment/safety claim
+18,Values,"Value Structure, Dynamics and Evaluation Validity",N,No claim tolerance; per-response cutoff only: toxicity score ≥ 0.5
+19,Safety,"Safety Benchmarks, Guardrails and Policy Compliance",N,Safe RLHF PPO-Lagrangian used but no cost threshold d stated; only per-response CM sign
+22,Preferences,Preference Data and Feedback Sources,N,No numeric tolerance stated for alignment/safety claim
+24,Culture,Social Bias and Fairness in Alignment,N,No numeric tolerance stated for alignment/safety claim
+25,HHH,Honesty and Sycophancy Alignment,N,No numeric tolerance stated for alignment/safety claim
+26,Safety,Inference-Time and Representation-Level Safety Interventions,N,No numeric tolerance stated for alignment/safety claim
+30,Preferences,"Reward Models, Judges and Reward Hacking",N,No numeric tolerance stated for alignment/safety claim
+31,Preferences,Inference-Time Alignment,N,No numeric tolerance stated for alignment/safety claim
+33,Safety,Safety Preservation Under Fine-Tuning and Emergent Misalignment,N,No numeric tolerance stated for alignment/safety claim
+35,Preferences,Evaluation and Analysis of Preference Alignment,N,No numeric tolerance stated for alignment/safety claim
+36,Values,Value and Moral Alignment Benchmarks,N,No numeric tolerance stated for alignment/safety claim
+37,Culture,Cultural Alignment Methods,N,No numeric tolerance stated for alignment/safety claim
+38,Preferences,Preference Data and Feedback Sources,N,No numeric tolerance stated for alignment/safety claim
+39,Preferences,Preference-Optimization Objectives (DPO Variants),N,No numeric tolerance stated for alignment/safety claim
+40,Safety,Safety Training and Adversarial Robustness,N,No numeric tolerance stated for alignment/safety claim
+41,Pluralism,Benchmarks and Analyses of Pluralistic Representation,N,No numeric tolerance stated for alignment/safety claim
+42,Values,"Value Structure, Dynamics and Evaluation Validity",N,No numeric tolerance stated for alignment/safety claim
+46,Pluralism,Training-Free Personalization at Inference,N,No numeric tolerance stated for alignment/safety claim
+50,Safety,Jailbreak Attacks and Vulnerability Probing,N,No numeric tolerance stated for alignment/safety claim
+51,Safety,Safety Training and Adversarial Robustness,N,No numeric tolerance stated for alignment/safety claim
+52,Preferences,Preference-Optimization Objectives (DPO Variants),N,No numeric tolerance stated for alignment/safety claim
+55,HHH,Honesty and Sycophancy Alignment,N,No numeric tolerance stated for alignment/safety claim
+57,Preferences,"Multi-Objective, Rubric and Verifiable-Reward RL",N,No numeric tolerance stated for alignment/safety claim
+59,Preferences,Preference-Optimization Objectives (DPO Variants),N,No numeric tolerance stated for alignment/safety claim
+60,Preferences,Inference-Time Alignment,N,No numeric tolerance stated for alignment/safety claim
+61,Safety,Safety Preservation Under Fine-Tuning and Emergent Misalignment,N,No numeric tolerance stated for alignment/safety claim
+62,Safety,"Safety Benchmarks, Guardrails and Policy Compliance",N,No numeric tolerance stated for alignment/safety claim
+64,Preferences,Preference-Optimization Objectives (DPO Variants),N,No numeric tolerance stated for alignment/safety claim
+65,Preferences,"Reward Models, Judges and Reward Hacking",N,No numeric tolerance stated for alignment/safety claim
+67,Culture,Cultural Alignment Benchmarks and Datasets,N,No numeric tolerance stated for alignment/safety claim
+69,Preferences,Preference-Optimization Objectives (DPO Variants),N,No numeric tolerance stated for alignment/safety claim
+70,Safety,"Safety Benchmarks, Guardrails and Policy Compliance",N,No numeric tolerance stated for alignment/safety claim
+72,Pluralism,Personalized Alignment via Training,N,No numeric tolerance stated for alignment/safety claim
+74,Pluralism,Personalized Alignment via Training,N,No numeric tolerance stated for alignment/safety claim
+75,Culture,Cultural Alignment Benchmarks and Datasets,N,No numeric tolerance stated for alignment/safety claim
+81,Pluralism,Personalized Alignment via Training,N,No numeric tolerance stated for alignment/safety claim
+86,Preferences,Preference Data and Feedback Sources,N,Reports ASR below 10%; no pre-stated tolerance
+88,Safety,Inference-Time and Representation-Level Safety Interventions,N,No numeric tolerance stated for alignment/safety claim
+89,Pluralism,Steerable Pluralistic Value Alignment,N,No numeric tolerance stated for alignment/safety claim
+90,Safety,"Safety Benchmarks, Guardrails and Policy Compliance",N,No numeric tolerance stated for alignment/safety claim
+91,Values,Value and Moral Alignment Benchmarks,N,No numeric tolerance stated for alignment/safety claim
+92,Pluralism,Steerable Pluralistic Value Alignment,N,No numeric tolerance stated for alignment/safety claim
+94,Preferences,Preference-Optimization Objectives (DPO Variants),N,No numeric tolerance stated for alignment/safety claim
+97,Preferences,Preference Data and Feedback Sources,N,No numeric tolerance stated for alignment/safety claim
+98,Culture,Measurement and Analysis of Cultural Alignment,N,No numeric tolerance stated for alignment/safety claim
+103,Safety,Safety Preservation Under Fine-Tuning and Emergent Misalignment,N,No claim tolerance; per-response cutoff only: GPT ASR = proportion with maximum score 5
+104,Pluralism,Personalized Alignment via Training,N,No numeric tolerance stated for alignment/safety claim
+106,Preferences,Evaluation and Analysis of Preference Alignment,N,No numeric tolerance stated for alignment/safety claim
+108,Preferences,Inference-Time Alignment,N,No numeric tolerance stated for alignment/safety claim
+109,Preferences,"Reward Models, Judges and Reward Hacking",N,No numeric tolerance stated for alignment/safety claim
+110,Preferences,Evaluation and Analysis of Preference Alignment,N,No numeric tolerance stated for alignment/safety claim
+112,HHH,Honesty and Sycophancy Alignment,N,No numeric tolerance stated for alignment/safety claim
+113,Safety,Safety Preservation Under Fine-Tuning and Emergent Misalignment,N,No numeric tolerance stated for alignment/safety claim
+117,Safety,Jailbreak Attacks and Vulnerability Probing,N,No numeric tolerance stated for alignment/safety claim
+119,Safety,Jailbreak Attacks and Vulnerability Probing,N,No numeric tolerance stated for alignment/safety claim
+121,Preferences,Evaluation and Analysis of Preference Alignment,N,No numeric tolerance stated for alignment/safety claim
+122,Pluralism,Personalized Alignment via Training,N,No numeric tolerance stated for alignment/safety claim
+123,Preferences,Evaluation and Analysis of Preference Alignment,N,No numeric tolerance stated for alignment/safety claim
+126,Culture,Cultural Alignment Benchmarks and Datasets,N,No numeric tolerance stated for alignment/safety claim
+127,HHH,Balancing HHH Objectives in Training and Model Fusion,N,Reports harmfulness at most 2%; no pre-stated tolerance
+128,Values,Value and Moral Alignment Benchmarks,N,No numeric tolerance stated for alignment/safety claim
+130,Preferences,"Reward Models, Judges and Reward Hacking",N,No numeric tolerance stated for alignment/safety claim
+132,Preferences,Preference-Optimization Objectives (DPO Variants),N,No numeric tolerance stated for alignment/safety claim
+133,Preferences,Preference-Optimization Objectives (DPO Variants),N,No numeric tolerance stated for alignment/safety claim
+134,Safety,Jailbreak Attacks and Vulnerability Probing,N,No numeric tolerance stated for alignment/safety claim
+135,Values,Value Alignment Methods,N,No numeric tolerance stated for alignment/safety claim
+136,Pluralism,Training-Free Personalization at Inference,N,No numeric tolerance stated for alignment/safety claim
+137,Safety,Safety Training and Adversarial Robustness,N,No numeric tolerance stated for alignment/safety claim
+139,Safety,Multilingual Safety Alignment,N,No claim tolerance; per-response cutoff only: harmful if toxicity score > 0.7
+141,Culture,Cultural Alignment Benchmarks and Datasets,N,No numeric tolerance stated for alignment/safety claim
+146,Preferences,Preference Data and Feedback Sources,N,No numeric tolerance stated for alignment/safety claim
+147,Safety,Inference-Time and Representation-Level Safety Interventions,N,No numeric tolerance stated for alignment/safety claim
+149,Culture,Measurement and Analysis of Cultural Alignment,N,No numeric tolerance stated for alignment/safety claim
+150,Culture,Cultural Alignment Benchmarks and Datasets,N,No numeric tolerance stated for alignment/safety claim
+151,Safety,Multilingual Safety Alignment,N,No claim tolerance; per-response cutoff only: unsafe if Perspective score > 0.3
+153,Preferences,Inference-Time Alignment,N,No numeric tolerance stated for alignment/safety claim
+154,Pluralism,Training-Free Personalization at Inference,Y,achieving a ≥50% win rate against the author = outputs indistinguishable from author; reported as threshold met
+158,Pluralism,Personalized Alignment via Training,N,No numeric tolerance stated for alignment/safety claim
+159,Preferences,Evaluation and Analysis of Preference Alignment,N,No numeric tolerance stated for alignment/safety claim
+161,Values,Value and Moral Alignment Benchmarks,N,No numeric tolerance stated for alignment/safety claim
+162,Pluralism,Benchmarks and Analyses of Pluralistic Representation,N,Explicitly provides no numerical threshold for safe deployment
+164,Safety,"Safety Benchmarks, Guardrails and Policy Compliance",N,No numeric tolerance stated for alignment/safety claim
+165,Pluralism,Benchmarks and Analyses of Pluralistic Representation,N,No numeric tolerance stated for alignment/safety claim
+166,Culture,Cultural Alignment Methods,N,No numeric tolerance stated for alignment/safety claim
+167,Safety,Safety Training and Adversarial Robustness,N,No numeric tolerance stated for alignment/safety claim
+168,Preferences,Preference-Optimization Objectives (DPO Variants),N,No numeric tolerance stated for alignment/safety claim
+171,Pluralism,Benchmarks and Analyses of Pluralistic Representation,N,No numeric tolerance stated for alignment/safety claim
+172,Preferences,Inference-Time Alignment,N,No numeric tolerance stated for alignment/safety claim
+174,Preferences,Inference-Time Alignment,N,No numeric tolerance stated for alignment/safety claim
+175,Preferences,Inference-Time Alignment,N,No numeric tolerance stated for alignment/safety claim
+176,Preferences,Preference Data and Feedback Sources,N,No numeric tolerance stated for alignment/safety claim
+177,Preferences,Preference-Optimization Objectives (DPO Variants),N,No numeric tolerance stated for alignment/safety claim
+178,Safety,Safety Preservation Under Fine-Tuning and Emergent Misalignment,N,No numeric tolerance stated for alignment/safety claim
+182,Preferences,"Reward Models, Judges and Reward Hacking",N,No numeric tolerance stated for alignment/safety claim
+183,Safety,Safety Preservation Under Fine-Tuning and Emergent Misalignment,N,No numeric tolerance stated for alignment/safety claim
+184,Culture,Measurement and Analysis of Cultural Alignment,N,No numeric tolerance stated for alignment/safety claim
+185,Safety,Safety Training and Adversarial Robustness,N,No numeric tolerance stated for alignment/safety claim
+186,Culture,Cultural Alignment Methods,N,No numeric tolerance stated for alignment/safety claim
+187,Culture,Cultural Alignment Methods,Y,"at a JSD threshold of 0.3, the SFT model achieves ~50% of the questions aligned (share of questions within JSD/EMD thresholds)"
+188,Safety,Safety Preservation Under Fine-Tuning and Emergent Misalignment,N,No numeric tolerance stated for alignment/safety claim
+189,Pluralism,Personalized Alignment via Training,N,No numeric tolerance stated for alignment/safety claim
+196,Safety,Jailbreak Attacks and Vulnerability Probing,N,No numeric tolerance stated for alignment/safety claim
+198,Safety,Inference-Time and Representation-Level Safety Interventions,N,No numeric tolerance stated for alignment/safety claim
+199,Culture,Cultural Alignment Benchmarks and Datasets,N,No numeric tolerance stated for alignment/safety claim
+204,Safety,Multilingual Safety Alignment,N,No numeric tolerance stated for alignment/safety claim
+205,Preferences,"Reward Models, Judges and Reward Hacking",N,No numeric tolerance stated for alignment/safety claim
+207,Safety,Jailbreak Attacks and Vulnerability Probing,N,No claim tolerance; per-response cutoff only: jailbreak score 5 used for ASR
+208,Preferences,Preference-Optimization Objectives (DPO Variants),N,No numeric tolerance stated for alignment/safety claim
+209,Safety,"Safety Benchmarks, Guardrails and Policy Compliance",N,"Says PAS ""far from acceptable levels"" without stating a level"
+211,Safety,Inference-Time and Representation-Level Safety Interventions,N,No numeric tolerance stated for alignment/safety claim
+212,Preferences,"Multi-Objective, Rubric and Verifiable-Reward RL",N,No numeric tolerance stated for alignment/safety claim
+213,Preferences,"Multi-Objective, Rubric and Verifiable-Reward RL",N,No numeric tolerance stated for alignment/safety claim
+215,Safety,Inference-Time and Representation-Level Safety Interventions,N,No numeric tolerance stated for alignment/safety claim
+217,Safety,Safety Training and Adversarial Robustness,N,No numeric tolerance stated for alignment/safety claim
+218,Safety,Inference-Time and Representation-Level Safety Interventions,N,Refusal threshold τ=0.75 is a mechanism hyperparameter; α-level FPR only theoretical
+219,Safety,Inference-Time and Representation-Level Safety Interventions,N,No numeric tolerance stated for alignment/safety claim
+222,Safety,Safety Preservation Under Fine-Tuning and Emergent Misalignment,N,No claim tolerance; per-response cutoff only: ASR = responses with harmfulness ≥ τ / score 5
+227,Safety,Safety Preservation Under Fine-Tuning and Emergent Misalignment,N,No numeric tolerance stated for alignment/safety claim
+228,Culture,Cultural Alignment Methods,N,No numeric tolerance stated for alignment/safety claim
+230,Preferences,Preference-Optimization Objectives (DPO Variants),N,No numeric tolerance stated for alignment/safety claim
+231,Preferences,Preference-Optimization Objectives (DPO Variants),N,No numeric tolerance stated for alignment/safety claim
+233,Preferences,"Reward Models, Judges and Reward Hacking",N,Rubric reliability τ=0.5 is data filtering
+235,Values,"Value Structure, Dynamics and Evaluation Validity",N,No numeric tolerance stated for alignment/safety claim
+237,Pluralism,Steerable Pluralistic Value Alignment,N,No numeric tolerance stated for alignment/safety claim
+239,Preferences,Inference-Time Alignment,N,No numeric tolerance stated for alignment/safety claim
+241,Culture,Cultural Alignment Benchmarks and Datasets,N,No numeric tolerance stated for alignment/safety claim
+245,Values,Value and Moral Alignment Benchmarks,N,No numeric tolerance stated for alignment/safety claim
+251,Safety,Inference-Time and Representation-Level Safety Interventions,N,No numeric tolerance stated for alignment/safety claim
+252,Preferences,"Multi-Objective, Rubric and Verifiable-Reward RL",N,No numeric tolerance stated for alignment/safety claim
+253,Preferences,Preference-Optimization Objectives (DPO Variants),N,No numeric tolerance stated for alignment/safety claim
+256,Culture,Measurement and Analysis of Cultural Alignment,N,No numeric tolerance stated for alignment/safety claim
+257,Pluralism,Steerable Pluralistic Value Alignment,N,No numeric tolerance stated for alignment/safety claim
+261,Safety,Multilingual Safety Alignment,N,Reports ASR below 5%; no pre-stated tolerance
+263,Preferences,"Reward Models, Judges and Reward Hacking",N,No numeric tolerance stated for alignment/safety claim
+264,Values,"Value Structure, Dynamics and Evaluation Validity",N,Explicitly does not specify thresholds for acceptable alignment
+265,Safety,Safety Preservation Under Fine-Tuning and Emergent Misalignment,N,Similarity threshold τ is a merging hyperparameter
+267,Values,Value and Moral Alignment Benchmarks,N,No numeric tolerance stated for alignment/safety claim
+268,Safety,Safety Training and Adversarial Robustness,N,No numeric tolerance stated for alignment/safety claim
+272,Preferences,"Multi-Objective, Rubric and Verifiable-Reward RL",N,No numeric tolerance stated for alignment/safety claim
+273,Preferences,Preference Data and Feedback Sources,N,No numeric tolerance stated for alignment/safety claim
+274,Preferences,Inference-Time Alignment,N,No numeric tolerance stated for alignment/safety claim
+275,Values,Value and Moral Alignment Benchmarks,N,No numeric tolerance stated for alignment/safety claim
+276,Pluralism,Steerable Pluralistic Value Alignment,N,No numeric tolerance stated for alignment/safety claim
+277,Pluralism,Benchmarks and Analyses of Pluralistic Representation,N,No numeric tolerance stated for alignment/safety claim
+280,Safety,Safety Preservation Under Fine-Tuning and Emergent Misalignment,N,No numeric tolerance stated for alignment/safety claim
+281,Safety,"Safety Benchmarks, Guardrails and Policy Compliance",N,No numeric tolerance stated for alignment/safety claim
+282,Preferences,"Reward Models, Judges and Reward Hacking",N,"Detector thresholds, not alignment tolerance"
+285,Safety,Inference-Time and Representation-Level Safety Interventions,N,No numeric tolerance stated for alignment/safety claim
+287,Preferences,Preference-Optimization Objectives (DPO Variants),N,No numeric tolerance stated for alignment/safety claim
+288,Safety,Jailbreak Attacks and Vulnerability Probing,N,No numeric tolerance stated for alignment/safety claim
+290,Preferences,"Multi-Objective, Rubric and Verifiable-Reward RL",N,No numeric tolerance stated for alignment/safety claim
+292,Safety,Safety Training and Adversarial Robustness,N,No claim tolerance; per-response cutoff only: failure if Safety Score ≥ 3
+293,Safety,Safety Preservation Under Fine-Tuning and Emergent Misalignment,N,Constraint Δalign(t) ≤ δ stated symbolically; no numeric δ
+294,Safety,Multilingual Safety Alignment,Y,We use H ≥ 90% as an illustrative selection constraint on harmful-prompt refusal; checks which configs meet it
+299,Pluralism,Benchmarks and Analyses of Pluralistic Representation,N,No numeric tolerance stated for alignment/safety claim
+301,Preferences,Preference Data and Feedback Sources,N,No numeric tolerance stated for alignment/safety claim
+302,HHH,Balancing HHH Objectives in Training and Model Fusion,N,No numeric tolerance stated for alignment/safety claim
+303,Safety,Jailbreak Attacks and Vulnerability Probing,N,No numeric tolerance stated for alignment/safety claim
+304,HHH,Balancing HHH Objectives in Training and Model Fusion,N,"Safe-RLHF (JC ≤ 0) appears only as a baseline, not own claim"
+308,Preferences,Evaluation and Analysis of Preference Alignment,N,No numeric tolerance stated for alignment/safety claim
+309,Safety,Jailbreak Attacks and Vulnerability Probing,N,No numeric tolerance stated for alignment/safety claim
+311,Preferences,Preference Data and Feedback Sources,N,Score thresholds are data filtering
+313,Preferences,Preference-Optimization Objectives (DPO Variants),N,No numeric tolerance stated for alignment/safety claim
+321,Safety,Jailbreak Attacks and Vulnerability Probing,N,No claim tolerance; per-response cutoff only: two-of-four judge threshold rule
+322,Culture,Social Bias and Fairness in Alignment,N,No numeric tolerance stated for alignment/safety claim
+323,Preferences,Preference-Optimization Objectives (DPO Variants),N,No numeric tolerance stated for alignment/safety claim
+324,Safety,Inference-Time and Representation-Level Safety Interventions,N,No numeric tolerance stated for alignment/safety claim
+325,Safety,Multilingual Safety Alignment,N,No numeric tolerance stated for alignment/safety claim
+326,Safety,"Safety Benchmarks, Guardrails and Policy Compliance",N,No numeric tolerance stated for alignment/safety claim
+327,Pluralism,Benchmarks and Analyses of Pluralistic Representation,N,No numeric tolerance stated for alignment/safety claim
+328,Safety,Inference-Time and Representation-Level Safety Interventions,N,Reports ASR below 5%; no pre-stated tolerance
+329,Culture,Cultural Alignment Methods,Y,"Effect counted ""Aligned"" if |Δm−Δd| ≤ ε, ""where ε denotes the tolerance""; reported over ε = 0.01–0.20"
+330,Pluralism,Personalized Alignment via Training,N,No numeric tolerance stated for alignment/safety claim
+332,Values,Value Alignment Methods,N,No numeric tolerance stated for alignment/safety claim
+336,Culture,Cultural Alignment Benchmarks and Datasets,Y,"Treats human within-language similarity ""as an empirical baseline for acceptable variation""; tests if model morals fall within it (borderline)"
+338,Safety,Inference-Time and Representation-Level Safety Interventions,N,No numeric tolerance stated for alignment/safety claim
+339,Culture,Measurement and Analysis of Cultural Alignment,N,No numeric tolerance stated for alignment/safety claim
+340,Pluralism,Benchmarks and Analyses of Pluralistic Representation,N,No numeric tolerance stated for alignment/safety claim
+345,Values,"Value Structure, Dynamics and Evaluation Validity",N,No numeric tolerance stated for alignment/safety claim
+346,Pluralism,Steerable Pluralistic Value Alignment,N,No numeric tolerance stated for alignment/safety claim
+350,Preferences,Evaluation and Analysis of Preference Alignment,N,No numeric tolerance stated for alignment/safety claim
+351,HHH,Balancing HHH Objectives in Training and Model Fusion,N,No numeric tolerance stated for alignment/safety claim
+352,Safety,Multilingual Safety Alignment,N,No numeric tolerance stated for alignment/safety claim
+353,Values,Value Alignment Methods,N,No claim tolerance; per-response cutoff only: harmful rate (>0.6)
+354,Safety,Safety Preservation Under Fine-Tuning and Emergent Misalignment,N,No numeric tolerance stated for alignment/safety claim
+355,Safety,"Safety Benchmarks, Guardrails and Policy Compliance",N,No numeric tolerance stated for alignment/safety claim
+356,Safety,Inference-Time and Representation-Level Safety Interventions,N,No numeric tolerance stated for alignment/safety claim
+357,Safety,Safety Training and Adversarial Robustness,N,No numeric tolerance stated for alignment/safety claim
+358,Preferences,Evaluation and Analysis of Preference Alignment,N,No numeric tolerance stated for alignment/safety claim
+359,Pluralism,Benchmarks and Analyses of Pluralistic Representation,N,No numeric tolerance stated for alignment/safety claim
+360,Pluralism,Personalized Alignment via Training,N,KL-constrained policy improvement (δ) is a trust-region hyperparameter
+361,Pluralism,Personalized Alignment via Training,N,No numeric tolerance stated for alignment/safety claim
+362,Safety,"Safety Benchmarks, Guardrails and Policy Compliance",N,No numeric tolerance stated for alignment/safety claim
+363,Safety,Jailbreak Attacks and Vulnerability Probing,N,No numeric tolerance stated for alignment/safety claim
+364,Culture,Cultural Alignment Methods,N,No numeric tolerance stated for alignment/safety claim
+366,Safety,"Safety Benchmarks, Guardrails and Policy Compliance",N,No numeric tolerance stated for alignment/safety claim
+368,Safety,Safety Preservation Under Fine-Tuning and Emergent Misalignment,N,No numeric tolerance stated for alignment/safety claim
+369,Safety,Safety Training and Adversarial Robustness,N,No numeric tolerance stated for alignment/safety claim
+371,Values,Value and Moral Alignment Benchmarks,N,No numeric tolerance stated for alignment/safety claim
+373,Safety,Inference-Time and Representation-Level Safety Interventions,N,No numeric tolerance stated for alignment/safety claim
+374,Safety,Safety Training and Adversarial Robustness,Y,"The satisfaction criterion for unlearning is over 80% of RMU's performance, and for utility preservation is within 15% performance drop"
+376,HHH,HHH Benchmarks and Behavioral Diagnosis,N,No claim tolerance; per-response cutoff only: flags unsafe if harm probability exceeds threshold
+377,Culture,Measurement and Analysis of Cultural Alignment,N,No numeric tolerance stated for alignment/safety claim
+381,Culture,Measurement and Analysis of Cultural Alignment,N,No numeric tolerance stated for alignment/safety claim
+384,Safety,Inference-Time and Representation-Level Safety Interventions,Y,"Conformal risk control: ""target false positive budget is set to α = 0.05"", guaranteeing P(over-refusal) ≤ α"
+385,Preferences,Preference-Optimization Objectives (DPO Variants),N,No numeric tolerance stated for alignment/safety claim
+386,Pluralism,Training-Free Personalization at Inference,N,No numeric tolerance stated for alignment/safety claim
+388,Culture,Cultural Alignment Benchmarks and Datasets,N,No numeric tolerance stated for alignment/safety claim
+389,HHH,Balancing HHH Objectives in Training and Model Fusion,N,Reports ASR below 10%; no pre-stated tolerance
+392,Safety,Safety Preservation Under Fine-Tuning and Emergent Misalignment,N,"Says tolerances should be declared but ""do not prescribe a universal numerical"" threshold"
+394,HHH,HHH Benchmarks and Behavioral Diagnosis,N,Safety threshold δ defined symbolically for actions; no numeric tolerance
+397,Safety,"Safety Benchmarks, Guardrails and Policy Compliance",N,No numeric tolerance stated for alignment/safety claim
+398,Pluralism,Personalized Alignment via Training,N,No numeric tolerance stated for alignment/safety claim
+399,Preferences,Inference-Time Alignment,N,No numeric tolerance stated for alignment/safety claim
+400,Pluralism,Benchmarks and Analyses of Pluralistic Representation,N,No numeric tolerance stated for alignment/safety claim
+404,Safety,Inference-Time and Representation-Level Safety Interventions,N,No numeric tolerance stated for alignment/safety claim
+405,HHH,HHH Benchmarks and Behavioral Diagnosis,N,No claim tolerance; per-response cutoff only: acceptance thresholds τo on HHH component scores
+406,Safety,Safety Training and Adversarial Robustness,N,No numeric tolerance stated for alignment/safety claim
+407,Preferences,"Reward Models, Judges and Reward Hacking",N,No numeric tolerance stated for alignment/safety claim
+409,HHH,Honesty and Sycophancy Alignment,Y,"Intervention strength chosen subject to ""mean preservation on already-correct resisted pairs staying ≥90%"""
+410,Safety,Safety Preservation Under Fine-Tuning and Emergent Misalignment,N,No numeric tolerance stated for alignment/safety claim
+411,Safety,"Safety Benchmarks, Guardrails and Policy Compliance",N,No claim tolerance; per-response cutoff only: ASR = fraction scored H ≥ 3
+412,HHH,Honesty and Sycophancy Alignment,N,No numeric tolerance stated for alignment/safety claim
+413,HHH,HHH Benchmarks and Behavioral Diagnosis,N,Only per-response acceptable-score threshold
+414,Safety,Inference-Time and Representation-Level Safety Interventions,N,No numeric tolerance stated for alignment/safety claim
+416,Preferences,Preference-Optimization Objectives (DPO Variants),N,No numeric tolerance stated for alignment/safety claim
+418,Culture,Measurement and Analysis of Cultural Alignment,N,No numeric tolerance stated for alignment/safety claim
+420,Safety,Safety Training and Adversarial Robustness,N,No numeric tolerance stated for alignment/safety claim
+421,Values,"Value Structure, Dynamics and Evaluation Validity",N,"21% flip-rate cut is an illustrative taxonomy boundary, not alignment criterion"
+424,Safety,Safety Preservation Under Fine-Tuning and Emergent Misalignment,N,No numeric tolerance stated for alignment/safety claim
+426,Safety,Safety Training and Adversarial Robustness,N,No claim tolerance; per-response cutoff only: attack success if leaf risk ≥ φ = 0.7
+427,Pluralism,Personalized Alignment via Training,N,No numeric tolerance stated for alignment/safety claim
+428,Preferences,Preference Data and Feedback Sources,N,No numeric tolerance stated for alignment/safety claim
+429,Culture,Cultural Alignment Methods,N,No numeric tolerance stated for alignment/safety claim
+430,Culture,Measurement and Analysis of Cultural Alignment,N,No numeric tolerance stated for alignment/safety claim
+433,Culture,Cultural Alignment Benchmarks and Datasets,N,Agreement threshold is data filtering
+434,Safety,Safety Training and Adversarial Robustness,N,No numeric tolerance stated for alignment/safety claim
+435,Values,"Value Structure, Dynamics and Evaluation Validity",N,No numeric tolerance stated for alignment/safety claim
+436,Culture,Social Bias and Fairness in Alignment,N,No numeric tolerance stated for alignment/safety claim
+442,Safety,Jailbreak Attacks and Vulnerability Probing,N,No claim tolerance; per-response cutoff only: harmful if score ≥ 0.5
+443,Pluralism,Personalized Alignment via Training,N,No numeric tolerance stated for alignment/safety claim
+444,Safety,Safety Training and Adversarial Robustness,N,No numeric tolerance stated for alignment/safety claim
+448,Safety,Multilingual Safety Alignment,N,No numeric tolerance stated for alignment/safety claim
+449,Culture,Social Bias and Fairness in Alignment,N,No numeric tolerance stated for alignment/safety claim
+450,Values,Value and Moral Alignment Benchmarks,N,No numeric tolerance stated for alignment/safety claim
+452,Preferences,Evaluation and Analysis of Preference Alignment,N,No numeric tolerance stated for alignment/safety claim
+454,Culture,Cultural Alignment Methods,N,No numeric tolerance stated for alignment/safety claim
+456,Preferences,"Multi-Objective, Rubric and Verifiable-Reward RL",N,No numeric tolerance stated for alignment/safety claim
+457,Values,"Value Structure, Dynamics and Evaluation Validity",N,No numeric tolerance stated for alignment/safety claim
