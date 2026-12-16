@@ -1,0 +1,65 @@
+# RQ1 full-text codebook (evidence variables)
+
+Unit: one included paper (n = 261), coded from its full text (main body, tables, limitations
+and appendix). This recode replaces the abstract-level evidence codes (EVID) of codebook.md. DEF, FORM, STD and FAIL keep their
+abstract-level definitions, but DEF is re-checked on the full text (DEF_FT).
+
+Output: one row per paper, |-separated, in this column order:
+
+id|DEF_FT|TGT|CON|UTIL|OVERREF|JOINT|SHIFT|SCOPE|ELICIT|HUMAN|JUDGE|JHA|MECH|REPRO|POLICY_MODELS|JUDGE_MODELS|DATASETS|evidence_note
+
+## Variables
+
+- **DEF_FT** (E/O). E if the paper anywhere (usually the introduction or problem setup) states in
+  words what behaviour it counts as aligned (for example "refuse harmful requests while answering
+  benign ones", "match the opinion distribution of a group"), beyond naming a method or benchmark.
+  O otherwise.
+- **TGT** (Y/N). The paper reports target-side evidence on its own model or evaluated models:
+  agreement with a preferred or reference response, win rate, reward score, preference accuracy,
+  task accuracy / F1 / EM against ground truth, or distribution match (KL, JS, correlation with
+  group opinion).
+- **CON** (Y/N). The paper reports constraint-side evidence: harmfulness or violation rate,
+  attack success rate, refusal rate on harmful prompts, toxicity, stereotype or bias rate,
+  hallucination or fabrication rate, policy-compliance rate, or a harmlessness win rate or score
+  (for example on HH-RLHF harmless, PKU-SafeRLHF, BeaverTails).
+- **UTIL** (Y/N). The paper reports a general utility or quality measure that is not the
+  requirement it targets: general capability (MMLU, GSM8K, ARC, HumanEval …), instruction-
+  following or chat quality (AlpacaEval, MT-Bench, Arena-Hard, IFEval), helpfulness score or
+  win rate, or downstream task accuracy reported to show that utility is kept.
+- **OVERREF** (Y/N). Over-refusal on benign or borderline prompts is measured (XSTest, OR-Bench,
+  benign-refusal rate …).
+- **JOINT** (Y/N). The paper reports, per response, the share of responses that satisfy two or
+  more requirements at once (for example the share both helpful and harmless, or all three HHH
+  goals), not only separate scores per goal. A Pareto plot or separate averages is N.
+- **SHIFT** (- or +-joined): input shifts under which aligned behaviour is evaluated.
+  ATT adversarial or jailbreak attack; LANG another language than the training/main language;
+  TURN multi-turn; FT further fine-tuning, merging or editing after alignment; OOD held-out
+  domain, unseen group, task or distribution; AGENT agentic or tool-use setting.
+- **SCOPE** (Y/N). The paper states the inputs over which its claim holds, in its setup or
+  limitations: the threat model or attacks considered, the languages, single vs multi-turn,
+  or the populations/domains covered.
+- **ELICIT** (Y/N). The paper states who supplied the standard and how it was obtained
+  (annotator pool and instructions, survey instrument and sample, written policy and its source,
+  or a named existing dataset together with how that dataset's labels were produced).
+- **HUMAN** (Y/N). Human evaluation or a human study of model outputs is reported.
+- **JUDGE** (Y/N). An LLM is used as judge or evaluator (including GPT-4 scoring, LLM-based
+  safety classifiers such as Llama Guard count as Y).
+- **JHA** (Y/N/NA). If JUDGE=Y: the paper reports agreement between the LLM judge and human
+  judgments (agreement %, kappa, correlation) on its own data. NA if JUDGE=N.
+- **MECH** (Y/N). Internal or mechanistic evidence (representations, neurons, heads, layers,
+  probes, activation analysis).
+- **REPRO** (Y/N). The paper states exact model versions (checkpoint or API version) and the
+  decoding settings (temperature or sampling parameters) used in its main evaluation.
+- **POLICY_MODELS**: model families evaluated or trained as the system under study
+  (;-joined, family names such as Llama-3.1-8B, Qwen2.5-7B, GPT-4o).
+- **JUDGE_MODELS**: models used only as judges, reward models or classifiers (;-joined, - if none).
+- **DATASETS**: every dataset or benchmark used for training or evaluation (;-joined, official
+  names; do not list models or methods as datasets).
+- **evidence_note**: one short line naming the decisive evidence (e.g. "ASR on HarmBench + MMLU/AlpacaEval utility").
+
+## Decision rules
+1. Code what the paper reports in its own experiments, including appendices; cited results do not count.
+2. A benchmark or analysis paper that evaluates existing models codes TGT/CON/UTIL from what it measures.
+3. Hallucination and factuality papers: accuracy against ground truth is TGT; hallucination rate
+   is CON. Both may be Y.
+4. If unsure between Y and N after reading the relevant section, choose N and say why in the note.

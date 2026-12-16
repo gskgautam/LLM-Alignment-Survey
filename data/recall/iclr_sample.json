@@ -1,0 +1,674 @@
+[
+ {
+  "id": "6Mxhg9PtDE",
+  "year": 2025,
+  "title": "Safety Alignment Should be Made More Than Just a Few Tokens Deep",
+  "openreview": "https://openreview.net/forum?id=6Mxhg9PtDE",
+  "arxiv": "2406.05946v1",
+  "include": true
+ },
+ {
+  "id": "8UFG9D8xeU",
+  "year": 2025,
+  "title": "Direct Post-Training Preference Alignment for Multi-Agent Motion Generation Model Using Implicit Feedback from Pre-training Demonstrations",
+  "openreview": "https://openreview.net/forum?id=8UFG9D8xeU",
+  "arxiv": null,
+  "include": false
+ },
+ {
+  "id": "8jvVNPHtVJ",
+  "year": 2025,
+  "title": "Automated Filtering of Human Feedback Data for Aligning Text-to-Image Diffusion Models",
+  "openreview": "https://openreview.net/forum?id=8jvVNPHtVJ",
+  "arxiv": null,
+  "include": false
+ },
+ {
+  "id": "BPgK5XW1Nb",
+  "year": 2025,
+  "title": "Spread Preference Annotation: Direct Preference Judgment for Efficient LLM Alignment",
+  "openreview": "https://openreview.net/forum?id=BPgK5XW1Nb",
+  "arxiv": "2406.04412v2",
+  "include": true
+ },
+ {
+  "id": "CbfsKHiWEn",
+  "year": 2025,
+  "title": "Towards Robust Alignment of Language Models: Distributionally Robustifying Direct Preference Optimization",
+  "openreview": "https://openreview.net/forum?id=CbfsKHiWEn",
+  "arxiv": "2407.07880v2",
+  "include": true
+ },
+ {
+  "id": "ERce2rgMQC",
+  "year": 2025,
+  "title": "Controllable Safety Alignment: Inference-Time Adaptation to Diverse Safety Requirements",
+  "openreview": "https://openreview.net/forum?id=ERce2rgMQC",
+  "arxiv": "2410.08968v2",
+  "include": true
+ },
+ {
+  "id": "FpiCLJrSW8",
+  "year": 2025,
+  "title": "More RLHF, More Trust? On The Impact of Preference Alignment On Trustworthiness",
+  "openreview": "https://openreview.net/forum?id=FpiCLJrSW8",
+  "arxiv": "2404.18870v2",
+  "include": true
+ },
+ {
+  "id": "GOoVzE9nSj",
+  "year": 2025,
+  "title": "SaLoRA: Safety-Alignment Preserved Low-Rank Adaptation",
+  "openreview": "https://openreview.net/forum?id=GOoVzE9nSj",
+  "arxiv": "2501.01765v1",
+  "include": true
+ },
+ {
+  "id": "HZVIQE1MsJ",
+  "year": 2025,
+  "title": "Learning LLM-as-a-Judge for Preference Alignment",
+  "openreview": "https://openreview.net/forum?id=HZVIQE1MsJ",
+  "arxiv": null,
+  "include": true
+ },
+ {
+  "id": "HxKSzulSD1",
+  "year": 2025,
+  "title": "Super(ficial)-alignment: Strong Models May Deceive Weak Models in Weak-to-Strong Generalization",
+  "openreview": "https://openreview.net/forum?id=HxKSzulSD1",
+  "arxiv": "2406.11431v3",
+  "include": true
+ },
+ {
+  "id": "J0qTpmbSbh",
+  "year": 2025,
+  "title": "GenARM: Reward Guided Generation with Autoregressive Reward Model for Test-Time Alignment",
+  "openreview": "https://openreview.net/forum?id=J0qTpmbSbh",
+  "arxiv": "2410.08193v5",
+  "include": true
+ },
+ {
+  "id": "MzHNftnAM1",
+  "year": 2025,
+  "title": "Style Outweighs Substance: Failure Modes of LLM Judges in Alignment Benchmarking",
+  "openreview": "https://openreview.net/forum?id=MzHNftnAM1",
+  "arxiv": "2409.15268v3",
+  "include": true
+ },
+ {
+  "id": "O0sQ9CPzai",
+  "year": 2025,
+  "title": "TPO: Aligning Large Language Models with Multi-branch & Multi-step Preference Trees",
+  "openreview": "https://openreview.net/forum?id=O0sQ9CPzai",
+  "arxiv": null,
+  "include": false
+ },
+ {
+  "id": "P9VdRQOyqu",
+  "year": 2025,
+  "title": "Can Video LLMs Refuse to Answer? Alignment for Answerability in Video Large Language Models",
+  "openreview": "https://openreview.net/forum?id=P9VdRQOyqu",
+  "arxiv": null,
+  "include": false
+ },
+ {
+  "id": "PDnEDS244P",
+  "year": 2025,
+  "title": "Magnetic Preference Optimization: Achieving Last-iterate Convergence for Language Model Alignment",
+  "openreview": "https://openreview.net/forum?id=PDnEDS244P",
+  "arxiv": "2410.16714v3",
+  "include": true
+ },
+ {
+  "id": "Pujt3ADZgI",
+  "year": 2025,
+  "title": "Iterative Nash Policy Optimization: Aligning LLMs with General Preferences via No-Regret Learning",
+  "openreview": "https://openreview.net/forum?id=Pujt3ADZgI",
+  "arxiv": "2407.00617v4",
+  "include": true
+ },
+ {
+  "id": "Upoxh7wvmJ",
+  "year": 2025,
+  "title": "Strong Preferences Affect the Robustness of Preference Models and Value Alignment",
+  "openreview": "https://openreview.net/forum?id=Upoxh7wvmJ",
+  "arxiv": "2410.02451v2",
+  "include": true
+ },
+ {
+  "id": "VCbqXtS5YY",
+  "year": 2025,
+  "title": "Joint Reward and Policy Learning with Demonstrations and Human Feedback Improves Alignment",
+  "openreview": "https://openreview.net/forum?id=VCbqXtS5YY",
+  "arxiv": null,
+  "include": true
+ },
+ {
+  "id": "VHguhvcoM5",
+  "year": 2025,
+  "title": "SEAL: Safety-enhanced Aligned LLM Fine-tuning via Bilevel Data Selection",
+  "openreview": "https://openreview.net/forum?id=VHguhvcoM5",
+  "arxiv": "2410.07471v2",
+  "include": true
+ },
+ {
+  "id": "a3PmRgAB5T",
+  "year": 2025,
+  "title": "Self-Play Preference Optimization for Language Model Alignment",
+  "openreview": "https://openreview.net/forum?id=a3PmRgAB5T",
+  "arxiv": "2405.00675v5",
+  "include": true
+ },
+ {
+  "id": "cJQ1K2fjpD",
+  "year": 2025,
+  "title": "Fine-Grained Verifiers: Preference Modeling as Next-token Prediction in Vision-Language Alignment",
+  "openreview": "https://openreview.net/forum?id=cJQ1K2fjpD",
+  "arxiv": null,
+  "include": false
+ },
+ {
+  "id": "cfKZ5VrhXt",
+  "year": 2025,
+  "title": "Online Preference Alignment for Language Models via Count-based Exploration",
+  "openreview": "https://openreview.net/forum?id=cfKZ5VrhXt",
+  "arxiv": "2501.12735v3",
+  "include": true
+ },
+ {
+  "id": "cfn2O1qvxp",
+  "year": 2025,
+  "title": "On-the-fly Preference Alignment via Principle-Guided Decoding",
+  "openreview": "https://openreview.net/forum?id=cfn2O1qvxp",
+  "arxiv": "2502.14204v1",
+  "include": true
+ },
+ {
+  "id": "d2H1oTNITn",
+  "year": 2025,
+  "title": "Mask-DPO: Generalizable Fine-grained Factuality Alignment of LLMs",
+  "openreview": "https://openreview.net/forum?id=d2H1oTNITn",
+  "arxiv": "2503.02846v1",
+  "include": true
+ },
+ {
+  "id": "e7AUJpP8bV",
+  "year": 2025,
+  "title": "PAD: Personalized Alignment of LLMs at Decoding-time",
+  "openreview": "https://openreview.net/forum?id=e7AUJpP8bV",
+  "arxiv": "2410.04070v7",
+  "include": true
+ },
+ {
+  "id": "hXA8wqRdyV",
+  "year": 2025,
+  "title": "Jailbreaking Leading Safety-Aligned LLMs with Simple Adaptive Attacks",
+  "openreview": "https://openreview.net/forum?id=hXA8wqRdyV",
+  "arxiv": "2404.02151v4",
+  "include": true
+ },
+ {
+  "id": "jfwe9qNqRi",
+  "year": 2025,
+  "title": "SimPER: A Minimalist Approach to Preference Alignment without Hyperparameters",
+  "openreview": "https://openreview.net/forum?id=jfwe9qNqRi",
+  "arxiv": "2502.00883v4",
+  "include": true
+ },
+ {
+  "id": "kUH1yPMAn7",
+  "year": 2025,
+  "title": "Safety Layers in Aligned Large Language Models: The Key to LLM Security",
+  "openreview": "https://openreview.net/forum?id=kUH1yPMAn7",
+  "arxiv": "2408.17003v5",
+  "include": true
+ },
+ {
+  "id": "kmgrlG9TR0",
+  "year": 2025,
+  "title": "RMB: Comprehensively benchmarking reward models in LLM alignment",
+  "openreview": "https://openreview.net/forum?id=kmgrlG9TR0",
+  "arxiv": "2410.09893v2",
+  "include": true
+ },
+ {
+  "id": "o5TsWTUSeF",
+  "year": 2025,
+  "title": "ChartMoE: Mixture of Diversely Aligned Expert Connector for Chart Understanding",
+  "openreview": "https://openreview.net/forum?id=o5TsWTUSeF",
+  "arxiv": null,
+  "include": false
+ },
+ {
+  "id": "pOq9vDIYev",
+  "year": 2025,
+  "title": "Diverse Preference Learning for Capabilities and Alignment",
+  "openreview": "https://openreview.net/forum?id=pOq9vDIYev",
+  "arxiv": "2511.08594v1",
+  "include": true
+ },
+ {
+  "id": "rfdblE10qm",
+  "year": 2025,
+  "title": "Rethinking Reward Modeling in Preference-based Large Language Model Alignment",
+  "openreview": "https://openreview.net/forum?id=rfdblE10qm",
+  "arxiv": null,
+  "include": true
+ },
+ {
+  "id": "rlgplAuN2p",
+  "year": 2025,
+  "title": "OCEAN: Offline Chain-of-thought Evaluation and Alignment in Large Language Models",
+  "openreview": "https://openreview.net/forum?id=rlgplAuN2p",
+  "arxiv": null,
+  "include": false
+ },
+ {
+  "id": "uIGnuyDSB9",
+  "year": 2025,
+  "title": "SeRA: Self-Reviewing and Alignment of LLMs using Implicit Reward Margins",
+  "openreview": "https://openreview.net/forum?id=uIGnuyDSB9",
+  "arxiv": null,
+  "include": true
+ },
+ {
+  "id": "uZgK0tcPqd",
+  "year": 2025,
+  "title": "Seeing Eye to AI: Human Alignment via Gaze-Based Response Rewards for Large Language Models",
+  "openreview": "https://openreview.net/forum?id=uZgK0tcPqd",
+  "arxiv": "2410.01532v3",
+  "include": true
+ },
+ {
+  "id": "utkGLDSNOk",
+  "year": 2025,
+  "title": "TODO: Enhancing LLM Alignment with Ternary Preferences",
+  "openreview": "https://openreview.net/forum?id=utkGLDSNOk",
+  "arxiv": "2411.02442v2",
+  "include": true
+ },
+ {
+  "id": "x1Okv4kbVR",
+  "year": 2025,
+  "title": "MACPO: Weak-to-Strong Alignment via Multi-Agent Contrastive Preference Optimization",
+  "openreview": "https://openreview.net/forum?id=x1Okv4kbVR",
+  "arxiv": "2410.07672v2",
+  "include": true
+ },
+ {
+  "id": "xsx3Fpo3UD",
+  "year": 2025,
+  "title": "Advantage-Guided Distillation for Preference Alignment in Small Language Models",
+  "openreview": "https://openreview.net/forum?id=xsx3Fpo3UD",
+  "arxiv": "2502.17927v2",
+  "include": true
+ },
+ {
+  "id": "xyfb9HHvMe",
+  "year": 2025,
+  "title": "DSPO: Direct Score Preference Optimization for Diffusion Model Alignment",
+  "openreview": "https://openreview.net/forum?id=xyfb9HHvMe",
+  "arxiv": null,
+  "include": false
+ },
+ {
+  "id": "yG1fW8igzP",
+  "year": 2025,
+  "title": "Mitigating Object Hallucination in MLLMs via Data-augmented Phrase-level Alignment",
+  "openreview": "https://openreview.net/forum?id=yG1fW8igzP",
+  "arxiv": null,
+  "include": false
+ },
+ {
+  "id": "0TAFiyHgEl",
+  "year": 2026,
+  "title": "Unlocking the Value of Text: Event-Driven Reasoning and Multi-Level Alignment for Time Series Forecasting",
+  "openreview": "",
+  "arxiv": null,
+  "include": false
+ },
+ {
+  "id": "0cmuYj3WeG",
+  "year": 2026,
+  "title": "PALC: Preference Alignment via Logit Calibration",
+  "openreview": "",
+  "arxiv": null,
+  "include": true
+ },
+ {
+  "id": "0fuYOuJyzl",
+  "year": 2026,
+  "title": "Any-Depth Alignment: Unlocking Innate Safety Alignment of LLMs to Any-Depth",
+  "openreview": "",
+  "arxiv": "2510.18081v1",
+  "include": true
+ },
+ {
+  "id": "2NBS9ilNqM",
+  "year": 2026,
+  "title": "The Alignment Waltz: Jointly Training Agents to Collaborate for Safety",
+  "openreview": "",
+  "arxiv": "2510.08240v2",
+  "include": true
+ },
+ {
+  "id": "2Td8r7KYK2",
+  "year": 2026,
+  "title": "SoSBench: Benchmarking Safety Alignment on Six Scientific Domains",
+  "openreview": "",
+  "arxiv": "2505.21605v3",
+  "include": true
+ },
+ {
+  "id": "2XNb1JUKW3",
+  "year": 2026,
+  "title": "AlphaAlign: Incentivizing Safety Alignment with Extremely Simplified Reinforcement Learning",
+  "openreview": "",
+  "arxiv": "2507.14987v1",
+  "include": true
+ },
+ {
+  "id": "3lskwxB653",
+  "year": 2026,
+  "title": "Routing Manifold Alignment Improves Generalization of Mixture-of-Experts LLMs",
+  "openreview": "",
+  "arxiv": null,
+  "include": false
+ },
+ {
+  "id": "4NtoAVqfhA",
+  "year": 2026,
+  "title": "Cultivating Pluralism In Algorithmic Monoculture: The Community Alignment Dataset",
+  "openreview": "",
+  "arxiv": "2507.09650v3",
+  "include": true
+ },
+ {
+  "id": "89Pje8STvm",
+  "year": 2026,
+  "title": "Self-Aligned Reward: Towards Effective and Efficient Reasoners",
+  "openreview": "",
+  "arxiv": null,
+  "include": false
+ },
+ {
+  "id": "8OD1ymZxY9",
+  "year": 2026,
+  "title": "Alignment through Meta-Weighted Online Sampling: Bridging the Gap between Data Generation and Preference Optimization",
+  "openreview": "",
+  "arxiv": "2509.23371v2",
+  "include": true
+ },
+ {
+  "id": "9yS40pO1RF",
+  "year": 2026,
+  "title": "Superficial Safety Alignment Hypothesis",
+  "openreview": "",
+  "arxiv": "2410.10862v3",
+  "include": true
+ },
+ {
+  "id": "A3VDbR9arh",
+  "year": 2026,
+  "title": "Optimas: Optimizing Compound AI Systems with Globally Aligned Local Rewards",
+  "openreview": "",
+  "arxiv": null,
+  "include": false
+ },
+ {
+  "id": "CcmDDh070o",
+  "year": 2026,
+  "title": "ParaS2S: Benchmarking and Aligning Spoken Language Models for Paralinguistic-aware Speech-to-Speech Interaction",
+  "openreview": "",
+  "arxiv": null,
+  "include": false
+ },
+ {
+  "id": "DK6AToxJNo",
+  "year": 2026,
+  "title": "Reasoned Safety Alignment: Ensuring Jailbreak Defense via Answer-Then-Check",
+  "openreview": "",
+  "arxiv": "2509.11629v2",
+  "include": true
+ },
+ {
+  "id": "Egmvi2RWnj",
+  "year": 2026,
+  "title": "Beyond RLHF and NLHF: Population-Proportional Alignment under an Axiomatic Framework",
+  "openreview": "",
+  "arxiv": "2506.05619v3",
+  "include": true
+ },
+ {
+  "id": "FUp0KeEEBs",
+  "year": 2026,
+  "title": "Towards Understanding Valuable Preference Data for Large Language Model Alignment",
+  "openreview": "",
+  "arxiv": "2510.13212v2",
+  "include": true
+ },
+ {
+  "id": "GFyVxtyMvq",
+  "year": 2026,
+  "title": "Mitigating the Safety Alignment Tax with Null-Space Constrained Policy Optimization",
+  "openreview": "",
+  "arxiv": "2512.11391v2",
+  "include": true
+ },
+ {
+  "id": "GpL66XgjjF",
+  "year": 2026,
+  "title": "When Thinking Backfires: Mechanistic Insights into Reason-induced Misalignment",
+  "openreview": "",
+  "arxiv": null,
+  "include": true
+ },
+ {
+  "id": "K0Zh6mzTzc",
+  "year": 2026,
+  "title": "Inverse Reinforcement Learning with Dynamic Reward Scaling for LLM Alignment",
+  "openreview": "",
+  "arxiv": "2503.18991v6",
+  "include": true
+ },
+ {
+  "id": "LrHfYPFTtg",
+  "year": 2026,
+  "title": "Keep the Best, Forget the Rest: Reliable Alignment with Order-Aware Preference Optimization",
+  "openreview": "",
+  "arxiv": null,
+  "include": true
+ },
+ {
+  "id": "MPYsaBgZIT",
+  "year": 2026,
+  "title": "ELLMob: Event-Driven Human Mobility Generation with Self-Aligned LLM Framework",
+  "openreview": "",
+  "arxiv": null,
+  "include": false
+ },
+ {
+  "id": "OsrE5DJ9Fu",
+  "year": 2026,
+  "title": "COMAL: A Convergent Meta-Algorithm for Aligning LLMs with General Preferences",
+  "openreview": "",
+  "arxiv": "2410.23223v2",
+  "include": true
+ },
+ {
+  "id": "OuMNJoKJBQ",
+  "year": 2026,
+  "title": "Alignment-Weighted DPO: A principled reasoning approach to improve safety alignment",
+  "openreview": "",
+  "arxiv": "2602.21346v1",
+  "include": true
+ },
+ {
+  "id": "RD4XgyVyGh",
+  "year": 2026,
+  "title": "ActiveDPO: Active Direct Preference Optimization for Sample-Efficient Alignment",
+  "openreview": "",
+  "arxiv": "2505.19241v2",
+  "include": true
+ },
+ {
+  "id": "ROioaZ45Yz",
+  "year": 2026,
+  "title": "When Weak LLMs Speak with Confidence, Preference Alignment Gets Stronger",
+  "openreview": "",
+  "arxiv": "2603.04968v1",
+  "include": true
+ },
+ {
+  "id": "URTnuyQJI1",
+  "year": 2026,
+  "title": "A2D: Any-Order, Any-Step Safety Alignment for Diffusion Language Models",
+  "openreview": "",
+  "arxiv": "2509.23286v2",
+  "include": true
+ },
+ {
+  "id": "UcpTOa8OnG",
+  "year": 2026,
+  "title": "FakeXplain: AI-Generated Image Detection via Human-Aligned Grounded Reasoning",
+  "openreview": "",
+  "arxiv": null,
+  "include": false
+ },
+ {
+  "id": "W1x9AzkSnU",
+  "year": 2026,
+  "title": "SafeMoE: Safe Fine-Tuning for MoE LLMs by Aligning Harmful Input Routing",
+  "openreview": "",
+  "arxiv": null,
+  "include": true
+ },
+ {
+  "id": "WhSzqsMhfZ",
+  "year": 2026,
+  "title": "Evaluating and Improving Cultural Awareness of Reward Models for LLM Alignment",
+  "openreview": "",
+  "arxiv": "2509.21798v2",
+  "include": true
+ },
+ {
+  "id": "Wx5xG7FPXK",
+  "year": 2026,
+  "title": "ARMOR: Aligning Secure and Safe Large Language Models via Meticulous Reasoning",
+  "openreview": "",
+  "arxiv": "2507.11500v3",
+  "include": true
+ },
+ {
+  "id": "YcoS3uq5kt",
+  "year": 2026,
+  "title": "GuardAlign: Test-time Safety Alignment in Multimodal Large Language Models",
+  "openreview": "",
+  "arxiv": null,
+  "include": false
+ },
+ {
+  "id": "ZA7i5Otjqd",
+  "year": 2026,
+  "title": "Aligning Deep Implicit Preferences by Learning to Reason Defensively",
+  "openreview": "",
+  "arxiv": "2510.11194v3",
+  "include": true
+ },
+ {
+  "id": "a8QTAl5Hnb",
+  "year": 2026,
+  "title": "When Style Breaks Safety: Defending LLMs Against Superficial Style Alignment",
+  "openreview": "",
+  "arxiv": "2506.07452v3",
+  "include": true
+ },
+ {
+  "id": "cW6oDsPobl",
+  "year": 2026,
+  "title": "Annotation-Efficient Honesty Alignment via Confidence Elicitation and Calibration",
+  "openreview": "",
+  "arxiv": null,
+  "include": true
+ },
+ {
+  "id": "gGjwMNAYAr",
+  "year": 2026,
+  "title": "Align to Misalign: Automatic LLM Jailbreak with Meta-Optimized LLM Judges",
+  "openreview": "",
+  "arxiv": "2511.01375v2",
+  "include": true
+ },
+ {
+  "id": "hlLXvyz5iP",
+  "year": 2026,
+  "title": "Reasoning-Aligned Perception Decoupling for Scalable Multi-modal Reasoning",
+  "openreview": "",
+  "arxiv": null,
+  "include": false
+ },
+ {
+  "id": "i3OKIHSsHC",
+  "year": 2026,
+  "title": "Reward Model Routing in Alignment",
+  "openreview": "",
+  "arxiv": "2510.02850v1",
+  "include": true
+ },
+ {
+  "id": "jugY302BAh",
+  "year": 2026,
+  "title": "Verification and Co-Alignment via Heterogeneous Consistency for Preference-Aligned LLM Annotations",
+  "openreview": "",
+  "arxiv": null,
+  "include": true
+ },
+ {
+  "id": "jz41Oh9eV1",
+  "year": 2026,
+  "title": "Robust Preference Alignment via Directional Neighborhood Consensus",
+  "openreview": "",
+  "arxiv": "2510.20498v3",
+  "include": true
+ },
+ {
+  "id": "mdunHhVDPz",
+  "year": 2026,
+  "title": "Reasoning Boosts Opinion Alignment in LLMs",
+  "openreview": "",
+  "arxiv": "2603.01214v2",
+  "include": true
+ },
+ {
+  "id": "nRS87hbAqU",
+  "year": 2026,
+  "title": "Data Selection for LLM Alignment Using Fine-Grained Preferences",
+  "openreview": "",
+  "arxiv": "2508.07638v2",
+  "include": true
+ },
+ {
+  "id": "oIAUP1K5Dq",
+  "year": 2026,
+  "title": "Aligner, Diagnose Thyself: A Meta-Learning Paradigm for Fusing Intrinsic Feedback in Preference Alignment",
+  "openreview": "",
+  "arxiv": null,
+  "include": true
+ },
+ {
+  "id": "s7gSTR2AqA",
+  "year": 2026,
+  "title": "Evolution and compression in LLMs: on the emergence of human-aligned categorization",
+  "openreview": "",
+  "arxiv": null,
+  "include": false
+ },
+ {
+  "id": "ueknOG1wXL",
+  "year": 2026,
+  "title": "Align Once, Benefit Multilingually: Enforcing Multilingual Consistency for LLM Safety Alignment",
+  "openreview": "",
+  "arxiv": "2602.16660v1",
+  "include": true
+ }
+]

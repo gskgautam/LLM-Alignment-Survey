@@ -1,0 +1,57 @@
+id|lens|title|link|DEF|FORM|STD|FAIL|DEF_FT|TGT|CON|UTIL|OVERREF|JOINT|SHIFT|SCOPE|ELICIT|HUMAN|JUDGE|JHA|MECH|REPRO|coder_notes
+57|Preferences|Self-Improvement Towards Pareto Optimality: Mitigating Preference Conflicts in Multi-Objective Alignment|https://aclanthology.org/2025.findings-acl.574/|||||||||||||||||||
+311|Preferences|COIG-P: A High-Quality and Large-Scale Chinese Preference Dataset for Alignment with Human Values|https://aclanthology.org/2026.findings-eacl.288/|||||||||||||||||||
+133|Preferences|SparsePO: Controlling Preference Alignment of LLMs via Sparse Token Masks|https://aclanthology.org/2025.findings-emnlp.1389/|||||||||||||||||||
+407|Preferences|KARMA: Karma-Aligned Reward Model Adaptation|https://aclanthology.org/2026.findings-emnlp.2243/|||||||||||||||||||
+358|Preferences|Alignment or Formatting? Dissecting What On-Policy DPO Actually Learns|https://aclanthology.org/2026.emnlp-main.2566/|||||||||||||||||||
+59|Preferences|SGDPO: Self-Guided Direct Preference Optimization for Language Model Alignment|https://aclanthology.org/2025.findings-acl.639/|||||||||||||||||||
+212|Preferences|Self-Guided Alignment: Adaptive Preference Sensing for Multi-Objective Generation|https://aclanthology.org/2026.acl-long.2184/|||||||||||||||||||
+94|Preferences|Permutative Preference Alignment from Listwise Ranking of Human Judgments|https://aclanthology.org/2025.emnlp-main.17/|||||||||||||||||||
+12|Values|Towards Better Value Principles for Large Language Model Alignment: A Systematic Evaluation and Enhancement|https://aclanthology.org/2025.acl-long.1408/|||||||||||||||||||
+421|Values|Untangling Input Language from Reasoning Language: A Diagnostic Framework for Cross-Lingual Moral Alignment in LLMs|https://aclanthology.org/2026.findings-emnlp.5/|||||||||||||||||||
+457|Values|Value Drifts: Tracing Value Alignment During LLM Post-Training|https://aclanthology.org/2026.tacl-1.92/|||||||||||||||||||
+275|Values|Value--Action Alignment in Large Language Models under Privacy--Prosocial Conflict|https://aclanthology.org/2026.findings-acl.2065/|||||||||||||||||||
+345|Values|One Example Is Enough to Pass Fairness Benchmarks: Rethinking Fairness Evaluation for Aligned LLMs|https://aclanthology.org/2026.emnlp-main.2125/|||||||||||||||||||
+161|Values|HISTOIRESMORALES: A French Dataset for Assessing Moral Alignment|https://aclanthology.org/2025.naacl-long.131/|||||||||||||||||||
+267|Values|PrinciplismQA: A Philosophy-Grounded Approach to Assessing LLM-Human Clinical Medical Ethics Alignment|https://aclanthology.org/2026.findings-acl.1806/|||||||||||||||||||
+235|Values|Beyond Value Benchmarks: Measuring Value-Structure Alignment in Large Language Models via Symmetric Q-Sorts|https://aclanthology.org/2026.acl-long.830/|||||||||||||||||||
+25|HHH|Divide-Then-Align: Honest Alignment based on the Knowledge Boundary of RAG|https://aclanthology.org/2025.acl-long.561/|||||||||||||||||||
+405|HHH|Do We Require Large Language Models To Be HHH Aligned For Reasoning, Safety, Value, and Pluralistic?|https://aclanthology.org/2026.findings-emnlp.2192/|||||||||||||||||||
+412|HHH|Knowing When to Speak: Aligning LLM Honesty via Solvability-Aware Preference Optimization|https://aclanthology.org/2026.findings-emnlp.2451/|||||||||||||||||||
+351|HHH|Is Alignment Enough for Helpfulness, Harmlessness, and Honesty?|https://aclanthology.org/2026.emnlp-main.2294/|||||||||||||||||||
+394|HHH|From Helpfulness to Toxic Proactivity: Diagnosing Behavioral Misalignment in LLM Agents|https://aclanthology.org/2026.findings-emnlp.1656/|||||||||||||||||||
+409|HHH|How Does Alignment Tuning Shape Representations of Sycophancy and Related Cue-Induced Biases in LLMs?|https://aclanthology.org/2026.findings-emnlp.2373/|||||||||||||||||||
+112|HHH|Self-Augmented Preference Alignment for Sycophancy Reduction in LLMs|https://aclanthology.org/2025.emnlp-main.625/|||||||||||||||||||
+389|HHH|SHARD: Safe and Helpful Alignment via Self-Reframing Distillation|https://aclanthology.org/2026.findings-emnlp.1460/|||||||||||||||||||
+404|Safety|WRDO: Weighted Refusal Direction Optimization in Aligned Language Models|https://aclanthology.org/2026.findings-emnlp.2064/|||||||||||||||||||
+261|Safety|Multilingual Refusal Alignment for Safer Large Language Models|https://aclanthology.org/2026.findings-acl.1537/|||||||||||||||||||
+103|Safety|Layer-Aware Representation Filtering: Purifying Finetuning Data to Preserve LLM Safety Alignment|https://aclanthology.org/2025.emnlp-main.406/|||||||||||||||||||
+117|Safety|SABER: Uncovering Vulnerabilities in Safety Alignment via Cross-Layer Residual Connection|https://aclanthology.org/2025.emnlp-main.825/|||||||||||||||||||
+321|Safety|Voices Across Registers: Corpus-Conditioned Vernacular Jailbreaks against Aligned LLMs via Fanfiction Subgenres|https://aclanthology.org/2026.emnlp-main.1148/|||||||||||||||||||
+352|Safety|Q-Align: Query-Boundary Multilingual Alignment for LLM Safety Guardrails|https://aclanthology.org/2026.emnlp-main.240/|||||||||||||||||||
+151|Safety|Multilingual Blending: Large Language Model Safety Alignment Evaluation with Language Mixture|https://aclanthology.org/2025.findings-naacl.191/|||||||||||||||||||
+366|Safety|Delegated Misalignment: How Multi-Agent Structures Amplify LLM Safety Risks|https://aclanthology.org/2026.emnlp-main.398/|||||||||||||||||||
+312|Factuality|The Unintended Trade-off of AI Alignment: Balancing Hallucination Mitigation and Safety in LLMs|https://aclanthology.org/2026.findings-eacl.53/|||||||||||||||||||
+259|Factuality|Evidence-Aligned Entity Verification for Hallucination Detection in Retrieval-Augmented Generation|https://aclanthology.org/2026.findings-acl.1477/|||||||||||||||||||
+3|Factuality|Alleviating Hallucinations from Knowledge Misalignment in Large Language Models via Selective Abstention Learning|https://aclanthology.org/2025.acl-long.1199/|||||||||||||||||||
+27|Factuality|Aligning Large Language Models to Follow Instructions and Hallucinate Less via Effective Data Filtering|https://aclanthology.org/2025.acl-long.804/|||||||||||||||||||
+286|Factuality|FAITH: Factuality Alignment through Integrating Trustworthiness and Honestness|https://aclanthology.org/2026.findings-acl.684/|||||||||||||||||||
+56|Factuality|Context-DPO: Aligning Language Models for Context-Faithfulness|https://aclanthology.org/2025.findings-acl.536/|||||||||||||||||||
+269|Factuality|Hallucinations as Orthogonal Noise: Inference-Time Manifold Alignment via Dynamic Contextual Orthogonalization|https://aclanthology.org/2026.findings-acl.1822/|||||||||||||||||||
+138|Factuality|Mitigating Geospatial Knowledge Hallucination in Large Language Models: Benchmarking and Dynamic Factuality Aligning|https://aclanthology.org/2025.findings-emnlp.45/|||||||||||||||||||
+381|Culture|Beyond Alignment: Value Diversity as a Collective Property in Multicultural Agent Systems|https://aclanthology.org/2026.findings-emnlp.1177/|||||||||||||||||||
+126|Culture|Can LLMs Express Personality Across Cultures? Introducing CulturalPersonas for Evaluating Trait Alignment|https://aclanthology.org/2025.findings-emnlp.1101/|||||||||||||||||||
+184|Culture|Can Persona-Prompted LLMs Emulate Subgroup Values? An Empirical Analysis of Generalisability and Fairness in Cultural Alignment|https://aclanthology.org/2026.acl-long.1127/|||||||||||||||||||
+418|Culture|Aligned but Flattened: Analyzing the Trade-off between Cultural Alignment and Diversity in LLMs|https://aclanthology.org/2026.findings-emnlp.392/|||||||||||||||||||
+24|Culture|GenderAlign: An Alignment Dataset for Mitigating Gender Bias in Large Language Models|https://aclanthology.org/2025.acl-long.553/|||||||||||||||||||
+430|Culture|Alignment by Stereotyping: How LLMs Sacrifice Individual Distinctiveness for Cultural Adaptation|https://aclanthology.org/2026.findings-emnlp.902/|||||||||||||||||||
+322|Culture|Does Alignment Debias or Just Suppress? Evaluating Stereotypical Bias Across Base-Instruct Pairs|https://aclanthology.org/2026.emnlp-main.1199/|||||||||||||||||||
+429|Culture|CoCoA: Context-Conditional Cultural Alignment for Large Language Models|https://aclanthology.org/2026.findings-emnlp.882/|||||||||||||||||||
+361|Pluralism|VISA: Value Injection via Shielded Adaptation for Personalized LLM Alignment|https://aclanthology.org/2026.emnlp-main.303/|||||||||||||||||||
+136|Pluralism|Drift: Decoding-time Personalized Alignments with Implicit User Preferences|https://aclanthology.org/2025.findings-emnlp.324/|||||||||||||||||||
+257|Pluralism|V-RoLoRA: RLVR-Driven MoE Routing for Steerable Pluralistic Alignment|https://aclanthology.org/2026.findings-acl.1377/|||||||||||||||||||
+359|Pluralism|PRAGMA: Evaluating Personalized Guidance with Memory Alignment in Lifelong Conversations|https://aclanthology.org/2026.emnlp-main.2628/|||||||||||||||||||
+330|Pluralism|Personalized Alignment of Language Models with Human Value Profiles|https://aclanthology.org/2026.emnlp-main.1600/|||||||||||||||||||
+154|Pluralism|Tuning-Free Personalized Alignment via Trial-Error-Explain In-Context Learning|https://aclanthology.org/2025.findings-naacl.326/|||||||||||||||||||
+74|Pluralism|Aligning LLMs with Individual Preferences via Interaction|https://aclanthology.org/2025.coling-main.511/|||||||||||||||||||
+340|Pluralism|EQUAL: Evaluating Pluralistic Alignment of LLMs Across Educational Perspectives|https://aclanthology.org/2026.emnlp-main.1909/|||||||||||||||||||

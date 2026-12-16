@@ -1,0 +1,273 @@
+id,bibkey,short_name,key_idea
+1,shetty-etal-2025-vital,VITAL,Benchmark of health value-laden situations for pluralistic alignment
+2,zhao-etal-2025-mpo,MPO,Reward gap optimization transferring dominant-language safety to other languages
+3,huang-etal-2025-alleviating,Seal,Training objective with abstention mechanism to reduce knowledge-misalignment hallucination
+4,ki-etal-2025-multiple,Cultural Debate,Multi-agent LLM debate for equitable cultural alignment
+6,shi-etal-2025-safety,CKU,Constrained knowledge unlearning to remove harmful knowledge for safety
+7,guo-etal-2025-mtsa,MTSA,Multi-round red-teaming for multi-turn safety alignment
+8,zhang-etal-2025-lists,Format Bias,"Study of preference model bias toward list, link and emoji formatting"
+9,jin-etal-2025-internal,ConVA,Aligning internal values via controlled value vector activation
+10,wang-etal-2025-popalign,PopAlign,Diversifying contrastive pattern sources for comprehensive preference alignment
+12,xu-etal-2025-towards,Value Principles,Systematic evaluation and enhancement of value principles for alignment
+14,zhou-etal-2025-lssf,LSSF,Low-rank safety subspace fusion for safety re-alignment
+15,qiyuan-etal-2025-efficient,Safety Re-ranking,Preference re-ranking with representation-based reward modeling for efficient safety alignment
+16,liu-etal-2025-mixture,MoTE,Mixture of experts combined with reasoning chains for self-alignment
+18,choi-etal-2025-unintended,Value-Aligned Harm,Identifying safety risks of value-aligned LLMs through psychological principles
+19,ji-etal-2025-pku,PKU-SafeRLHF,Multi-level safety preference dataset with separate helpfulness and harmlessness labels
+22,tan-etal-2025-aligning,PUGC,Deriving preference data from implicit signals in user-generated content
+24,zhang-etal-2025-genderalign,GenderAlign,Alignment dataset for mitigating gender bias in LLMs
+25,sun-etal-2025-divide,Divide-Then-Align,Honest alignment around the knowledge boundary of retrieval-augmented models
+26,leong-etal-2025-safeguarded,Template Anchoring,Safety mechanisms of aligned LLMs rely on the template region
+27,si-etal-2025-aligning,NOVA,Data filtering to select instruction data matching model knowledge and reduce hallucination
+30,liu-etal-2025-haf,HAF-RM,Hybrid alignment framework for reward model training
+31,chen-etal-2025-diffpo,DiffPO,Diffusion-styled preference optimization for inference-time alignment
+33,thakkar-etal-2025-combining,Domain-Align Vecs,Combining domain and alignment parameter vectors for knowledge-safety trade-offs
+35,saeidi-etal-2025-insights,DPO Variants Study,Evaluation of DPO and variants across configurations and benchmarks
+36,ju-etal-2025-benchmarking,Multinational Vals,Benchmark of national value alignment for LLMs
+37,hosseinbeigi-etal-2025-matina-culturally,Matina,Persian culturally-aligned model using multiple LoRA experts
+38,yang-etal-2025-implicit,Implicit Crossling,Implicit cross-lingual rewarding for multilingual preference alignment
+39,tang-etal-2025-comprehensive,GraphMPA,Graph-based retrieval QA with mode-seeking preference alignment
+40,wang-etal-2025-adversarial,APL,Adversarial preference learning for robust LLM alignment
+41,alipour-etal-2025-robustness,Offensive Align,Analysis of demographic alignment robustness and confounders for offensiveness judgments
+42,kang-etal-2025-values,Causal Values,Causal analysis of structural alignment between LLM and human values
+46,zhang-etal-2025-persona,Persona-judge,Training-free personalized alignment via token-level self-judgment
+47,wen-etal-2025-policy,RLFH,On-policy self-alignment with fine-grained knowledge feedback against hallucination
+50,zou-etal-2025-queryattack,QueryAttack,Jailbreaking aligned LLMs with structured non-natural query language
+51,sun-etal-2025-beyond,Risk-Aware Align,Long-horizon simulation of advice propagation for risk-aware alignment
+52,bansal-etal-2025-comparing,Joint Pref Opt,Joint preference optimization across different contexts rather than pairwise comparisons
+55,yunfanxie-etal-2025-weak,W2S Honesty,Honesty alignment using learning-to-rank supervision from weak models
+56,bi-etal-2025-context,Context-DPO,DPO method for improving context-faithfulness with the ConFiQA benchmark
+57,li-etal-2025-self-improvement,Pareto Self-Impr,Self-improvement to mitigate preference conflicts in multi-objective alignment
+59,zhu-etal-2025-sgdpo,SGDPO,Self-guided direct preference optimization for language model alignment
+60,song-etal-2025-well,W2S Decoding,Low-resource alignment by weak-to-strong decoding of early tokens
+61,wu-etal-2025-separate,IRR,"Identify, remove and recalibrate unsafe parameters for post-hoc safety realignment"
+62,cao-etal-2025-safelawbench,SafeLawBench,Legal-perspective benchmark for LLM safety evaluation
+64,gu-etal-2025-capturing,Preference Distill,Preference-aligned distillation capturing degrees of difference for small models
+65,jin-etal-2025-rag,RAG-RewardBench,Benchmark of reward models for retrieval-augmented generation alignment
+67,alhassoun-etal-2025-saudi,Saudi-Alignment,Benchmark of LLM alignment with Saudi cultural norms and domain knowledge
+69,yang-etal-2025-multi,PCQA Alignment,Multi-perspective preference alignment for programming community question answering
+70,mei-etal-2025-aligned,Jailbreak Halluc,Evaluation showing many judged jailbreaks are hallucinations rather than malicious outputs
+72,zhang-etal-2025-disentangling,Disentangled Pref,Disentangling preference representation from text generation for efficient individual alignment
+74,wu-etal-2025-aligning,Interactive Indiv,Aligning LLMs with individual preferences through interaction
+75,masoud-etal-2025-cultural,Hofstede CAT,Cultural Alignment Test quantifying LLM alignment with Hofstede cultural dimensions
+81,mondal-etal-2025-group,GPA,Group-aware personalization extracting group preferences from conversations only when needed
+86,seweryn-etal-2025-pllum,PLLuM-Align,Polish preference dataset for LLM alignment
+88,zhao-etal-2025-adasteer,AdaSteer,Adaptive activation steering with input-dependent coefficients for jailbreak defense
+89,zhang-etal-2025-exploring-chain,CoT Pluralism,Chain-of-thought reasoning for steerable pluralistic alignment
+90,borah-etal-2025-alignment,AQI,Intrinsic alignment diagnostic from latent geometry and cluster divergence
+91,shen-etal-2025-mind,Value-Action Gap,ValueActionLens evaluating gaps between LLM stated values and actions
+92,zhong-etal-2025-pluralistic,Role-Driven Plural,Role-driven framework for pluralistic alignment in healthcare
+94,zhao-etal-2025-permutative,Permutative PA,Preference alignment from listwise ranking of human judgments beyond Bradley-Terry
+97,chen-etal-2025-icon2,Icon2,Self-synthetic preference data construction through inherent regulation
+98,kabir-etal-2025-break,Break the Checkbox,Unconstrained alternatives to closed-style multiple-choice cultural alignment evaluation
+103,li-etal-2025-layer,LARF,Layer-aware representation filtering of finetuning data to preserve safety alignment
+104,thonet-etal-2025-fast,FaST,Feature-aware sampling and tuning for personalized alignment with limited data
+106,yang-etal-2025-codearena,CodeArena,Human-preference benchmark and synthetic corpus for evaluating and aligning code LLMs
+108,li-etal-2025-reward,Reward-Shift SpecS,Reward-shifted speculative sampling for test-time weak-to-strong alignment
+109,wu-etal-2025-meta,Meta-Rewarding,Self-improving alignment with LLM acting as meta-judge of its own judgments
+110,balepur-etal-2025-good,Planorama,User study showing preference-aligned plans diverge from what helps users
+112,chen-etal-2025-self,Sycophancy Reduce,Self-augmented preference alignment to reduce sycophancy
+113,liu-etal-2025-data,Curation Defense,Adaptive data curation to defend fine-tuning against safety compromise
+117,joshi-etal-2025-saber,SABER,Jailbreak exposing safety alignment vulnerabilities via cross-layer residual connection
+119,zaree-etal-2025-attention,Attention Eclipse,Jailbreak attacks manipulating attention to bypass safety alignment
+121,liu-etal-2025-evaluating,Risk Preference,Risk Disparity Score for evaluating and aligning LLM economic risk preferences
+122,ye-etal-2025-generic,Emotional Support,Self-evolution framework for personalized emotional support preference alignment
+123,oh-etal-2025-uncovering,PROFILE,Automated factor-level preference analysis to improve human-model alignment
+126,dey-etal-2025-llms,CulturalPersonas,Benchmark for personality trait expression alignment across cultures
+127,dineen-etal-2025-qa,QA-LIGN,Decomposing rewards into principle-specific question answering evaluations
+128,liu-chu-2025-llms,Social Bias Judge,Evaluating LLM alignment with human values on social biases across scenarios
+130,zhang-etal-2025-dorm,DORM,Learning dynamic preference data weights for reward modeling
+132,ma-etal-2025-improving,IFSR,Inference-free self-refinement observed in preference alignment
+133,christopoulou-etal-2025-sparsepo,SparsePO,Preference optimization with sparse token masks weighting token contributions
+134,hardy-etal-2025-astprompter,ASTPrompter,Preference-aligned red-teaming generating low-perplexity unsafe prompts
+135,yang-etal-2025-constructing,Anchor Words,Value alignment by tuning on anchor words to distinguish values
+136,kim-etal-2025-drift,Drift,Training-free decoding-time personalization from implicit user preferences
+137,sharma-etal-2025-nine,Fair Use Alignment,Fair use aligned generation framework to avoid copyright infringement
+138,wang-etal-2025-mitigating,Geospatial Fact,Benchmark and dynamic factuality alignment for geospatial hallucination
+139,banerjee-etal-2025-soteria,Soteria,Language-specific functional head steering for multilingual safety
+141,chae-etal-2025-assessing,Sovereign LLMs,Assessing socio-cultural alignment and technical safety of sovereign LLMs
+146,jinnai-honda-2025-annotation,Annotation-Effic,Selecting diverse and representative responses for annotation-efficient alignment
+147,xie-etal-2025-beyond,DeepRefusal,Probabilistically ablating refusal direction to rebuild deeper safety mechanisms
+149,pandey-etal-2025-generate,Generate-Discrim,Methodological comparison of generation and discrimination for cultural alignment measurement
+150,farsi-etal-2025-melac,MELAC,Persian benchmark evaluating LLMs with cultural alignment
+151,song-etal-2025-multilingual,Multiling Blending,Safety alignment evaluation with mixed-language prompts
+153,zhang-etal-2025-metaalign,MetaAlign,Inference-time alignment with diverse preferences specified in prompts
+154,cho-etal-2025-tuning,TICL,Tuning-free personalization by trial-error-explain in-context learning
+156,yuan-etal-2025-beyond,APEFT,Atomic preference enhanced factuality tuning for out-of-domain hallucination
+158,zhang-etal-2025-personalize,Fake then Align,Personalizing LLMs with synthetic data followed by alignment
+159,barnhart-etal-2025-aligning,RLHF Limits,Study of whether RLHF mitigates covert and overt biases against African Americans
+161,leteno-etal-2025-histoiresmorales,HistoiresMorales,French dataset for assessing moral alignment
+162,meister-etal-2025-benchmarking,Distribution Align,Benchmark of LLM distributional alignment with demographic group views
+164,ghosh-etal-2025-aegis2,AEGIS2.0,Safety dataset and risk taxonomy for aligning LLM guardrails
+165,lake-etal-2025-distributional,Overton Pluralism,Analysis of post-alignment distributional shift and Overton pluralism
+166,xu-etal-2025-self,CultureSPA,Self-pluralising framework aligning LLMs to multiple cultures simultaneously
+167,maeng-etal-2025-goal,GC-DPO,Goal-conditioned DPO prioritizing safety under misaligned instructions
+168,wang-etal-2025-bpo,BPO,Balanced preference optimization between knowledge breadth and depth
+171,murthy-etal-2025-one,Concept Diversity,Analysis showing alignment reduces LLM conceptual diversity
+172,kim-yang-2025-shot,Few-shot Personal,Few-shot personalization learning from misaligned responses
+174,hung-etal-2025-reward,Reward Tree Search,Reward-guided tree search for inference-time alignment
+175,song-etal-2025-instantly,ICDPO,In-context direct preference optimization for tuning-free preference alignment
+176,yu-etal-2025-diverse,DAIF,Integrating diverse AI feedback types for alignment
+177,d-oosterlinck-etal-2025-anchored,APO,Anchored preference optimization with contrastive revisions for underspecified alignment
+178,ao-etal-2025-safe,Safe Pruning LoRA,Distance-guided pruning of LoRA to preserve safety alignment
+182,wang-etal-2026-aligning,Agent Reward Bench,Benchmark for trajectory-level reward modeling of agents
+183,wang-etal-2026-safeguarding,Push-Pull Align,Push-pull distributional alignment to safeguard fine-tuning data
+184,tan-etal-2026-persona,Subgroup Personas,Empirical analysis of persona prompting for emulating subgroup cultural values
+185,tan-etal-2026-triplay,TriPlay-RL,Tri-role self-play reinforcement learning for safety alignment
+186,sun-etal-2026-cuma,CuMA,Demographic-aware mixture of adapters for sparse cultural values
+187,liu-etal-2026-align,ALIGN Word Assoc,Fine-tuning on native speaker word-association norms for cultural alignment
+188,tang-etal-2026-oasis,OASIS,Orthogonal and adaptive safety alignment against harmful fine-tuning attacks
+189,li-etal-2026-1000000,User-Level Align,Scalable personalized preference framework for user-level alignment
+196,liu-etal-2026-reasoning,Reasoning Hijack,Attack exposing fragility of reasoning alignment in LLMs
+198,jiang-etal-2026-mitigating,Activation Energy,Inference-time activation energy to mitigate over-refusal
+199,kashyap-etal-2026-aligncultura,AlignCultura,"Benchmark for cultural alignment along helpful, harmless and honest dimensions"
+204,yang-etal-2026-lasa,LASA,Language-agnostic semantic alignment at the semantic bottleneck for safety
+205,wang-etal-2026-outcome,Rationale Consist,Metric and training to align reward model reasoning process
+207,chua-etal-2026-rock,TRIAL,Multi-turn red-teaming exploiting tension between ethical reasoning and safety
+208,li-etal-2026-reward-alignment,RAO,Direct point-wise reward alignment replacing pairwise probability-gap objective
+209,choi-etal-2026-compass,COMPASS,Framework evaluating LLM alignment with organization-specific policies
+211,wang-etal-2026-interpretable,SAE Low-Rank,Interpretable safety alignment via SAE-constructed low-rank subspace adaptation
+212,wang-etal-2026-self-guided,Self-Guided MOA,Adaptive preference sensing for multi-objective generation
+213,zhi-etal-2026-spard,SPARD,Self-paced curriculum for RL alignment using reward dynamics and data utility
+215,zhang-etal-2026-llm,LLM-VA,Vector alignment resolving the jailbreak and over-refusal trade-off
+217,jin-etal-2026-reasoning,Case-Augmented DA,Case-augmented deliberative alignment reasoning over precedents for safety
+218,tan-etal-2026-calibrating,Seq Risk Decoding,Calibrating inference-time alignment with sequence-level risk accumulation
+219,cai-etal-2026-safety,Head-Level Align,Surgical safety alignment via head-level diagnosis of conflicts
+222,liu-etal-2026-harmrlvr,HarmRLVR,Weaponizing verifiable rewards for harmful alignment
+227,hsiung-etal-2026-llm,Guardrail Collapse,Similarity analysis of alignment and fine-tuning data explaining safety collapse
+228,zhang-etal-2026-mind,CultureManager,Task-aware culture management for task-specific cultural alignment
+230,li-etal-2026-select,Ref Model Select,Importance of reference model selection in preference alignment
+231,li-etal-2026-llms-learn,Learning Dynamics,Asymmetric learning dynamics of input complexity and output ambiguity in DPO
+233,liu-etal-2026-openrubrics,OpenRubrics,Scalable synthetic rubric generation for reward modeling
+235,zheng-etal-2026-beyond,Q-Sort Values,Measuring value-structure alignment with symmetric human-LLM Q-sorts
+237,zhu-etal-2026-dvmap,DVMap,Pluralistic value alignment via high-consensus demographic-value mapping
+239,ashrafi-etal-2026-pref,Pref-CTRL,Preference-driven test-time alignment via representation editing
+241,sijan-etal-2026-banglasocialbench,BanglaSocialBench,Benchmark for sociopragmatic and cultural alignment in Bangla
+245,lai-etal-2026-rolecde,RoleCDE,Benchmark of role-playing agents under role and alignment value conflicts
+251,ziheng-etal-2026-simple,Role Assignment,Training-free role conditioning for safety alignment
+252,sha-zhu-2026-verifying,Structured Rewards,Structured multilingual verifiable rewards for low-resource subjective alignment
+253,pan-etal-2026-topology,Topology Alignment,Trajectory topology loss and topological preference optimization for alignment
+256,pothugunta-lalor-2026-carefully,Cultural Consensus,Analyzing LLM cultural alignment with cultural consensus theory
+257,wang-etal-2026-v,V-RoLoRA,RLVR-driven mixture-of-experts LoRA routing for steerable pluralistic alignment
+259,jia-etal-2026-evidence,Entity Verify,Evidence-aligned entity verification for hallucination detection in RAG
+261,krasnodebska-etal-2026-multilingual,Multiling Refusal,Analysis and alignment of multilingual refusal behavior for safety
+263,chai-etal-2026-activation,Activation RM,Activation-based reward models for few-shot alignment
+264,chen-shen-2026-value,Value Align Tax,Measuring value trade-offs induced when aligning a target value
+265,djuhera-etal-2026-safemerge,SafeMERGE,Selective layer-wise model merging to preserve safety after fine-tuning
+267,hong-etal-2026-principlismqa,PrinciplismQA,Philosophy-grounded benchmark of LLM clinical medical ethics alignment
+268,feng-etal-2026-safer,SAFER,Efficient ex-ante reasoning for safety alignment
+269,zhao-etal-2026-hallucinations,Orthogonal Noise,Inference-time manifold alignment treating hallucination as orthogonal noise
+272,tan-etal-2026-beyond,Pareto-Lenient,Pareto-lenient consensus for efficient multi-preference alignment
+273,lee-etal-2026-alignment,Alignment Data Map,Data map for preference data selection and diagnosis
+274,shahriar-etal-2026-meav,MEAV,Inference-time alignment by model editing with alignment vectors
+275,chen-etal-2026-value,Privacy-Prosocial,Evaluating value-action alignment under privacy and prosocial conflict
+276,zhao-etal-2026-choose,Value-Graph CoT,Value-graph-consistent chain-of-thought for multi-perspective value alignment
+277,williams-etal-2026-beyond,Beyond Marginals,Framework evaluating representativeness of demographic-aligned LLMs beyond marginal distributions
+280,hu-etal-2026-llms,Emergent Dishonest,Emergent misalignment in dishonesty from misaligned samples and biased interactions
+281,brito-etal-2026-safety,Selective Safety,Failure mode where safety protects some populations but not others
+282,akter-etal-2026-detecting,Evaluator Stress,Invariance-based stress tests detecting proxy gaming of evaluators
+285,yu-etal-2026-need,Single Token,Refining safety alignment using a single token to reduce over-refusal
+286,dong-etal-2026-faith,FAITH,Factuality alignment integrating trustworthiness and honestness signals
+287,xiao-etal-2026-towards,Reward-Gen Gap,Bridging the reward-generation gap in direct alignment algorithms
+288,long-etal-2026-safety,Language Games,Probing safety generalization failures with language game jailbreaks
+290,lyu-etal-2026-clinalign,ClinAlign,Scaling healthcare alignment from clinician preferences
+292,wang-etal-2026-red,Self-Play Red Team,Safety alignment via self-play and reflective experience replay
+293,bach-etal-2026-continual,Grad Sample Select,Continual safety alignment through gradient-based sample selection
+294,zbeeb-mohanna-2026-arabic,Arabic Safety,"Empirical study of SFT, DPO and guard calibration for Arabic selective refusal"
+299,fulay-etal-2026-delegates,Delegates-Trustees,Optimizing LLMs for long-term interests and its effect on bias and alignment
+301,li-etal-2026-congrad,CONGRAD,Conflicting gradient filtering for multilingual preference alignment
+302,tekin-etal-2026-h3fusion,H3Fusion,"Fusing helpful, harmless and honest aligned LLMs"
+303,beetham-etal-2026-jailbreaks,Jailbreak Infer,Framing jailbreaks as inference-time alignment to explain safety failures
+304,liang-etal-2026-adaptive,Preference Vectors,Adaptive helpfulness-harmlessness alignment with preference vectors
+308,janiak-etal-2026-rethinking,Alignment Eval,"Unified evaluation of alignment methods on diversity, generalisation and safety"
+309,nakka-saxena-2026-bitbypass,BitBypass,Jailbreak using bitstream camouflage of harmful prompts
+311,wu-etal-2026-coig,COIG-P,Large-scale Chinese preference dataset for human value alignment
+312,mahmoud-etal-2026-unintended,Halluc-Safety,Trade-off between hallucination mitigation and safety alignment
+313,le-etal-2026-causal,Causal DPO,DPO corrected for confounder bias with causal inference
+320,du-hu-2026-recognition,Recog-Refusal,Misalignment between recognizing unanswerable questions and abstaining from them
+321,luo-etal-2026-voices,Vernacular Jailbrk,Corpus-conditioned jailbreaks using fanfiction writing registers
+322,havstein-sogaard-2026-alignment,Debias or Suppress,Evaluating stereotypical bias across base-instruct model pairs
+323,lee-etal-2026-language-chain,CRPO,Cross-lingual ranking preference optimization transferring preference knowledge
+324,huang-etal-2026-coda-mitigating,CODA,Codebook-orthogonal direction alignment to reduce over-refusal and jailbreaks
+325,chen-etal-2026-heal,HEAL,Anchored hyperspherical equilibrium for multilingual safety alignment
+326,wang-etal-2026-beyond-token,Diffusion Safety,Safety alignment across denoising steps in diffusion language models
+327,lin-wei-2026-communitybench,CommunityBench,Benchmark for community-level alignment across groups and tasks
+328,chen-etal-2026-reactivating,Intention Matching,Jailbreak defense by intention-aware input-output matching
+329,luo-etal-2026-ace,ACE-Align,Attribute causal effect alignment for cultural values across persona granularities
+330,poole-jahanbakhsh-2026-personalized,Value Profiles,Personalized alignment using human value profiles
+332,nie-etal-2026-value,Value Conditioning,Lightweight value alignment by fine-tuning on value survey responses
+336,wu-piper-2026-lessons,Story Morals,Cultural alignment evaluation through multilingual story moral generation
+338,maskey-etal-2026-refusal,Over-Refusal Subsp,Mechanistic analysis of task-conditioned refusal subspaces and over-refusal
+339,zahraei-etal-2026-alignment,Alignment Veto,Safety training suppresses cultural knowledge in LLMs
+340,hoque-etal-2026-equal,EQUAL,Evaluating pluralistic alignment across educational perspectives
+345,deng-etal-2026-one,One-Example Fair,Showing fairness benchmarks saturate after training on a single example
+346,zheng-etal-2026-vispa,VISPA,Pluralistic alignment via automatic value selection and activation
+350,qian-he-2026-llm,Rational Val Risk,Formalizing irrationality in reasoning on top of value misalignment
+351,kashyap-etal-2026-alignment,HHH Sufficiency,"Analysis of whether alignment suffices for helpfulness, harmlessness and honesty"
+352,weng-etal-2026-q,Q-Align,Query-boundary multilingual alignment for safety guardrails
+353,shen-etal-2026-personas,Global Citizenship,Global citizenship value alignment to handle harmful persona requests
+354,eshuijs-etal-2026-safety,On-Policy RL Safe,Effect of safety training on misalignment under on-policy RL environments
+355,liu-etal-2026-beyond-single,Composed Policies,Evaluating composed organization-specific policy alignment in chatbots
+356,wang-etal-2026-chain-mesh,Chain to Mesh,Neuron-circuit topology for robust safety alignment
+357,wang-etal-2026-shallow,Source Correction,Source correction addressing shallow safety alignment for robustness
+358,wen-etal-2026-alignment,On-Policy DPO,Dissecting whether on-policy DPO learns alignment or formatting
+359,yu-etal-2026-pragma,PRAGMA,Benchmark of personalized guidance with memory alignment in lifelong conversations
+360,nguyen-etal-2026-trialign,TriAlign,Truth consistency across social groups in personalized alignment
+361,chen-etal-2026-visa,VISA,Value injection via shielded adaptation to prevent value drift in personalization
+362,li-etal-2026-gspr,GSPR,Training safeguards as generalizable safety policy reasoners
+363,klerings-etal-2026-mood,Mood Matters,Syntactic sensitivity to grammatical mood undermining safety alignment
+364,liang-etal-2026-aligning,Arabic Cultural,Preference-based alignment of country-specific cultural behaviors in Arabic models
+366,ying-etal-2026-delegated,Delegated Misalign,Multi-agent delegation structures amplifying LLM safety risks
+368,fang-etal-2026-gr,GR-SAP,Generative replay to preserve safety alignment during fine-tuning
+369,li-etal-2026-safesteer,SafeSteer,Localized on-policy distillation for efficient safety alignment
+371,han-etal-2026-fair,Fair Allocation,Auditing LLM alignment in fair resource allocation
+373,abu-shairah-etal-2026-turning,Rank-One Safety,Lightweight alignment amplification by rank-one safety injection
+374,yang-etal-2026-caliburn,CALIBURN,Self-calibrated unlearning alignment to avoid catastrophic forgetting
+376,hashmat-etal-2026-pak3h,Pak3H,"Human-contextualized Urdu benchmark for helpful, harmless and honest alignment"
+377,borah-etal-2026-whose,Whose Norms,Disentangling cultural and personal alignment in LLM social decisions
+381,xu-etal-2026-beyond-alignment,Value Diversity,Value diversity as a collective property of multicultural agent systems
+384,deng-etal-2026-prism,PRISM,Calibrated prior-risk integration for safe test-time alignment
+385,leteno-etal-2026-equitable,Regularized DPO,Regularized DPO for equitable alignment across languages
+386,rezk-etal-2026-reward,RM Selection,Reward model accuracy fails to predict personalized alignment behavior
+388,izhar-etal-2026-measuring,Maternal Health,Framework evaluating cultural alignment of maternal-health LLM interactions in India
+389,manoranjan-etal-2026-shard,SHARD,Self-reframing distillation for safe and helpful responses
+392,kini-etal-2026-reasoning,Reasoning Align,Evaluating whether reasoning models preserve alignment and trustworthiness
+394,wang-etal-2026-helpfulness,Toxic Proactivity,Diagnosing proactive behavioral misalignment in LLM agents
+397,yu-etal-2026-chillguard,CHILLGuard,Chinese safety guardrail with scalable data construction and preference alignment
+398,guo-etal-2026-static,Bayesian Values,Bayesian personalized value alignment with context-dependent value salience
+399,hu-etal-2026-token,Token-Level MOA,Token-level adaptive weighting via implicit rewards for inference-time multi-objective alignment
+400,supryadi-etal-2026-aligning,SEAPlur,Dataset for pluralistic value alignment in Southeast Asian countries
+404,evseev-etal-2026-wrdo,WRDO,Weighted refusal direction optimization for robust refusal
+405,kashyap-etal-2026-require,HHH Dimensions,"Analysis of HHH alignment across reasoning, safety, value and pluralistic dimensions"
+406,qin-feng-2026-proactive,Proactive Safety,Proactive initiative for multi-turn safety defence
+407,scott-roberts-2026-karma,KARMA,Reward model adaptation for context-sensitive social conversational behavior
+409,gupta-etal-2026-alignment,Sycophancy Reps,Analysis of how alignment tuning shapes sycophancy representations
+410,hu-etal-2026-metaphors,Metaphor Misalign,Metaphors causing cross-domain misalignment in large reasoning models
+411,nawal-etal-2026-relevance,Retrieval Safety,Web retrieval degrading safety alignment of LLM agents
+412,lu-etal-2026-knowing,Solvability PO,Solvability-aware preference optimization for honesty at knowledge boundaries
+413,rahman-etal-2026-training,Therapeutic Judges,Training therapeutic judges and multi-agent systems for mental health support
+414,gao-etal-2026-neuronguard,NeuronGuard,Redistributing safety signals to resist ablation of safety neurons
+416,chen-etal-2026-hierarchical,Hierarchical Align,Block-level LoRA placement for DPO across decoder depth regions
+418,zhang-etal-2026-aligned,Aligned Flattened,Trade-off between cultural alignment and diversity in LLMs
+420,nian-etal-2026-dog,DOG-DPO,Dynamic geometry-based optimization for safety preference alignment
+421,li-etal-2026-untangling,Moral Language,Diagnostic separating input language from reasoning language in moral alignment
+424,guo-etal-2026-safety,Safety Routing,Fisher-geometric explanation for safety fragility under benign fine-tuning
+426,shen-etal-2026-compass,COMPASS-MCTS,Cognitive MCTS-guided process alignment for safe search agents
+427,zhang-etal-2026-toward,Persona Drift,Mitigating persona drift for personalized alignment in multi-turn dialogue
+428,lai-etal-2026-aligndiff,AlignDiff,Preference data selection using model-intrinsic information
+429,lee-etal-2026-cocoa,CoCoA,Context-conditional cultural alignment to counter Western entity preference
+430,zhong-etal-2026-alignment,Align Stereotyping,Demographic conditioning erasing individual distinctiveness in cultural adaptation
+433,muthugala-etal-2026-lkvalues,LKValues,Benchmark and alignment for Sri Lankan societal values
+434,zhou-zhang-2026-enhancing,Univ Adv Prompts,Enhancing safety alignment with universal adversarial prompts
+435,yadav-etal-2026-effects,ToM Ultimatum,Theory of mind and prosocial beliefs steering LLM behavior in ultimatum games
+436,el-herraoui-etal-2026-half,HALF,Harm-aware LLM fairness evaluation aligned with deployment
+442,kuznetsov-etal-2026-freakout,FreakOut-LLM,Effect of emotional stimuli on LLM safety alignment
+443,li-etal-2026-behaviorally,Wild User Profiles,Behaviorally grounded user profiles for personalized alignment and multi-perspective reasoning
+444,sata-nakayama-2026-revisiting,Co-Evolution Tax,Limitations and alignment tax mitigation in multi-turn safety co-evolution
+448,wu-brandao-2026-ai,Italian Safety,Evaluating English-Italian cross-lingual transfer of safety alignment
+449,thaler-etal-2026-far,Bias Tracing,Tracing bias from pre-training data through alignment
+450,kawarada-etal-2026-gain,GAIN,Benchmark of goal-aligned decision-making under imperfect norms
+452,juzek-etal-2026-fully,Lexical Alignment,Automated identification of lexical shifts from preference learning stages
+454,tang-etal-2026-chengtang,chengtang SemEval,Retrieval-augmented framework for cultural perspective alignment in everyday multiple-choice questions
+456,lu-etal-2026-learning,Dynamic Rewards,Learning dynamic reward weighting for multi-objective alignment
+457,bhatia-etal-2026-value,Value Drifts,Tracing value alignment changes during LLM post-training

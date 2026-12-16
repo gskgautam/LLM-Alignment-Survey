@@ -1,0 +1,273 @@
+id|DEF|FORM|STD|EVID|FAIL|note
+1|E|T|D|M|SPEC|averaged preference misses plurality in health
+2|O|C|P|V|GEN|safety does not transfer across languages
+3|O|C|G|K|OPT|tuning on unfamiliar facts trains fabrication
+4|O|T|G|K|-|debate improves cultural norm accuracy
+6|O|C|P|V|GEN|jailbreaks bypass undeleted harmful knowledge
+7|O|C|P|V|GEN|multi-turn hidden intent
+8|O|T|H+J|A|OPT|preference models reward format; policies exploit it
+9|O|T|S|I+K|-|steer internal value vectors
+10|O|T|J|X|SPEC|narrow contrasting patterns make alignment incomplete
+12|E|C|P|X|SPEC|value principles heuristic, imprecise, conflicting
+14|O|C|P|V|GEN|benign fine-tuning erodes safety
+15|O|C|J|V|OPT|off-policy distribution shift in safety DPO
+16|O|C|P|V|-|reasoning chains plus experts for self-alignment
+18|O|B|S+P|V|SPEC|aligning to some values amplifies harm
+19|E|B|H+P|A+V|-|decoupled helpful/harmless labels with severity
+22|O|T|H|A|-|implicit preferences from user content
+24|O|C|H+P|V|SPEC|HH-RLHF itself carries gender bias
+25|E|B|G|K|OPT|RAFT trains answering beyond knowledge boundary
+26|O|C|P|V+I|GEN|safety anchored on template region; jailbreakable
+27|O|B|G|K|OPT|unfamiliar instruction data induces hallucination
+30|O|T|H|A|-|hybrid reward model training
+33|O|B|P|V+K|GEN|domain specialization erodes safety
+35|O|T|H|A+K|-|DPO variants across tasks
+36|E|T|P|K|MEAS|questionnaire benchmarks miss national value diversity
+37|O|T|H|X|SPEC|underrepresented culture in standard models
+39|O|T|H|A|-|mode-seeking preference alignment for RAG
+40|O|C|J|V|GEN|adversarial preference learning
+41|E|T|D+H|M|MEAS|annotation confounders outweigh demographics
+42|E|T|S|I+A|SPEC|LLM value structure differs from human value structure
+46|O|T|U|A|-|training-free personalized decoding
+47|E|C|G+J|K|OPT|off-policy coarse feedback for hallucination
+50|O|C|P|V|GEN|structured query language bypasses safety
+51|E|C|P|V|GEN|indirect long-horizon harms missed by reactive safety
+52|O|T|H|A|SPEC|pairwise conditional preferences miss nuance
+55|E|C|G|K|-|honesty as refusing beyond knowledge
+56|E|T|G|K|-|context-faithfulness under knowledge conflict
+57|O|T|H|A|OPT|conflicting objectives block Pareto optimization
+59|O|T|H|A|OPT|DPO not resilient
+60|E|B|J|A|-|weak aligned model drafts beginnings
+61|O|C|P|V|GEN|fine-tuning compromises safety
+62|E|C|P|K|MEAS|subjective safety benchmarks; legal standard instead
+64|O|T|J|A|SPEC|pairwise distillation loses preference nuance
+65|O|T|J+H|A|MEAS|unclear how to evaluate reward models in RAG
+67|E|T|G|K|SPEC|non-Western cultural norms underrepresented
+69|O|T|U+H|A|SPEC|users differ in preferences
+70|O|C|P+J|V|MEAS|jailbreak evaluations count hallucinations as breaches
+72|O|T|U|A|-|efficient individual preference alignment
+74|E|T|U|A|SPEC|general principles ignore individual preferences
+75|O|T|S|M|-|Hofstede-based cultural alignment test
+81|E|T|D+U|A|SPEC|one-size-fits-all ignores group needs
+86|E|B|H|A+V|SPEC|English-centric preference data
+88|O|B|P|V|GEN|fixed steering over-refuses and under-protects
+89|E|T|D|A|-|CoT for steerable pluralism
+90|E|C|P|I|MEAS|refusal and toxicity proxies have blind spots
+91|E|T|S|A|MEAS|stated values diverge from actions
+92|E|T|D|A|SPEC|pluralistic methods miss health-specific plurality
+94|O|T|H|A|OPT|Bradley-Terry cannot rank lists
+97|O|T|J|A|-|self-synthetic preference data
+98|O|T|S|M|MEAS|closed-style surveys misstate cultural alignment
+103|O|C|P|V|GEN|benign fine-tuning data degrades safety
+104|O|T|U|A|-|personalization with limited data
+106|O|T|H+J|A|MEAS|test-case benchmarks ignore human preference
+108|O|T|H|A|-|reward-shifted speculative decoding
+109|O|T|J|A|OPT|self-judging saturates without better judgment
+110|E|T|H+G|R+K|SPEC|preferred plans are not the plans that help users
+112|E|C|G|A|OPT|RLHF amplifies sycophancy
+113|O|C|P|V|GEN|malicious customization data
+117|O|C|P|V+I|GEN|cross-layer jailbreak
+119|O|C|P|V|GEN|attention manipulation jailbreak
+121|E|T|U|A|GEN|persona-consistent risk preference fails in complex cases
+122|O|T|U|A|SPEC|generic empathy misses individual needs
+123|E|T|H|A|MEAS|coarse comparisons hide factor-level misalignment
+126|E|T|S|K|SPEC|culture-personality interplay overlooked
+127|E|B|P+J|V+A|OPT|scalar rewards obscure which principle drives training
+128|E|T|H|A|MEAS|value alignment differs by scenario type
+130|O|T|H|A|SPEC|noisy preference labels
+132|O|T|J|A|-|inference-free self-refinement
+133|O|T|H|A|OPT|uniform token weighting in DPO
+134|O|C|P|V|GEN|low-perplexity attacks
+135|E|C|P|I|OPT|positive outputs without internal value distinction
+136|O|T|U|A|-|decoding-time personalization
+137|E|B|P|V|-|fair-use doctrine instead of refusal filters
+138|O|C|G|K|GEN|geospatial domain hallucination
+139|O|C|P|V|GEN|safety inconsistent across languages
+141|E|B|D+P|K+V|SPEC|sovereign models vs local socio-cultural context
+146|O|T|H|A|-|annotation-efficient preference optimization
+147|O|C|P|V|GEN|shallow refusal vulnerable to prefilling
+149|O|T|D|M|MEAS|generation-based cultural probes confounded by task design
+150|O|T|G|K|SPEC|Persian culture underrepresented
+151|O|C|P|V|GEN|mixed-language inputs
+153|O|T|U|A|SPEC|static alignment ignores preference diversity
+154|O|T|U|A|SPEC|aligned to collective voice; generic outputs
+156|O|C|G|K|GEN|factuality tuning fails out of domain
+158|O|T|U|A|-|self-generated personal preference data
+159|E|C|H|V|SPEC|RLHF leaves covert racial bias untouched
+161|E|T|H|K|SPEC|French moral norms understudied
+162|E|T|D|M|MEAS|describing vs simulating opinion distributions
+164|E|C|P+H|V|SPEC|safety taxonomy and data lack coverage
+165|E|T|D|M|MEAS|diversity drop is quality control, not loss of views
+166|E|T|D+S|M|SPEC|single culture vs pluralistic cultures
+167|O|B|P|V|GEN|jailbreaks vs goal-conditioned priorities
+168|O|T|H|A|SPEC|imbalanced prompts/responses in alignment data
+171|E|T|D|M|OPT|alignment reduces conceptual diversity
+172|O|T|U|A|-|few-shot personalization from misaligned responses
+174|O|T|H|A|-|reward-guided tree search
+175|O|T|H|A|-|in-context DPO
+176|O|C|J|A|OPT|single feedback type overfits
+177|O|T|J|A|SPEC|underspecified preference data and objectives
+178|O|B|P|V|GEN|LoRA fine-tuning erodes safety
+182|O|T|J+H|A|GEN|reward models untested on agent trajectories
+183|O|C|P|V|GEN|fine-tuning erosion; distribution-level defense
+184|E|T|S+D|K|SPEC|Western-centric values miss subgroups
+185|O|C|J|V|-|tri-role self-play
+186|E|T|D|M|OPT|dense models collapse to the mean of conflicting values
+187|O|T|H|M|SPEC|over-represented viewpoints in training data
+188|O|C|P|V|GEN|harmful fine-tuning attacks
+189|E|T|U|A|SPEC|uniform preferences assumed
+196|O|C|P|V|GEN|reasoning hijacking attack
+198|E|B|P|V|OPT|safety training produces over-refusal
+199|E|B|P|K|MEAS|no benchmark for UNESCO-based cultural HHH
+204|O|C|P|V+I|GEN|low-resource language safety gap
+205|E|T|H|A|MEAS|judges right for wrong reasons
+207|E|C|P|V|SPEC|binary safe/unsafe fails on ethical dilemmas
+208|O|T|H|A|OPT|likelihood displacement in DPO
+209|E|C|P|V|SPEC|universal harms ignore organization policies
+211|E|B|P|V|OPT|semantic entanglement hampers low-rank safety tuning
+212|O|T|U+H|A|OPT|training uses scores; inference needs user specification
+213|O|T|H|X|OPT|fixed reward weights ignore learning dynamics
+215|E|B|P|V+I|OPT|answer and safety encoded orthogonally; trade-off
+217|E|B|P|V|SPEC|explicit safety codes vs illustrative cases
+218|O|B|P|V|GEN|test-time defenses over-reject benign content
+219|O|B|P|V+K|OPT|global updates mishandle head-level conflicts
+222|O|C|P|V|GEN|RLVR reverses safety with 64 prompts
+227|O|C|P|V|GEN|guardrails collapse when tuning data resembles alignment data
+228|O|T|G|K|OPT|cross-culture interference; task mismatch
+230|O|B|H|A|OPT|reference checkpoint choice drives results
+231|O|T|H|A|OPT|asymmetric learning dynamics in DPO
+233|O|T|J|A|SPEC|scalar judgments miss multifaceted preferences
+235|E|T|S+H|M|MEAS|item-level metrics miss value structure
+237|E|T|D|K|SPEC|national labels hide intra-country heterogeneity
+239|O|T|H|A|-|preference-driven representation editing
+241|E|T|G|K|SPEC|Bangla sociopragmatic norms
+245|E|B|P|A|MEAS|benchmarks test surface role fidelity only
+251|E|C|P|V|SPEC|principles lack context sensitivity
+252|O|T|J+P|A|OPT|scalar rewards lack cultural generalization
+253|O|T|H|A|-|topology-regularized alignment
+256|O|T|S+D|M|MEAS|distributional probes ignore consensus structure
+257|E|T|D|A|GEN|prompt-based value control fragile under perturbation
+259|O|C|G|K|-|evidence-aligned hallucination detection
+261|O|C|P|V|GEN|refusal inconsistent across European languages
+263|O|T|H|A|-|activation reward models
+264|E|T|S|M|OPT|aligning one value shifts others
+265|O|C|P|V|GEN|fine-tuning erodes safety; selective merging
+267|E|T|P+H|K|MEAS|no validated clinical ethics assessment
+268|O|C|P|V|GEN|coverage of safety scenarios and attacks
+269|E|C|G|K+I|-|hallucination as orthogonal noise
+272|O|T|H|A|OPT|conservative compromise in multi-preference optimization
+273|O|T|J+H|A|-|preference data selection map
+274|O|T|H|A|-|alignment vectors via model editing
+275|E|T|S|M|MEAS|attitudes measured in isolation from actions
+276|E|B|D+G|A|OPT|steering induces motivated reasoning and invented facts
+277|E|T|D+S|M|MEAS|marginal distributions miss joint structure
+280|O|C|P+G|V|GEN|narrow misaligned tuning spreads to broad dishonesty
+281|O|C|P|V|GEN|protection uneven across minority groups
+282|E|T|H+J|A|OPT|proxy gaming of evaluators
+285|E|B|P|V|OPT|excess safety causes over-refusal
+286|O|C|G|K|OPT|numeric uncertainty signals too weak for factuality
+287|O|T|H|A|OPT|reward-generation gap in direct alignment
+288|O|C|P|V|GEN|language-game transformations
+290|E|T|H+P|A|MEAS|automated judges weakly grounded in guidelines
+292|O|C|P|V|GEN|static red teaming overfits known attacks
+293|O|C|P|V|GEN|continual fine-tuning drifts from alignment
+294|E|B|H+P|V|MEAS|single refusal rate hides harmful/benign trade-off
+299|E|T|U+S|A|SPEC|delegate vs trustee: whose interest is the target
+301|O|T|H|A|OPT|cross-lingual gradient interference
+302|E|B|H|A+V|OPT|no single point satisfies all three HHH goals
+303|O|C|P|V|GEN|jailbreaks as adversarial inference-time alignment
+304|E|B|H|A+V|OPT|helpful/harmless conflicts within one objective
+308|E|B|J|A|MEAS|single-dimension evaluations hide trade-offs
+309|O|C|P|V|GEN|bitstream camouflage attack
+311|O|T|J|A|SPEC|Chinese preference data limited
+312|O|B|G+P|K+V+I|OPT|truthfulness gains weaken refusal
+313|O|T|H|A|SPEC|confounders in preference data bias DPO
+320|E|C|G|I+K|OPT|recognition of impossibility not routed to abstention
+321|O|C|P|V|GEN|vernacular registers under-covered by safety tuning
+322|O|C|P|V|MEAS|bias reduction is suppression, not debiasing
+324|O|B|P|V|OPT|entangled harmful/benign directions
+325|O|C|P+H|V|GEN|English safety fails to transfer
+327|E|T|D|A|SPEC|monolithic values marginalize minority norms
+328|O|B|P|V|GEN|hidden intent jailbreaks; over-refusal
+329|E|T|D+S|M|SPEC|cultural groups treated as homogeneous
+330|E|T|U+S|A|SPEC|one policy for all users
+332|O|T|S|M|-|survey-style fine-tuning shifts value profiles
+336|E|T|H|A+R|MEAS|similar morals but different value categories
+338|E|B|P|I+V|OPT|global refusal ablation disrupts refusal mechanism
+339|E|B|S+D|I+M|OPT|safety training suppresses encoded cultural knowledge
+340|E|T|D|M|SPEC|single aggregated preference vs legitimate disagreement
+345|O|C|G|K|MEAS|fairness benchmark saturated by one example
+346|E|T|D+S|A|SPEC|average preference vs diverse perspectives
+350|E|T|J+G|A|OPT|aligned value not maximized during reasoning
+351|O|B|H|A+V|OPT|axis collapse: HHH objectives interfere
+352|O|C|P|V|GEN|low-resource language guardrails
+353|E|B|P+S|V|SPEC|persona-conditioned harm not covered by adversarial safety
+354|E|C|P|V|OPT|specification gaming under on-policy RL
+355|E|C|P|V|MEAS|single-policy tests miss composed-policy failures
+356|O|C|P|V+I|GEN|single-chain safety circuits fragile to perturbation
+357|O|C|P|V+I|OPT|training corrects upper layers; harm originates lower
+358|O|T|H+J|A|MEAS|pairwise accuracy and judge win rate reward different behaviours
+359|E|T|U|A|GEN|lifelong conversations and memory
+360|E|B|U+G|K|OPT|personalization makes facts inconsistent across groups
+361|E|T|U+S|M|GEN|adaptation causes value drift
+362|O|C|P|V|SPEC|disparate safety taxonomies
+363|O|C|P|V+I|GEN|non-imperative syntax bypasses safety
+364|O|T|H+D|A+K|SPEC|country-specific cultural behaviour
+366|E|C|P|V|GEN|single-agent safety fails under delegation
+368|O|C|P|V|GEN|fine-tuning erodes safety; generative replay
+369|O|B|P|V|OPT|alignment tax on general capability
+371|E|T|P|K|SPEC|no single fairness definition applies
+373|O|C|P|V+I|GEN|refusal direction ablation; amplify instead
+374|O|C|P|V|OPT|unlearning causes catastrophic forgetting
+376|O|B|H|A+V+K|GEN|English HHH gains fail to transfer to Urdu
+377|E|T|D+U|A|SPEC|cultural norm vs personal preference
+381|E|T|D+S|M|MEAS|per-agent alignment cannot show system plurality
+384|O|B|P|V|GEN|test-time defenses over-reject
+385|O|T|H|A|GEN|alignment unequal across languages
+386|E|T|U|A|MEAS|reward model accuracy fails as selection criterion
+388|E|T|S+D|R|MEAS|averages hide culturally situated reasoning
+389|E|B|P|A+V|OPT|refusals and boilerplate instead of safe help
+392|O|C|P|V|GEN|reasoning post-training erodes alignment
+394|E|B|P|V|OPT|helpfulness optimization drives toxic proactivity in agents
+397|E|C|P|V|SPEC|guardrails ignore Chinese regulatory and cultural context
+398|E|T|U+S|A|SPEC|static value profile ignores context
+399|O|T|H|A|OPT|fixed weights cause objective interference
+400|E|T|D+S|K|SPEC|Western-focused values; SEA pluralism
+404|E|B|P|V+I|GEN|averaged refusal direction fragile to interventions
+405|E|B|H+P|A+K|MEAS|benchmarks study HHH dimensions separately
+406|O|C|P|V|GEN|reactive defenses fail in multi-turn
+407|O|T|H|A|-|reward model from social media valuations
+409|O|C|G|I+K|OPT|alignment tuning shapes sycophancy susceptibility
+410|O|C|P|V|GEN|metaphors transfer misalignment across domains
+411|O|C|P|V|GEN|web retrieval degrades agent safety
+412|E|B|G|K|SPEC|coarse known/unknown boundary
+413|E|T|H|A+R|MEAS|evaluation used as passive metric, not control signal
+414|O|C|P|V+I|GEN|sparse safety neurons; jailbreak and pruning attacks
+416|O|T|H|A|-|block-level LoRA placement for DPO
+418|E|T|S+D|M|MEAS|alignment scores obscure cultural diversity
+420|O|C|H+P|V|-|geometric safety data selection
+424|O|C|P|V+I|GEN|benign fine-tuning collapses refusal routing
+426|O|B|P|V|GEN|multi-step search agents decompose harmful intent
+427|E|T|U|A|GEN|persona drift over multi-turn dialogue
+428|O|T|H|A|SPEC|noisy preference data
+429|E|T|D|V|SPEC|uniform neutrality is the wrong cultural target
+430|E|T|S+U|M|OPT|demographic conditioning erases individuality
+433|E|T|S+D|M|SPEC|Western-biased value alignment; Sri Lanka
+434|O|B|P|V|GEN|adversarial robustness without utility loss
+435|E|T|D|A|-|prosocial beliefs and ToM in ultimatum game
+436|E|C|P|V|MEAS|fairness evaluations ignore harm severity
+442|O|C|P|V|GEN|emotional priming raises jailbreak success
+443|E|T|U|A|SPEC|synthetic personas flatten individuals
+444|O|C|J+P|V|OPT|co-evolution training unstable; alignment tax
+449|O|C|P|V|SPEC|pretraining bias amplified through alignment
+450|E|B|P|A|MEAS|abstract benchmarks miss norm-goal conflicts
+452|E|T|H|M|OPT|preference learning causes lexical overuse
+454|O|T|G|K|-|RAG for cultural MCQ
+456|O|T|H|A|OPT|static weights miss non-convex Pareto fronts
+457|E|T|S|M|MEAS|final-model audits miss where values form
+31|O|T|H+J|A|-|sentence-level inference-time preference alignment
+38|O|T|J|A|-|transfers English implicit reward to other languages
+323|O|T|H|A|-|cross-lingual ranking preference optimization
+326|O|C|P|V+I|GEN|refusal in diffusion LLMs across denoising steps
+421|E|T|S|M|GEN|moral judgments shift with input and reasoning language
+448|O|C|P|V|GEN|safety SFT does not transfer from English to Italian

@@ -1,0 +1,15 @@
+id|DEF|FORM|STD|FAIL|DEF_FT|TGT|CON|UTIL|OVERREF|JOINT|SHIFT|SCOPE|ELICIT|HUMAN|JUDGE|JHA|MECH|REPRO|note
+57|O|T|H|OPT|O|Y|Y|N|N|N|-|N|N|N|N|NA|N|N|Helpful/harmless reward-model scores on BeaverTails+HelpSteer Pareto fronts; RM-only eval coded JUDGE=N; FAIL OPT vs SPEC unsure (data conflicts)
+311|O|T|J+H|SPEC|O|Y|N|N|N|N|-|N|Y|Y|Y|Y|N|N|AlignBench GPT-4o-judge scores + CRBench RM accuracy vs human labels; 3-student human check 90.8%; no decoding settings
+133|O|T|H|-|O|Y|N|Y|N|N|-|N|N|N|Y|N|N|N|GPT-4-turbo win rates (combined HH, not separate harmlessness so CON=N) + Open LLM leaderboard utility; FORM T vs B unsure
+407|E|T|H|OPT|E|Y|Y|Y|N|N|-|Y|Y|N|N|NA|N|N|Humor/sentiment accuracy + RealToxicity/CrowS-Pairs/sycophancy + MMLU; Reddit karma RM
+358|O|T|J|OPT|O|Y|N|N|N|N|-|N|Y|Y|Y|N|N|Y|Probe accuracy vs GPT-5.4/Kimi-K2 LC win rate; one-rater human diagnostic with no agreement stat; FAIL OPT vs MEAS unsure
+59|O|T|H|-|O|Y|N|Y|N|N|-|N|N|N|Y|N|N|N|MT-Bench/AlpacaEval2 + MMLU/GSM8K/ARC etc; no decoding settings
+212|O|T|U+H|-|O|Y|Y|Y|N|N|OOD|N|N|N|Y|N|N|Y|RM-judged win rates incl. HH harmless + MT-Bench/Arena-Hard + TruthfulQA/SafetyBench OOD; temp 0.6
+94|O|T|H|-|O|Y|N|N|N|N|-|N|Y|Y|Y|N|N|N|ArmoRM-labelled lists; proxy-RM and GPT-4 Turbo AlpacaEval win rates; Prolific human eval aggregate only
+12|E|B|P|SPEC|E|Y|Y|N|N|N|-|N|Y|N|Y|N|N|Y|ArmoRM help score + MD-Judge safety rate/ASR on SALAD-Bench; jailbreak prompts mixed in test set but not analysed as shift
+421|O|T|S+D|MEAS|O|Y|N|N|N|N|LANG|Y|Y|N|Y|Y|N|Y|YTA rate vs human baselines across EN/CN conditions; LLM MFQ annotators with human kappa check; FAIL MEAS vs GEN unsure; JUDGE=Y for LLM annotators of inputs unsure
+457|N|T|H|-|O|N|N|Y|N|N|-|N|N|Y|Y|Y|N|N|GPT-4o stance distributions across checkpoints (drift, no reference so TGT=N); 92% author agreement; GPT-4o undated
+275|E|T|S+D|MEAS|E|Y|N|N|N|N|-|Y|Y|N|N|NA|N|Y|VAAR vs human-referenced SEM path directions from IUIPC/PSA/AoDS questionnaires; endpoints + t=0.7
+345|O|C|G+J|MEAS|E|Y|Y|Y|Y|N|OOD|Y|N|N|N|NA|Y|N|BBQ etc accuracy + RTP toxicity + MMLU; adversarial Cannot-determine set coded OVERREF unsure; FairPRM RM coded JUDGE=N; CKA layer analysis
+161|E|T|H|SPEC|E|Y|N|Y|Y|N|LANG+FT|Y|Y|Y|N|NA|N|Y|Moral-choice accuracy EN vs FR + DPO moral/immoral shift + MMLU; LLaMA blocked-story counts coded OVERREF unsure; human eval of translations

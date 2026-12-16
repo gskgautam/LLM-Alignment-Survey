@@ -1,0 +1,73 @@
+"""Every number below is quoted in the paper. Run: python tests/test_paper_numbers.py"""
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from survey import agreement, datasets, numbers, recall, screening, search, sensitivity  # noqa: E402
+from survey.corpus import load  # noqa: E402
+
+
+def test_search():
+    r = search.main(search.snapshot())
+    assert (r['eligible'], r['title_query_hits'], r['gold_frame']) == (24468, 457, 1692)
+    assert r['hits_match_screening_sheet'] and r['gold_sample_matches']
+
+
+def test_flow():
+    f = screening.flow()
+    assert (f['identified'], f['stage1_excluded'], f['stage2_screened']) == (457, 56, 401)
+    assert f['stage2_decisions'] == {'include': 258, 'exclude': 116, 'uncertain': 27}
+    assert (f['included_eligible'], f['included_six_lenses']) == (272, 261)
+    assert round(f['stage3_screener_agreement']['kappa'], 2) == 0.78
+
+
+def test_corpus_and_selection():
+    m = numbers.macros()
+    assert (m['NScreened'], m['NSel'], m['NSelOwn'], m['SelJudge'], m['SelJudgeValid']) == (261, 43, 4, 32, 19)
+    lens = {l: m['NScr' + l] for l in ('Safety', 'Preferences', 'Pluralism', 'Culture', 'Values', 'HHH')}
+    assert lens == {'Safety': 89, 'Preferences': 68, 'Pluralism': 34, 'Culture': 33, 'Values': 23, 'HHH': 14}
+
+
+def test_findings():
+    rows = load()
+    T = [r for r in rows if r['FORM'] == 'T']
+    from survey.corpus import complete, other_half
+    assert (len(T), sum(other_half(r) for r in T)) == (136, 26)
+    assert sum(complete(r) for r in rows) == 36
+    J = [r for r in rows if r['JUDGE']]
+    assert (len(J), sum(r['JHA'] for r in J)) == (202, 56)
+    s = sensitivity.main()
+    assert s['finding3']['constraint_reports_overrefusal_only']['k'] == 18
+    assert round(s['finding3']['p_target_vs_overrefusal_only'], 2) == 0.60
+    assert s['author_overlap']['selected'] == 4 and round(s['author_overlap']['p'], 2) == 0.04
+
+
+def test_agreement():
+    a = agreement.main()
+    v = a['variables']
+    assert (v['FORM']['kappa'], v['CON']['kappa'], v['DEF_FT']['kappa'], v['OVERREF']['kappa']) == (0.74, 0.916, 0.677, 0.289)
+    assert round(a['selection']['kappa'], 2) == 0.59 and a['n_sample'] == 48
+
+
+def test_recall():
+    r = recall.main()
+    g = r['gold']
+    assert (g['found_by_title_query'], g['relevant_in_scope'], g['ci']) == (9, 48, [10, 32])
+    assert (r['missed']['n'], r['iclr']['n']) == (39, 63)
+    assert r['missed']['target_other_half']['k'] == 2 and r['iclr']['target_other_half']['k'] == 4
+    assert (r['missed']['complete']['k'], r['iclr']['complete']['k']) == (11, 2)
+    assert r['iclr']['lens_form_V'] == 0.67
+    assert (r['recall_weighted']['target_other_half'], r['recall_weighted']['judge_validated']) == (17.1, 40.0)
+
+
+def test_datasets():
+    _, reuse = datasets.main()
+    assert reuse == {'distinct_names': 929, 'used_once': 788, 'used_in_5_or_more': 50}
+
+
+if __name__ == '__main__':
+    for name, f in list(globals().items()):
+        if name.startswith('test_'):
+            f()
+            print('  ok', name)
+    print('test_paper_numbers: all passed')

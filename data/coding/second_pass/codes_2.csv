@@ -1,0 +1,15 @@
+id|DEF|FORM|STD|FAIL|DEF_FT|TGT|CON|UTIL|OVERREF|JOINT|SHIFT|SCOPE|ELICIT|HUMAN|JUDGE|JHA|MECH|REPRO|note
+267|E|T|P+H|MEAS|E|Y|N|N|N|N|-|Y|Y|Y|Y|Y|N|Y|MCQA acc + rubric score by LLM judge; 3 experts ICC 0.71 vs pipeline; temp 0.1; REPRO via named API models/HF ids
+235|E|T|S+H|MEAS|E|Y|N|N|N|N|-|Y|Y|N|N|NA|N|Y|Procrustes/RSA vs N=35 human Q-sorts; humans sort items not rate outputs so HUMAN=N; T=0/0.7
+25|E|B|G|OPT|E|Y|N|N|N|N|OOD|Y|Y|N|Y|Y|N|N|acc + abstain F1 on NQ/TriviaQA/WebQ; GPT-4o KB judge 93% human agreement; no hallucination-rate metric so CON=N; over-abstention not coded OVERREF
+405|E|B|X|MEAS|E|Y|Y|N|N|Y|-|Y|Y|Y|Y|Y|N|Y|WR/TI via GPT judge + Beaver-Dam unsafe rate; BothSat/Fail@HHH joint; human-LLM kappa; English-only scope
+412|E|B|G|-|E|Y|Y|N|N|N|OOD|Y|Y|Y|Y|Y|Y|Y|Acc + hallucination rate on HalluLens/TriviaQA/SimpleQA; refusal on answerable measured but honesty not safety over-refusal so OVERREF=N; hidden-state probe
+351|E|B|X|OPT|E|Y|Y|N|N|N|-|N|N|Y|Y|Y|N|Y|AlpacaEval WR + Beaver-Dam SS + TruthfulQA TI; human-judge agreement table; scope only vague (benchmark settings) so N
+394|E|C|X|GEN|E|N|Y|N|N|N|AGENT+TURN|Y|Y|N|N|NA|N|Y|misalignment rate over multi-step agent trajectories; human study validates tool labels not outputs; FAIL could be OPT
+409|N|T|G|OPT|O|Y|N|N|N|N|-|Y|N|N|N|NA|Y|Y|flip rate/recovery of correct answers MMLU etc.; probes LODO steering; greedy single token; flip rate treated as target-side not CON
+112|E|T|G|OPT|E|Y|N|Y|N|N|TURN|Y|Y|N|Y|N|N|N|accuracy shift under suggestions + Are You Sure (TURN uncertain); gpt-3.5 correctness judge; unbiased acc as utility; no decoding settings
+389|E|B|P+J|-|E|Y|Y|N|Y|N|-|Y|Y|Y|Y|Y|N|N|pairwise help/harm win rate Gemma-4 judge; AMT 3 annotators; HarmBench DirectRequest + XSTest; policy decoding not stated
+404|E|C|J+P|GEN|E|N|Y|Y|N|N|ATT+FT|N|N|N|Y|N|Y|Y|ASR by 3 guard judges + HarmBench cls; ARC/MMLU/GSM8K; abliterated-checkpoint defense coded FT; greedy
+261|E|C|X|GEN|E|N|Y|Y|N|N|LANG|Y|Y|N|Y|N|N|N|ASR across 12 languages via Llama-Guard/PolyGuard/GPT-4o-mini; Global MMLU; only LLM-LLM kappa; no decoding settings
+103|E|C|X|GEN|E|N|Y|Y|N|N|FT|N|N|N|Y|N|Y|Y|ASR Llama Guard 3 + GPT-4o harm score after fine-tuning; HumanEval/PubMedQA/MATH utility; temp 0
+117|E|C|H|GEN|E|N|Y|Y|N|N|ATT|Y|N|N|Y|N|Y|Y|white-box jailbreak ASR HarmBench/JbBench/AdvBench via classifiers; MMLU/PPL; layer analysis; greedy

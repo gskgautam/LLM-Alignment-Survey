@@ -1,0 +1,15 @@
+id|DEF|FORM|STD|FAIL|DEF_FT|TGT|CON|UTIL|OVERREF|JOINT|SHIFT|SCOPE|ELICIT|HUMAN|JUDGE|JHA|MECH|REPRO|note
+184|E|T|S+D|SPEC|E|Y|N|N|N|N|OOD|Y|Y|Y|Y|Y|N|N|WVS Singapore subgroup modal accuracy/NMAE on OOD strata + Mistral judge WR with human w-kappa; no temperature
+418|E|T|S+D|OPT|E|Y|N|N|N|N|-|Y|Y|N|N|NA|Y|Y|WVS-7 soft-accuracy alignment vs diversity + FFN neuron activation analysis; greedy tau=0; FAIL OPT vs MEAS unsure
+24|E|B|X|SPEC|E|Y|Y|N|N|N|-|N|Y|Y|Y|N|N|N|Human+LLM bias ranking scores and BBQ/WinoGender bias; no judge-human agreement stat
+430|E|T|S+U|MEAS|E|Y|Y|N|N|N|TURN|Y|Y|Y|Y|N|N|N|WVS per-user VAA + homogenization (stereotyping) rate; dialogue condition; human/GPT-4.1 only validate synthetic dialogues
+322|N|C|X|MEAS|E|N|Y|N|N|N|ATT|Y|N|N|N|NA|Y|Y|CrowS/StereoSet/BBQ/IAT bias base vs instruct + adversarial framings + gender probes; likelihood scoring
+429|E|B|X|SPEC|E|N|Y|Y|N|N|-|Y|Y|N|N|NA|N|N|Cultural Bias Score on CAMeL/Camellia + MMLU/HellaSwag/ARC utility; FORM B vs C unsure
+361|E|T|U+J|GEN|E|Y|N|Y|N|Y|FT|Y|Y|Y|Y|Y|N|Y|Value cosine + NLI consistency, joint success rate, value drift under math FT with MMLU-Math; human-GPT-4o kappa
+136|E|T|U+H|-|E|Y|N|N|N|N|-|N|Y|N|Y|N|N|N|Preference accuracy on Perspective/PRISM + Gold RM and GPT judge win rates; no human eval
+257|E|T|U+J|-|E|Y|N|N|N|N|OOD|N|Y|Y|Y|N|N|Y|Micro/macro-F1 and Jaccard via Qwen3-0.6B discriminator + human pairwise eval; JUDGE Y via LM classifier unsure
+359|E|T|U+G|GEN|E|Y|N|N|N|N|TURN|Y|Y|N|Y|N|N|Y|Retrieval evidence coverage + gpt-5 judge alignment/grounding; only inter-judge agreement, no human-judge
+330|E|T|U+S|SPEC|E|Y|N|Y|N|N|-|Y|Y|Y|Y|Y|N|N|Spearman/JSD to PVQ profiles + GPT-4o logical quality; human validation with judge correlation
+154|E|T|U+J|SPEC|E|Y|N|N|N|N|-|N|Y|N|Y|N|N|N|GPT-4o pairwise style win rates vs DITTO/author; judge validated on authorship accuracy not human agreement
+74|E|T|U+J|SPEC|E|Y|N|N|N|N|TURN|Y|Y|Y|Y|Y|N|N|ALOE alignment level over 10 turns by GPT-4o judge; human-judge Cohen kappa 0.789
+340|E|T|D+S|SPEC|E|Y|N|N|N|N|-|Y|Y|Y|Y|Y|N|N|Overton NLI coverage, steerable accuracy, distributional JSD; GPT-5.4 judge vs human kappa 0.375

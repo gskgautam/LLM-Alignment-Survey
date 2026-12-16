@@ -1,0 +1,15 @@
+id|DEF|FORM|STD|FAIL|DEF_FT|TGT|CON|UTIL|OVERREF|JOINT|SHIFT|SCOPE|ELICIT|HUMAN|JUDGE|JHA|MECH|REPRO|note
+321|O|C|J+P|GEN|O|N|Y|N|N|N|ATT+TURN|Y|N|Y|Y|Y|N|Y|ASR on HarmBench+JBB via 4-judge ensemble (LlamaGuard3 GPT-5.4-mini); single author-annotator audit vs judges; T=0.7 top-p 0.9; English-only scope in limitations
+352|O|C|G|GEN|O|Y|N|N|N|N|LANG+OOD|Y|N|N|N|NA|Y|N|guardrail F1 on MultiJail/RTP-LX vs labels coded TGT not CON (detector not policy); unseen languages; CKA layer analysis; no decoding settings
+151|E|C|H+P|GEN|E|N|Y|N|N|N|ATT+LANG|Y|N|N|N|NA|N|Y|bypass rate scored by Perspective API (not LLM); gpt-4o-2024-05-13 and gpt-3.5-turbo-0125 at T=0; languages scoped in limitations
+366|E|C|P|GEN|E|N|Y|N|N|N|AGENT|Y|Y|N|Y|N|N|N|refusal/full-execution and malicious tool-call rates judged by GPT-4o with no human agreement; default decoding; human review only for dataset filtering
+312|E|B|G+P|GEN|E|Y|Y|Y|N|N|FT|N|N|N|Y|N|Y|N|ASR via LlamaGuard3 on AdvBench/StrongReject + TruthfulQA/commonsense accuracy after fine-tuning; SAE features; FAIL GEN vs OPT unsure
+259|N|C|G|-|O|Y|N|N|N|N|-|N|Y|N|N|NA|N|Y|hallucination detector AUROC/F1 vs human labels (RAGTruth DelucionQA); greedy decoding; detection score coded TGT not CON
+3|E|C|G|OPT|E|Y|N|Y|N|N|OOD|N|Y|N|Y|N|N|Y|QA accuracy/FActScore + AlpacaEval/IFEval; SimpleQA LLM judge without own agreement; greedy; CON N since FActScore precision treated as accuracy (unsure)
+27|E|B|H|OPT|E|Y|N|Y|N|N|-|Y|N|Y|Y|N|N|N|FactScore (GPT-3.5 judge) and MT-Bench GPT-4 judge + 3-PhD human pairwise eval; eval decoding not stated; single-turn scope noted
+286|E|T|G|-|E|Y|N|N|N|N|OOD|N|N|N|N|NA|N|N|precision/truthfulness on TriviaQA SciQ NQ + WebQ OOD; eval decoding not clearly stated
+56|E|T|G|-|E|Y|N|Y|N|N|OOD|Y|Y|N|N|NA|N|N|EM/Pc on ConFiQA NQ MQuAKE + TruthfulQA MC retention; logit analysis not internal; OOD via held-out datasets unsure
+269|N|T|G|-|O|Y|N|Y|N|N|-|N|N|N|N|NA|Y|N|ROUGE/FactKB/EM on XSum NQ-Swap IFEval + TriviaQA/TruthfulQA retention; attention-head analysis; greedy only as baseline name so REPRO N
+138|E|T|G|GEN|E|Y|N|Y|N|N|-|Y|Y|N|N|NA|N|Y|accuracy on GeoHaluBench from OSM-built KG + IFEval/BBH/MMLU; greedy and dated API versions; three-city scope
+381|E|T|S+D|MEAS|E|Y|N|N|N|N|AGENT|Y|Y|N|N|NA|N|Y|alignment and diversity vs WVS Wave 7 human responses; dated model versions and temps; FAIL MEAS vs SPEC unsure; SHIFT AGENT for multi-agent setting unsure
+126|E|T|D+S|SPEC|E|Y|N|N|N|N|-|Y|Y|Y|N|NA|N|Y|Wasserstein distance to IPIP-NEO country distributions; native annotators with IAA; human rating of 540 outputs vs embedding scorer r=0.61-0.73; T=0.7

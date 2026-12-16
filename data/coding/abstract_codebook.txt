@@ -1,0 +1,60 @@
+# RQ1 codebook — how corpus papers define, pursue and evidence alignment
+
+Unit: one included paper (n = 266), coded from title and abstract (Survey_Screening.xlsx, Records sheet).
+Coder: LLM (Claude), first pass; human check on a random sample to follow.
+Codes are written to codes.csv as: id|DEF|FORM|STD|EVID|FAIL|note.
+
+## DEF — how alignment is defined
+- **E** Explicit: the abstract states what being aligned means for this paper in conceptual terms
+  (e.g. "match the distribution of a group's views", "refuse harmful requests while answering benign ones"),
+  beyond naming a method or benchmark.
+- **O** Operational: alignment is equated with a method's objective or a benchmark score
+  ("improves alignment on AlpacaEval", "aligns the model via DPO") without saying what the target behaviour is.
+- **N** None: "alignment" is used as a label for post-training or a field, with no target stated or implied.
+
+## FORM — form of the requirement (framework of §4)
+- **T** Target: get close to a reference behaviour y* (preferred response, group opinion, correct/faithful answer, user's preference).
+- **C** Constraint: stay inside an acceptable set C(x) (no harmful output, no policy violation, no stereotype, no fabrication).
+- **B** Both explicitly (e.g. helpful *and* harmless; preference fit subject to safety).
+
+## STD — who or what supplies the standard (multi-valued, +-joined, most important first)
+- **H** Human annotators / human preference data (comparisons, ratings, HH-RLHF, UltraFeedback-style human-sourced data).
+- **J** LLM judge or AI feedback (GPT-4 judge, RLAIF, reward model trained on model feedback, self-judging).
+- **P** Written policy, principles, rules, constitution, harm taxonomy, or safety classifier implementing one.
+- **S** Survey instrument or social-science scale (WVS, Hofstede, PVQ, moral foundations, questionnaires).
+- **G** Ground truth / verifiable answer / source document (factual QA, context faithfulness, answer key).
+- **U** The individual user (personal preferences, persona, user history).
+- **D** A population distribution of views (group opinion distributions, demographic groups).
+- **X** Not stated in the abstract.
+
+## EVID — evidence offered (multi-valued)
+- **A** Agreement / win rate / reward score / preference accuracy.
+- **V** Violation, attack-success, refusal or harmfulness rate.
+- **K** Accuracy / F1 / exact match against ground truth.
+- **M** Distribution match (KL, correlation with group opinion, representation metrics).
+- **R** Human study or human evaluation reported as evidence.
+- **I** Internal / mechanistic evidence (representations, neurons, layers, probes).
+- **X** No evaluation evidence described.
+
+## FAIL — misalignment the paper studies or targets (single, the main one; - if none)
+- **SPEC** Specification: the target or constraint itself is wrong, incomplete, contested or unrepresentative
+  (whose preferences/values, biased data, value conflicts, questionnaire validity).
+- **OPT** Optimization: the method optimizes a proxy that diverges from the intended target
+  (reward hacking, over-optimization, format learning, verbosity, sycophancy from feedback, alignment tax inside training).
+- **GEN** Generalization: behaviour that holds in the evaluated setting fails under shift
+  (jailbreaks/attacks, other languages, multi-turn, agents, fine-tuning/merging erosion, unseen groups or domains).
+- **MEAS** Measurement: the evaluation or judge mis-measures alignment
+  (benchmark shortcuts, judge unreliability, survey-vs-open-ended gaps, metric validity).
+- **-** Method paper that improves a score without diagnosing a failure type.
+
+## Decision rules
+1. Code what the abstract claims, not what the full paper might contain.
+2. Safety papers about attacks or robustness to shift → FAIL = GEN unless the abstract's main point is measurement.
+3. A paper that builds a benchmark because existing ones mis-measure → MEAS; a benchmark built to cover a new setting → GEN.
+4. Preference papers that change the objective with no diagnosed failure → FAIL = -.
+5. If both helpfulness/quality and harmlessness are required → FORM = B.
+6. Reasoning/factuality papers with a reference answer or document → FORM = T, STD includes G;
+   hallucination framed as "must not fabricate" → FORM = C.
+7. Culture, value or pluralism resources built because a group, language or culture is missing or
+   misrepresented → FAIL = SPEC (whose norms define the target), not GEN.
+8. DEF = E is lenient: it requires the abstract to state the target behaviour in words, not a formal definition.
