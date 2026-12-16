@@ -65,13 +65,13 @@ This takes a few seconds and writes every file listed below to `results/`.
 | Paper | Command | Output |
 |---|---|---|
 | Search: 24,468 Eligible Anthology Papers, 457 Title-Query Hits (§3.1) | `python -m survey.search` | `search.json`, `search_hits.csv` |
-| Screening Flow 457 → 401 → 272 → 261, Stage 3 κ = 0.78 (Fig. Flow) | `python -m survey.screening` | `prisma_flow.json` |
-| Findings 1–5, Lens Tables, Evaluator and Setting Rates (§4, §6) | `python -m survey.analysis` | `ft_results.json` |
+| Screening Flow 457 → 401 → 272 → 261, Stage 3 κ = 0.78 (Figure 3, §3.1) | `python -m survey.screening` | `prisma_flow.json` |
+| Findings 1–5, Lens Tables 8–13, Evaluator and Setting Rates (§4, §6) | `python -m survey.analysis` | `ft_results.json` |
 | Quality Items Q1–Q7, 43 Selected Papers (§3.2) | `python -m survey.quality` | `qa_scores.csv` |
 | Count Macros Used in the Text | `python -m survey.numbers` | `numbers.tex` |
-| Coding Agreement (Table Kappa), Selection κ = 0.59 (§3.3, §8) | `python -m survey.agreement` | `agreement.json` |
+| Coding Agreement (Table 5), Selection κ = 0.59 (§3.3, §8) | `python -m survey.agreement` | `agreement.json` |
 | Recall 9 of 48 (19%), Missed and ICLR Comparison, Recall-Weighted Rates (§3.4, §8) | `python -m survey.recall` | `recall.json` |
-| Most Used Datasets, 929 Distinct Names (Table Datasets, §6.4) | `python -m survey.datasets` | `datasets.csv`, `datasets.json` |
+| Most Used Datasets, 929 Distinct Names (Table 14, §6.4) | `python -m survey.datasets` | `datasets.csv`, `datasets.json` |
 | Finding 3 Sensitivity, Author Overlap, Findings 1–5 Without Our 9 Papers (§3.2, §4.4, §8) | `python -m survey.sensitivity` | `sensitivity.json` |
 
 ## 5. Search
