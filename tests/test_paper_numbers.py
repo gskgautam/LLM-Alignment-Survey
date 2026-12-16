@@ -40,6 +40,11 @@ def test_findings():
     assert s['finding3']['constraint_reports_overrefusal_only']['k'] == 18
     assert round(s['finding3']['p_target_vs_overrefusal_only'], 2) == 0.60
     assert s['author_overlap']['selected'] == 4 and round(s['author_overlap']['p'], 2) == 0.04
+    w = s['without_own']  # Section 8 (g): Findings 1-5 without our own papers
+    assert (w['n'], w['lens_form_V'], w['target_tests_constraint']['k'], w['target_tests_constraint']['n']) == (252, 0.63, 26, 132)
+    assert (w['complete']['k'], w['joint_pass_rate_papers']) == (34, 3)
+    assert w['main_failure_type'] == {'Preferences': 'OPT', 'Values': 'MEAS', 'HHH': 'OPT', 'Safety': 'GEN',
+                                      'Culture': 'SPEC', 'Pluralism': 'SPEC'}
 
 
 def test_agreement():

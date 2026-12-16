@@ -16,7 +16,7 @@ survey/                    # All Code (Run as `python -m survey.<module>`), Stan
 ├── agreement.py           # Blind Second Coding Pass: Kappa per Variable, per Quality Item, Selection Decision
 ├── recall.py              # Gold-Set Recall, Missed Papers, ICLR Sample, Recall-Weighted Rates
 ├── datasets.py            # Most Used Datasets and Dataset-Name Reuse
-├── sensitivity.py         # Finding 3 Sensitivity, Author-Overlap Test, Selection by Form and Lens
+├── sensitivity.py         # Finding 3 Sensitivity, Author Overlap, Findings Without Own Papers, Selection
 ├── human_check.py         # Agreement of a Human Coder With the Shipped Codes (Templates in `data/human_check/`)
 └── reproduce.py           # Runs Every Step Above in Order
 tests/                     # Statistics Helpers and Every Number Quoted in the Paper
@@ -72,7 +72,7 @@ This takes a few seconds and writes every file listed below to `results/`.
 | Coding Agreement (Table Kappa), Selection κ = 0.59 (§3.3, §8) | `python -m survey.agreement` | `agreement.json` |
 | Recall 9 of 48 (19%), Missed and ICLR Comparison, Recall-Weighted Rates (§3.4, §8) | `python -m survey.recall` | `recall.json` |
 | Most Used Datasets, 929 Distinct Names (Table Datasets, §6.4) | `python -m survey.datasets` | `datasets.csv`, `datasets.json` |
-| Finding 3 Sensitivity, Author Overlap, Selection by Lens (§3.2, §4.4) | `python -m survey.sensitivity` | `sensitivity.json` |
+| Finding 3 Sensitivity, Author Overlap, Findings 1–5 Without Our 9 Papers (§3.2, §4.4, §8) | `python -m survey.sensitivity` | `sensitivity.json` |
 
 ## 5. Search
 

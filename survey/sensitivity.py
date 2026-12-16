@@ -3,6 +3,7 @@
 Run: python -m survey.sensitivity   ->  results/sensitivity.json
 """
 from .common import LENSES, fisher, pct, write_json
+from .analysis import report
 from .corpus import ITEMS, load, other_half
 from .quality import scores
 
@@ -26,6 +27,13 @@ def main():
     a, b = sum(r['selected'] for r in own), sum(r['selected'] for r in other)
     res['author_overlap'] = dict(screened=len(own), selected=a, other_screened=len(other), other_selected=b,
                                  p=round(fisher(a, len(own) - a, b, len(other) - b), 3))
+    # Findings 1-5 without the 9 screened papers co-authored by the review's authors (Section 8 (g))
+    rep = report([r for r in rows if not r['own']], 'no_own')
+    tab = rep['table']
+    res['without_own'] = dict(
+        n=rep['n'], lens_form_V=rep['lens_form_V']['V'], target_tests_constraint=rep['other_half_T'],
+        complete=rep['complete'], joint_pass_rate_papers=len(rep['joint_all_ids']),
+        main_failure_type={l: max((v, k) for k, v in tab[l]['fail'].items() if k != '-')[1] for l in LENSES})
     form = {r['id']: r['FORM'] for r in rows}
     res['selection_by_form'] = {f: pct(sum(r['selected'] for r in q if form[r['id']] == f),
                                        sum(form[r['id']] == f for r in q)) for f in 'TCB'}
@@ -46,5 +54,9 @@ if __name__ == '__main__':
           f" (p={f['p_target_vs_constraint']:.1e}), over-refusal only {f['constraint_reports_overrefusal_only']['k']}/80"
           f" (p={f['p_target_vs_overrefusal_only']})")
     print('  author overlap', res['author_overlap'])
+    w = res['without_own']
+    print(f"  without own papers (n={w['n']}): V={w['lens_form_V']}, target papers testing the constraint "
+          f"{w['target_tests_constraint']['k']}/{w['target_tests_constraint']['n']}, complete {w['complete']['k']}/{w['n']}, "
+          f"joint pass rate papers {w['joint_pass_rate_papers']}, main failure types {w['main_failure_type']}")
     print('  selection by form', {k: f"{v['k']}/{v['n']}" for k, v in res['selection_by_form'].items()})
     print('  preferences item pass rates', res['quality_items_by_lens']['Preferences'])
