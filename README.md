@@ -25,7 +25,7 @@ data/
 ├── screening/             # Search Log, Venues, All 457 Records With Stage 1–3 Decisions and Reasons
 ├── coding/                # Codebooks, Abstract Codes, Full-Text Codes, Second-Pass Codes, Paper Keys
 ├── recall/                # Gold Set (90 Papers), Codes of the Missed Relevant Papers and of the ICLR Sample
-├── human_check/           # Blank Workbooks for the Human Re-Scoring
+├── human_check/           # Blank Templates for an Independent Human Re-Check
 └── prisma_2020_checklist.csv
 results/                   # Written by the Scripts (Git-Ignored)
 requirements.txt
@@ -104,11 +104,17 @@ python -m survey.search s2 "Computer Speech & Language" 2025-2026
 | `coding/author_overlap_ids.txt` | Papers Co-Authored by Authors of the Review (Flagged With † in the Paper) |
 | `recall/gold_set.json` | 90 Papers Sampled With Seed 20261215 From the 1,692-Paper Frame, With Relevance and Query Outcome |
 | `recall/missed_codes.csv`, `recall/iclr_codes.csv` | Codes of the Missed Relevant Papers and of the ICLR 2025–2026 Sample |
-| `human_check/` | Blank Workbooks for the Human Re-Scoring (Section 3.3) |
+| `human_check/` | Blank Templates for an Independent Human Re-Check (Section 3.3) |
 
 Lens `Reasoning` in the screening sheet was renamed Factuality and later removed from scope; its primary papers leave every analysis (272 eligible → 261 analysed).
 
-Screening and coding were drafted with LLM assistance and verified by human screeners, as described in Section 3. Two authors independently re-scored Q1–Q7 for the 43 selected papers and 30 random papers scoring 5, and resolved disagreements by discussion (κ = 0.71). The human screener overrode 3 of the 428 LLM-drafted screening decisions. To compute their agreement, fill the workbooks in `data/human_check/` with their scores and run:
+### What Is and Is Not Released
+
+Everything used to compute the paper's numbers is released: the search snapshot, every screening decision and reason, every abstract and full-text code, the second LLM coding pass, the quality scores, the recall gold set and the scripts. The tests check every number quoted in the paper against them.
+
+The only exception is the human checking records. Screening and coding were drafted with LLM assistance and verified by human screeners, as described in Section 3. The human screener overrode 3 of the 428 LLM-drafted screening decisions, and the released screening sheet holds the final, verified decision for every paper. Two authors independently re-scored Q1–Q7 for the 43 selected papers and 30 random papers scoring 5 (κ = 0.71) and resolved disagreements by discussion. We report these results in the paper but do not release the individual screener and coder records, because they are personal judgments made by named members of the author team, kept as working notes rather than as a curated dataset. They are available from the authors on request. No number in the paper is computed from them except the κ of 0.71 and the override count of 3.
+
+The workbooks in `data/human_check/` are blank templates. Anyone can use them to re-score the papers independently and measure their own agreement with the released codes:
 
 ```bash
 python -m survey.human_check fulltext data/human_check/fulltext_rescoring_template.csv
