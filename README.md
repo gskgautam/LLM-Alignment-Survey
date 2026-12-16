@@ -108,7 +108,7 @@ python -m survey.search s2 "Computer Speech & Language" 2025-2026
 
 Lens `Reasoning` in the screening sheet was renamed Factuality and later removed from scope; its primary papers leave every analysis (272 eligible → 261 analysed).
 
-Screening and coding were drafted with LLM assistance and verified by human screeners, as described in Section 3. The human re-scoring of the quality items is pending. When the workbooks in `data/human_check/` are filled, run:
+Screening and coding were drafted with LLM assistance and verified by human screeners, as described in Section 3. Two authors independently re-scored Q1–Q7 for the 43 selected papers and 30 random papers scoring 5, and resolved disagreements by discussion. To compute their agreement, fill the workbooks in `data/human_check/` with their scores and run:
 
 ```bash
 python -m survey.human_check fulltext data/human_check/fulltext_rescoring_template.csv
