@@ -69,13 +69,13 @@ This takes a few seconds and writes every file listed below to `results/`.
 |---|---|---|
 | Search: 24,466 Eligible Anthology Papers, 457 Title-Query Hits (§3.1) | `python -m survey.search` | `search.json`, `search_hits.csv` |
 | Screening Flow 457 → 401 → 272 → 261, Stage 3 κ = 0.78 (Figure 3, §3.1) | `python -m survey.screening` | `prisma_flow.json` |
-| Lens Axes (Table 1), RQ1 Profile (Table 7), Findings 1–5, Lens Tables 8–13, Evaluator and Setting Rates (§4, §6), Rates Behind the Challenges (Table 16) | `python -m survey.analysis` | `ft_results.json` |
+| Lens Axes (Table 1), RQ1 Profile (Table 8), Findings 1–5, Lens Tables 9–14, Evaluator and Setting Rates (§4, §6), Rates Behind the Challenges (Table 17) | `python -m survey.analysis` | `ft_results.json` |
 | Quality Items Q1–Q7, 43 Selected Papers (§3.2) | `python -m survey.quality` | `qa_scores.csv` |
 | Count Macros Used in the Text | `python -m survey.numbers` | `numbers.tex` |
-| Coding Agreement (Table 5), Selection κ = 0.59 (§3.2, §8) | `python -m survey.agreement` | `agreement.json` |
-| Recall 7 of 46 (15%), Missed and ICLR Comparison (Table 6), Recall-Weighted Rates (§3.4, §8) | `python -m survey.recall` | `recall.json` |
-| Most Used Datasets (Table 15), 862 Distinct Names, 715 After Merging Variants (§6.4) | `python -m survey.datasets` | `datasets.csv`, `datasets.json` |
-| Supplementary Table of All 261 Screened Papers, Technique-Group Landscape (§5), Tolerance (§4.2), Mechanistic Evidence (Table 17), Lessons at Threshold 5 (§3.2) | `python -m survey.supplement` | `screened_papers.csv`, `landscape.json` |
+| Coding Agreement (Table 6), Selection κ = 0.59 (§3.2, §8) | `python -m survey.agreement` | `agreement.json` |
+| Recall 7 of 46 (15%), Missed and ICLR Comparison (Table 7), Recall-Weighted Rates (§3.4, §8) | `python -m survey.recall` | `recall.json` |
+| Most Used Datasets (Table 16), 862 Distinct Names, 715 After Merging Variants (§6.4) | `python -m survey.datasets` | `datasets.csv`, `datasets.json` |
+| Supplementary Table of All 261 Screened Papers, Technique-Group Landscape (§5), Tolerance (§4.2), Mechanistic Evidence (Table 18), Lessons at Threshold 5 (§3.2) | `python -m survey.supplement` | `screened_papers.csv`, `landscape.json` |
 | Finding 3 Sensitivity, Author Overlap, Findings 1–5 Without Our Nine Papers (§3.2, §4.4, §8) | `python -m survey.sensitivity` | `sensitivity.json` |
 
 Figures 1, 2 and 5 are conceptual and need no data. Figure 4 (panel a) and Figure 6 count the `year`, `lens`, `technique_group` and `selected` columns of `data/screened_papers.csv`, and Figure 4 (panel b) also uses the `Lens(es)` column of `data/screening/records.csv`, which lists the primary lens first.
@@ -134,7 +134,7 @@ python -m survey.human_check abstract data/human_check/abstract_check_template.c
 
 ## 7. The Alignment Claim Card
 
-`card/alignment_claim_card.csv` is a fillable version of the Card (Table 18). Fill one row per item and say where in your paper the answer is. `card/example_compass.csv` fills it for COMPASS, one of the 5 screened papers that meet all seven items.
+`card/alignment_claim_card.csv` is a fillable version of the Card (Table 19). Fill one row per item and say where in your paper the answer is. `card/example_compass.csv` fills it for COMPASS, one of the 5 screened papers that meet all seven items.
 
 ## 8. Licence of the Data
 
