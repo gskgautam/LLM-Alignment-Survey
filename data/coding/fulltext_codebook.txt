@@ -1,7 +1,7 @@
 # RQ1 full-text codebook (evidence variables)
 
 Unit: one included paper (n = 261), coded from its full text (main body, tables, limitations
-and appendix). This recode replaces the abstract-level evidence codes (EVID) of codebook.md. DEF, FORM, STD and FAIL keep their
+and appendix). This recode replaces the abstract-level evidence codes (EVID) of abstract_codebook.txt. DEF, FORM, STD and FAIL keep their
 abstract-level definitions, but DEF is re-checked on the full text (DEF_FT).
 
 Output: one row per paper, |-separated, in this column order:

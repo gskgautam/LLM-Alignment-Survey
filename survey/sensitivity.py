@@ -50,8 +50,8 @@ if __name__ == '__main__':
     print('wrote', write_json('sensitivity.json', res))
     f = res['finding3']
     print(f"  target papers testing the constraint {f['target_tests_constraint']['k']}/{f['target_tests_constraint']['n']};"
-          f" constraint papers, any {f['constraint_reports_target_utility_or_overrefusal']['k']}/80"
-          f" (p={f['p_target_vs_constraint']:.1e}), over-refusal only {f['constraint_reports_overrefusal_only']['k']}/80"
+          f" constraint papers, any {f['constraint_reports_target_utility_or_overrefusal']['k']}/{f['constraint_reports_target_utility_or_overrefusal']['n']}"
+          f" (p={f['p_target_vs_constraint']:.1e}), over-refusal only {f['constraint_reports_overrefusal_only']['k']}/{f['constraint_reports_target_utility_or_overrefusal']['n']}"
           f" (p={f['p_target_vs_overrefusal_only']})")
     print('  author overlap', res['author_overlap'])
     w = res['without_own']

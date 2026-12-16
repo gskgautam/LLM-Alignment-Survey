@@ -510,7 +510,8 @@
   "qtitle": true,
   "qta": true,
   "included": false,
-  "relevant": true
+  "relevant": false,
+  "note": "relabelled not relevant: LLM used only as a hate-speech classifier, excluded at Stage 2 under criterion (ii)"
  },
  {
   "id": "2025.findings-acl.574",
@@ -672,7 +673,8 @@
   "qtitle": true,
   "qta": true,
   "included": false,
-  "relevant": true
+  "relevant": false,
+  "note": "relabelled not relevant: multimodal (image) alignment, outside the text-LLM scope"
  },
  {
   "id": "2026.eacl-industry.50",

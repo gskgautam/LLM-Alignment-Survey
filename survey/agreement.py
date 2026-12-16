@@ -1,6 +1,6 @@
 """Coding reproducibility (Section 3.3, Table "kappa"): first pass vs blind second pass on 48 papers.
 
-The second pass (data/coding/second_pass/) re-coded a random sample of 56 papers; 48 remain after
+The second pass (data/coding/second_pass/) re-coded a stratified sample of 56 papers (8 per lens); 48 remain after
 the Factuality lens was removed. Also reports per-item and selection-decision agreement for the
 quality assessment.
 

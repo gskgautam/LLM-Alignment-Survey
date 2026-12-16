@@ -47,7 +47,12 @@ def fulltext(path):
         report(v, [(H[i][v].strip().upper(), F[i][v]) for i in ids])
     if not ids:
         return
-    P = [(corpus[i], from_codes(dict(corpus[i]), {k: v.strip().upper() for k, v in H[i].items()})) for i in ids]
+    P = []
+    for i in ids:
+        r2 = from_codes(dict(corpus[i]), {k: v.strip().upper() for k, v in H[i].items()})
+        if H[i].get('FORM', '').strip():
+            r2['FORM'] = H[i]['FORM'].strip().upper()  # the human FORM drives Q4, as in survey.agreement
+        P.append((corpus[i], r2))
     for k, f in ITEMS.items():
         report(k, [(int(f(a)), int(f(b))) for a, b in P])
     report('selection', [(sum(f(a) for f in ITEMS.values()) >= THRESHOLD,

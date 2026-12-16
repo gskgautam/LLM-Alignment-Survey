@@ -36,7 +36,6 @@ def vol(a):
 def eligible(a):
     ident,v=vol(a); vv=v.split('.',1)[1] if '.' in v else v
     if not re.match(VENUES,vv): return False
-    if vv.startswith('emnlp-demos'): return True
     if ident.endswith('.0'): return False
     return True
 def q_title(a,concept=CONCEPT):

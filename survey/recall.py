@@ -20,7 +20,9 @@ def coded(path):
         if f['LENS'] in DROPPED:
             continue
         r = dict(id=k, lens=f['LENS'], DEF=f['DEF'], FORM=f['FORM'], STD=f['STD'].split('+'), FAIL=f['FAIL'])
-        rows.append(from_codes(r, f))
+        r = from_codes(r, f)
+        r['has_ft'] = f['DEF_FT'] != 'NA'  # no full text: counted in lens totals only
+        rows.append(r)
     return rows
 
 
@@ -51,13 +53,14 @@ def gold():
 
 
 def profile(rows):
-    T = [r for r in rows if r['FORM'] == 'T']
-    J = [r for r in rows if r['JUDGE']]
-    return dict(n=len(rows), lens={l: sum(r['lens'] == l for r in rows) for l in LENSES},
+    F = [r for r in rows if r.get('has_ft', True)]  # full-text rates exclude papers without a full text
+    T = [r for r in F if r['FORM'] == 'T']
+    J = [r for r in F if r['JUDGE']]
+    return dict(n=len(rows), n_full_text=len(F), lens={l: sum(r['lens'] == l for r in rows) for l in LENSES},
                 target_other_half=pct(sum(other_half(r) for r in T), len(T)),
-                joint=sum(r['JOINT'] for r in rows),
+                joint=sum(r['JOINT'] for r in F),
                 judge_validated=pct(sum(r['JHA'] for r in J), len(J)),
-                complete=pct(sum(complete(r) for r in rows), len(rows)),
+                complete=pct(sum(complete(r) for r in F), len(F)),
                 lens_form_V=round(cramers_v([(r['lens'], r['FORM']) for r in rows]), 2))
 
 

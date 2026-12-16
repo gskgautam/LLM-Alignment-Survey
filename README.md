@@ -35,7 +35,7 @@ requirements.txt
 README.md
 ```
 
-All outputs are written to `results/` under the repository root. Set `SURVEY_ROOT` to use another directory.
+All outputs are written to `results/` under the repository root. Set `SURVEY_ROOT` to write the outputs to another directory (the data are always read from the repository).
 
 ## 1. Prepare the Environment
 
@@ -50,10 +50,10 @@ pip install -r requirements.txt                   # installs nothing; kept for c
 ## 2. Run the Tests
 
 ```bash
-for t in tests/test_*.py; do python "$t" || break; done
+for t in tests/test_*.py; do python3 "$t" || break; done
 ```
 
-`tests/test_paper_numbers.py` recomputes the search, the screening flow, the selection, the findings, the agreement, the recall analysis and the dataset counts, and asserts the values printed in the paper. `pytest tests/` works too.
+`tests/test_paper_numbers.py` recomputes the search, the screening flow, the selection, the findings, the agreement, the recall analysis and the dataset counts, and asserts the values printed in the paper. `pytest tests/` works too if pytest is installed.
 
 ## 3. Reproduce Everything
 
@@ -67,14 +67,14 @@ This takes a few seconds and writes every file listed below to `results/`.
 
 | Paper | Command | Output |
 |---|---|---|
-| Search: 24,468 Eligible Anthology Papers, 457 Title-Query Hits (§3.1) | `python -m survey.search` | `search.json`, `search_hits.csv` |
+| Search: 24,466 Eligible Anthology Papers, 457 Title-Query Hits (§3.1) | `python -m survey.search` | `search.json`, `search_hits.csv` |
 | Screening Flow 457 → 401 → 272 → 261, Stage 3 κ = 0.78 (Figure 3, §3.1) | `python -m survey.screening` | `prisma_flow.json` |
 | Lens Axes (Table 1), RQ1 Profile (Table 7), Findings 1–5, Lens Tables 8–13, Evaluator and Setting Rates (§4, §6), Rates Behind the Challenges (Table 16) | `python -m survey.analysis` | `ft_results.json` |
 | Quality Items Q1–Q7, 43 Selected Papers (§3.2) | `python -m survey.quality` | `qa_scores.csv` |
 | Count Macros Used in the Text | `python -m survey.numbers` | `numbers.tex` |
 | Coding Agreement (Table 5), Selection κ = 0.59 (§3.3, §8) | `python -m survey.agreement` | `agreement.json` |
-| Recall 9 of 48 (19%), Missed and ICLR Comparison (Table 6), Recall-Weighted Rates (§3.4, §8) | `python -m survey.recall` | `recall.json` |
-| Most Used Datasets (Table 15), 929 Distinct Names, 774 After Merging Variants (§6.4) | `python -m survey.datasets` | `datasets.csv`, `datasets.json` |
+| Recall 7 of 46 (15%), Missed and ICLR Comparison (Table 6), Recall-Weighted Rates (§3.4, §8) | `python -m survey.recall` | `recall.json` |
+| Most Used Datasets (Table 15), 862 Distinct Names, 715 After Merging Variants (§6.4) | `python -m survey.datasets` | `datasets.csv`, `datasets.json` |
 | Supplementary Table of All 261 Screened Papers, Technique-Group Landscape (§5), Tolerance (§4.2), Mechanistic Evidence (Table 17), Lessons at Threshold 5 (§3.2) | `python -m survey.supplement` | `screened_papers.csv`, `landscape.json` |
 | Finding 3 Sensitivity, Author Overlap, Findings 1–5 Without Our 9 Papers (§3.2, §4.4, §8) | `python -m survey.sensitivity` | `sensitivity.json` |
 
@@ -106,7 +106,7 @@ python -m survey.search openalex
 | `coding/abstract_codebook.txt`, `coding/fulltext_codebook.txt` | Definitions of Every Coded Variable |
 | `coding/abstract_codes.csv` | Definition, Form, Source of the Standard and Failure Type, Coded From the Abstract (`\|`-Separated) |
 | `coding/fulltext_codes.csv` | Evidence Variables Coded From the Full Text, With Models, Judges and Datasets |
-| `coding/second_pass/` | Blind Second Coding Pass of a Random Sample (48 Papers in Scope) |
+| `coding/second_pass/` | Blind Second Coding Pass of a Stratified Sample, 8 Papers per Lens (48 in Scope) |
 | `coding/papers.csv` | Paper ID, BibTeX Key, Short Name and Key Idea |
 | `coding/technique_groups.csv` | Technique Group of Every Screened Paper and Whether It States a Numeric Tolerance (TOL) |
 | `coding/mechanistic_codes.csv` | Method, Use and Location of the 62 Papers With Mechanistic Evidence |
@@ -121,7 +121,7 @@ Lens `Reasoning` in the screening sheet was renamed Factuality and later removed
 
 ### What Is and Is Not Released
 
-Everything used to compute the paper's numbers is released: the search snapshot, every screening decision and reason, every abstract and full-text code, the second LLM coding pass, the quality scores, the recall gold set and the scripts. The tests check every number quoted in the paper against them.
+Everything used to compute the paper's numbers is released: the search snapshot, every screening decision and reason, every abstract and full-text code, the second LLM coding pass, the quality scores, the recall gold set and the scripts. The tests check the coded statistics quoted in the paper against them. A few descriptive counts (for example venue and model-family counts) are read directly from the released tables.
 
 The only exception is the human checking records. Screening and coding were drafted with LLM assistance and verified by human screeners, as described in Section 3. The human screener overrode 3 of the 428 LLM-drafted screening decisions, and the released screening sheet holds the final, verified decision for every paper. Two authors independently re-scored Q1–Q7 for the 43 selected papers and 30 random papers scoring 5 (κ = 0.71) and resolved disagreements by discussion. We report these results in the paper but do not release the individual screener and coder records, because they are personal judgments made by named members of the author team, kept as working notes rather than as a curated dataset. They are available from the authors on request. No number in the paper is computed from them except the κ of 0.71 and the override count of 3.
 

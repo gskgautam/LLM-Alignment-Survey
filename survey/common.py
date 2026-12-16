@@ -6,9 +6,9 @@ import math
 import os
 import random
 
-ROOT = os.environ.get('SURVEY_ROOT', os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, 'data')
-RESULTS = os.path.join(ROOT, 'results')
+RESULTS = os.path.join(os.environ.get('SURVEY_ROOT', ROOT), 'results')  # SURVEY_ROOT moves outputs only
 
 LENSES = ['Preferences', 'Values', 'HHH', 'Safety', 'Culture', 'Pluralism']
 DROPPED = {'Factuality'}  # recorded as "Reasoning" during screening, later removed from scope

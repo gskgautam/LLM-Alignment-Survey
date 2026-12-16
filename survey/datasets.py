@@ -38,7 +38,20 @@ SHORT = {'Preferences': 'Pref', 'Values': 'Val', 'HHH': 'HHH', 'Safety': 'Safe',
 
 
 def names(f):
-    return [d.strip() for d in f['DATASETS'].split(';') if d.strip()]
+    # split on ';' outside parentheses, so a parenthesised note with ';' stays one name
+    out, depth, cur = [], 0, ''
+    for ch in f['DATASETS']:
+        if ch == '(':
+            depth += 1
+        elif ch == ')' and depth > 0:
+            depth -= 1
+        if ch == ';' and depth == 0:
+            out.append(cur)
+            cur = ''
+        else:
+            cur += ch
+    out.append(cur)
+    return [d.strip() for d in out if d.strip()]
 
 
 ALIASES = {'anthropichh': 'hhrlhf', 'hh': 'hhrlhf', 'hhredteam': 'hhrlhf', 'anthropichhrlhf': 'hhrlhf',

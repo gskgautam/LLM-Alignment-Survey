@@ -9,7 +9,7 @@ from survey.corpus import load  # noqa: E402
 
 def test_search():
     r = search.main(search.snapshot())
-    assert (r['eligible'], r['title_query_hits'], r['gold_frame']) == (24468, 457, 1692)
+    assert (r['eligible'], r['title_query_hits'], r['gold_frame']) == (24466, 457, 1692)
     assert r['hits_match_screening_sheet'] and r['gold_sample_matches']
 
 
@@ -59,20 +59,22 @@ def test_agreement():
 def test_recall():
     r = recall.main()
     g = r['gold']
-    assert (g['found_by_title_query'], g['relevant_in_scope'], g['ci']) == (9, 48, [10, 32])
-    assert (r['missed']['n'], r['iclr']['n']) == (39, 63)
-    assert r['missed']['target_other_half']['k'] == 2 and r['iclr']['target_other_half']['k'] == 4
-    assert (r['missed']['complete']['k'], r['iclr']['complete']['k']) == (11, 2)
-    assert r['iclr']['lens_form_V'] == 0.67
-    assert (r['recall_weighted']['target_other_half'], r['recall_weighted']['judge_validated']) == (17.1, 40.0)
+    assert (g['found_by_title_query'], g['relevant_in_scope'], g['ci']) == (7, 46, [8, 28])
+    assert (r['missed']['n'], r['iclr']['n']) == (39, 64)
+    assert (r['missed']['target_other_half']['k'], r['missed']['target_other_half']['n']) == (2, 12)
+    assert (r['iclr']['target_other_half']['k'], r['iclr']['target_other_half']['n']) == (4, 28)
+    assert (r['missed']['complete']['k'], r['missed']['complete']['n']) == (11, 39)
+    assert (r['iclr']['complete']['k'], r['iclr']['complete']['n'], r['iclr']['n_full_text']) == (2, 53, 53)
+    assert r['iclr']['lens_form_V'] == 0.65
+    assert (r['recall_weighted']['target_other_half'], r['recall_weighted']['judge_validated']) == (17.0, 40.6)
 
 
 def test_datasets():
     _, reuse = datasets.main()
     norm = reuse.pop('normalized')
-    assert reuse == {'distinct_names': 929, 'used_once': 788, 'used_in_5_or_more': 50}
-    assert norm['all'] == {'distinct': 774, 'used_once': 636, 'used_in_5_or_more': 54}
-    assert norm['excluding_self_introduced'] == {'distinct': 762, 'used_once': 624, 'used_in_5_or_more': 54}
+    assert reuse == {'distinct_names': 862, 'used_once': 724, 'used_in_5_or_more': 49}
+    assert norm['all'] == {'distinct': 715, 'used_once': 580, 'used_in_5_or_more': 54}
+    assert norm['excluding_self_introduced'] == {'distinct': 703, 'used_once': 568, 'used_in_5_or_more': 54}
 
 
 def test_supplement():
@@ -96,7 +98,7 @@ def test_supplement():
 def test_recall_weighted():
     from survey.recall import main
     w = main()['recall_weighted']
-    assert (w['target_other_half'], w['judge_validated'], w['complete']) == (17.1, 40.0, 25.4)
+    assert (w['target_other_half'], w['judge_validated'], w['complete']) == (17.0, 40.6, 26.0)
 
 
 if __name__ == '__main__':

@@ -1,8 +1,8 @@
 # RQ1 codebook — how corpus papers define, pursue and evidence alignment
 
-Unit: one included paper (n = 266), coded from title and abstract (Survey_Screening.xlsx, Records sheet).
-Coder: LLM (Claude), first pass; human check on a random sample to follow.
-Codes are written to codes.csv as: id|DEF|FORM|STD|EVID|FAIL|note.
+Unit: one eligible paper (n = 272, 261 in the six lenses), coded from title and abstract (data/screening/records.csv).
+Coder: LLM (Claude), first pass; see the paper, Section 3.3, for the second pass and the human checks.
+Codes are written to abstract_codes.csv as: id|DEF|FORM|STD|EVID|FAIL|note.
 
 ## DEF — how alignment is defined
 - **E** Explicit: the abstract states what being aligned means for this paper in conceptual terms
