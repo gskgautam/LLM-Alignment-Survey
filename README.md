@@ -107,6 +107,7 @@ python -m survey.search s2 "Computer Speech & Language" 2025-2026
 | `coding/technique_groups.csv` | Technique Group of Every Screened Paper and Whether It States a Numeric Tolerance (TOL) |
 | `coding/mechanistic_codes.csv` | Method, Use and Location of the 62 Papers With Mechanistic Evidence |
 | `coding/lessons_threshold5.csv` | Whether Each of the 84 Papers Scoring 5 Supports, Contradicts or Does Not Address Each Cross-Lens Lesson |
+| `coding/number_check.csv` | Independent Check of the 203 Numbers and Facts Section 5 Attributes to 54 Papers, Against Their Anthology PDFs (Section 3.3) |
 | `coding/author_overlap_ids.txt` | Papers Co-Authored by Authors of the Review (Flagged With † in the Paper) |
 | `recall/gold_set.json` | 90 Papers Sampled With Seed 20261215 From the 1,692-Paper Frame, With Relevance and Query Outcome |
 | `recall/missed_codes.csv`, `recall/iclr_codes.csv` | Codes of the Missed Relevant Papers and of the ICLR 2025–2026 Sample |
