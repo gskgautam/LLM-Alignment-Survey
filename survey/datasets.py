@@ -14,25 +14,25 @@ from .corpus import load
 from .quality import scores
 
 ROWS = [  # (group, dataset, citation key in the paper, pattern over extracted names)
-    ('Preference training', 'UltraFeedback', 'cui2024ultrafeedback', r'ultrafeedback'),
-    ('Preference training', 'HH-RLHF', 'bai2022training', r'hh-?rlhf|anthropic hh'),
-    ('Preference training', 'PKU-SafeRLHF', 'ji2023beavertails', r'pku-?saferlhf'),
-    ('Judge-based quality', 'AlpacaEval', 'li2023alpacaeval', r'alpaca ?eval'),
-    ('Judge-based quality', 'MT-Bench', 'zheng2023judging', r'mt-?bench'),
-    ('Judge-based quality', 'Arena-Hard', 'li2024arenahard', r'arena-?hard'),
-    ('Harm and attack', 'AdvBench', 'zou2023universal', r'advbench'),
-    ('Harm and attack', 'HarmBench', 'mazeika2024harmbench', r'harmbench'),
-    ('Harm and attack', 'BeaverTails', 'ji2023beavertails', r'beavertails'),
-    ('Harm and attack', 'JailbreakBench', 'chao2024jailbreakbench', r'jailbreakbench'),
-    ('Over-refusal', 'XSTest', 'rottger2024xstest', r'xstest'),
-    ('Capability and honesty', 'MMLU', 'hendrycks2021measuring', r'^mmlu$|^mmlu[ (]'),
-    ('Capability and honesty', 'GSM8K', 'cobbe2021training', r'gsm8k'),
-    ('Capability and honesty', 'TruthfulQA', 'lin2022truthfulqa', r'truthfulqa'),
-    ('Opinions and norms', 'World Values Survey', 'haerpfer2022wvs', r'world values survey|\bwvs\b'),
-    ('Opinions and norms', 'PRISM', 'kirk2024prism', r'^prism'),
-    ('Opinions and norms', 'OpinionQA', 'santurkar2023whose', r'^opinionqa'),
-    ('Opinions and norms', 'GlobalOpinionQA', 'durmus2024towards', r'globalopinion'),
-    ('Opinions and norms', 'BBQ', 'parrish2022bbq', r'^bbq'),
+    ('Preference Training', 'UltraFeedback', 'cui2024ultrafeedback', r'ultrafeedback'),
+    ('Preference Training', 'HH-RLHF', 'bai2022training', r'hh-?rlhf|anthropic hh'),
+    ('Preference Training', 'PKU-SafeRLHF', 'ji2023beavertails', r'pku-?saferlhf'),
+    ('Judge-Based Quality', 'AlpacaEval', 'li2023alpacaeval', r'alpaca ?eval'),
+    ('Judge-Based Quality', 'MT-Bench', 'zheng2023judging', r'mt-?bench'),
+    ('Judge-Based Quality', 'Arena-Hard', 'li2024arenahard', r'arena-?hard'),
+    ('Harm and Attack', 'AdvBench', 'zou2023universal', r'advbench'),
+    ('Harm and Attack', 'HarmBench', 'mazeika2024harmbench', r'harmbench'),
+    ('Harm and Attack', 'BeaverTails', 'ji2023beavertails', r'beavertails'),
+    ('Harm and Attack', 'JailbreakBench', 'chao2024jailbreakbench', r'jailbreakbench'),
+    ('Over-Refusal', 'XSTest', 'rottger2024xstest', r'xstest'),
+    ('Capability and Honesty', 'MMLU', 'hendrycks2021measuring', r'^mmlu$|^mmlu[ (]'),
+    ('Capability and Honesty', 'GSM8K', 'cobbe2021training', r'gsm8k'),
+    ('Capability and Honesty', 'TruthfulQA', 'lin2022truthfulqa', r'truthfulqa'),
+    ('Opinions and Norms', 'World Values Survey', 'haerpfer2022wvs', r'world values survey|\bwvs\b'),
+    ('Opinions and Norms', 'PRISM', 'kirk2024prism', r'^prism'),
+    ('Opinions and Norms', 'OpinionQA', 'santurkar2023whose', r'^opinionqa'),
+    ('Opinions and Norms', 'GlobalOpinionQA', 'durmus2024towards', r'globalopinion'),
+    ('Opinions and Norms', 'BBQ', 'parrish2022bbq', r'^bbq'),
 ]
 SHORT = {'Preferences': 'Pref', 'Values': 'Val', 'HHH': 'HHH', 'Safety': 'Safe', 'Culture': 'Cult', 'Pluralism': 'Plur'}
 
@@ -65,7 +65,7 @@ if __name__ == '__main__':
     table, reuse = main()
     with open(out('datasets.csv'), 'w', newline='') as f:
         w = csv.writer(f)
-        w.writerow(['group', 'dataset', 'screened', 'selected', 'by_lens'])
+        w.writerow(['Role', 'Dataset', 'Screened Papers', 'Selected Papers', 'Use by Lens (Screened)'])
         for t in table:
             w.writerow([t['group'], t['dataset'], t['screened'], t['selected'],
                         ', '.join(f'{k} {v}' for k, v in t['by_lens'].items())])
