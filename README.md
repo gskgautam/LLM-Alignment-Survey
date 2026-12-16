@@ -1,6 +1,6 @@
 # What Does It Mean for a Large Language Model to Be Aligned? A Systematic Review of 2025–2026 NLP Research
 
-Data and code for the systematic review. Every count, rate, test and table in the paper is rebuilt from the files in `data/` by the scripts in `survey/`, and the tests check the results against the numbers printed in the paper.
+Data and code for the systematic review. The coded counts, rates, tests and tables in the paper are rebuilt from the files in `data/` by the scripts in `survey/`, and the tests check them against the numbers printed in the paper. A few descriptive counts are read directly from the released tables (see Section 6).
 
 ## Repository Map
 
@@ -21,7 +21,7 @@ survey/                    # All Code (Run as `python -m survey.<module>`), Stan
 ├── human_check.py         # Agreement of a Human Coder With the Shipped Codes (Templates in `data/human_check/`)
 └── reproduce.py           # Runs Every Step Above in Order
 card/                      # Fillable Alignment Claim Card and the Worked COMPASS Example
-tests/                     # Statistics Helpers and Every Number Quoted in the Paper
+tests/                     # Statistics Helpers and the Coded Numbers Quoted in the Paper
 data/
 ├── search/                # ACL Anthology 2025–2026 Snapshot (17 Nov 2026), Title, Abstract and URL
 ├── screening/             # Search Log, Venues, All 457 Records With Stage 1–3 Decisions and Reasons
@@ -72,11 +72,11 @@ This takes a few seconds and writes every file listed below to `results/`.
 | Lens Axes (Table 1), RQ1 Profile (Table 7), Findings 1–5, Lens Tables 8–13, Evaluator and Setting Rates (§4, §6), Rates Behind the Challenges (Table 16) | `python -m survey.analysis` | `ft_results.json` |
 | Quality Items Q1–Q7, 43 Selected Papers (§3.2) | `python -m survey.quality` | `qa_scores.csv` |
 | Count Macros Used in the Text | `python -m survey.numbers` | `numbers.tex` |
-| Coding Agreement (Table 5), Selection κ = 0.59 (§3.3, §8) | `python -m survey.agreement` | `agreement.json` |
+| Coding Agreement (Table 5), Selection κ = 0.59 (§3.2, §8) | `python -m survey.agreement` | `agreement.json` |
 | Recall 7 of 46 (15%), Missed and ICLR Comparison (Table 6), Recall-Weighted Rates (§3.4, §8) | `python -m survey.recall` | `recall.json` |
 | Most Used Datasets (Table 15), 862 Distinct Names, 715 After Merging Variants (§6.4) | `python -m survey.datasets` | `datasets.csv`, `datasets.json` |
 | Supplementary Table of All 261 Screened Papers, Technique-Group Landscape (§5), Tolerance (§4.2), Mechanistic Evidence (Table 17), Lessons at Threshold 5 (§3.2) | `python -m survey.supplement` | `screened_papers.csv`, `landscape.json` |
-| Finding 3 Sensitivity, Author Overlap, Findings 1–5 Without Our 9 Papers (§3.2, §4.4, §8) | `python -m survey.sensitivity` | `sensitivity.json` |
+| Finding 3 Sensitivity, Author Overlap, Findings 1–5 Without Our Nine Papers (§3.2, §4.4, §8) | `python -m survey.sensitivity` | `sensitivity.json` |
 
 Figures 1, 2 and 5 are conceptual and need no data. Figure 4 (panel a) and Figure 6 count the `year`, `lens`, `technique_group` and `selected` columns of `data/screened_papers.csv`, and Figure 4 (panel b) also uses the `Lens(es)` column of `data/screening/records.csv`, which lists the primary lens first.
 
@@ -110,7 +110,7 @@ python -m survey.search openalex
 | `coding/papers.csv` | Paper ID, BibTeX Key, Short Name and Key Idea |
 | `coding/technique_groups.csv` | Technique Group of Every Screened Paper and Whether It States a Numeric Tolerance (TOL) |
 | `coding/mechanistic_codes.csv` | Method, Use and Location of the 62 Papers With Mechanistic Evidence |
-| `coding/lessons_threshold5.csv` | Whether Each of the 84 Papers Scoring 5 Supports, Contradicts or Does Not Address Each Cross-Lens Lesson |
+| `coding/lessons_threshold5.csv` | Whether Each of the 84 Papers Scoring 5 Supports (S), Contradicts (C) or Does Not Address (N) Each of the Four Cross-Lens Lessons of Section 5 (Compression, Scale, Surface Form, Evaluator), With the Evidence for Each Code |
 | `coding/number_check.csv` | Independent Check of the 278 Numbers and Facts Section 5 Attributes to 54 Papers, Against Their Anthology PDFs, With the Correction Made for Each (Section 3.3) |
 | `coding/author_overlap_ids.txt` | Papers Co-Authored by Authors of the Review (Flagged With † in the Paper) |
 | `recall/gold_set.json` | 90 Papers Sampled With Seed 20261215 From the 1,692-Paper Frame, With Relevance and Query Outcome |
