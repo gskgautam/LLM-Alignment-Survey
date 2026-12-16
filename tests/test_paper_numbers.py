@@ -87,6 +87,7 @@ def test_supplement():
     assert m['method'] == {'DIRECTION': 17, 'LOCATE': 16, 'REPSIM': 14, 'PROBE': 6, 'SAE': 5, 'OTHER': 4}
     t5 = land['threshold5_lessons']
     assert t5['papers'] == 84 and t5['evaluator'] == {'S': 14, 'C': 9, 'N': 61}
+    assert (t5['compression'], t5['scale'], t5['surface_form']) == ({'N': 72, 'S': 12}, {'S': 36, 'C': 3, 'N': 45}, {'S': 23, 'C': 2, 'N': 59})
     assert land['groups']['Preferences']['Preference-Optimization Objectives (DPO Variants)'] == {'screened': 19, 'selected': 0}
     import csv
     from survey.common import data
