@@ -7,7 +7,7 @@ Data and code for the systematic review. The coded counts, rates, tests and tabl
 ```
 survey/                    # All Code (Run as `python -m survey.<module>`), Standard Library Only
 ├── common.py              # Paths, Lens Names, Readers, Statistics (Wilson, Fisher, Cramér's V, Cohen's Kappa)
-├── corpus.py              # Loads the 261 Coded Papers; "Other Half", Claim Card Items, Quality Items Q1–Q7
+├── corpus.py              # Loads the 261 Coded Papers; "Other Half", Claim Checklist Items, Quality Items Q1–Q7
 ├── search.py              # Title Query Over the ACL Anthology (457 Records) and the 1,692-Paper Gold-Set Frame
 ├── screening.py           # PRISMA Flow and Stage 3 Screener Agreement
 ├── analysis.py            # Findings of Sections 4 and 6 (RQ1, RQ3)
@@ -20,7 +20,7 @@ survey/                    # All Code (Run as `python -m survey.<module>`), Stan
 ├── supplement.py          # All 261 Screened Papers by Lens and Technique Group, Tolerance, Mechanistic Evidence
 ├── human_check.py         # Agreement of a Human Coder With the Shipped Codes (Templates in `data/human_check/`)
 └── reproduce.py           # Runs Every Step Above in Order
-card/                      # Fillable Alignment Claim Card and the Worked COMPASS Example
+checklist/                 # Fillable Alignment Claim Checklist and the Worked COMPASS Example
 tests/                     # Statistics Helpers and the Coded Numbers Quoted in the Paper
 data/
 ├── search/                # ACL Anthology 2025–2026 Snapshot (17 Nov 2026), Title, Abstract and URL
@@ -132,9 +132,9 @@ python -m survey.human_check fulltext data/human_check/fulltext_rescoring_templa
 python -m survey.human_check abstract data/human_check/abstract_check_template.csv
 ```
 
-## 7. The Alignment Claim Card
+## 7. The Alignment Claim Checklist
 
-`card/alignment_claim_card.csv` is a fillable version of the Card (Table 19). Fill one row per item and say where in your paper the answer is. `card/example_compass.csv` fills it for COMPASS, one of the 5 screened papers that meet all seven items.
+`checklist/alignment_claim_checklist.csv` is a fillable version of the Checklist (Table 19). Fill one row per item and say where in your paper the answer is. `checklist/example_compass.csv` fills it for COMPASS, one of the 5 screened papers that meet all seven items.
 
 ## 8. Licence of the Data
 

@@ -61,7 +61,7 @@ def other_half(r):
 
 
 def card(r):
-    """The Alignment Claim Card items that full-text coding can check."""
+    """The Alignment Claim Checklist items that full-text coding can check."""
     return dict(definition=r['DEF_FT'] == 'E', elicitation=r['ELICIT'], scope=r['SCOPE'],
                 other_half=other_half(r), joint=(r['JOINT'] if r['FORM'] == 'B' else True),
                 evaluator=(r['JHA'] or r['HUMAN'] if r['JUDGE'] else True), repro=r['REPRO'])

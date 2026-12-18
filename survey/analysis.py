@@ -92,7 +92,7 @@ def report(rows, tag):
     out['joint_hhh'] = pct(sum(r['JOINT'] for r in hhh), len(hhh))
     # Finding 4: shift testing by lens
     out['shift_by_lens'] = {l: dict(C.Counter(s for r in rows if r['lens'] == l for s in r['SHIFT'])) for l in LENSES}
-    # Finding 5 and claim card
+    # Finding 5 and claim checklist
     items = ['definition', 'elicitation', 'scope', 'other_half', 'joint', 'evaluator', 'repro']
     out['card_item_rates'] = {it: pct(sum(card(r)[it] for r in rows), n) for it in items}
     out['card_score_dist'] = dict(sorted(C.Counter(sum(card(r).values()) for r in rows).items()))
