@@ -1,6 +1,6 @@
-# What Does It Mean for a Large Language Model to Be Aligned? A Systematic Review of 2025–2026 NLP Research
+# LLM Alignment in 2025-2026: A Systematic Survey of Preferences, Values, Safety, Culture, Pluralism and Helpful, Harmless and Honest Behavior
 
-Data and code for the systematic review. The coded counts, rates, tests and tables in the paper are rebuilt from the files in `data/` by the scripts in `survey/`, and the tests check them against the numbers printed in the paper. A few descriptive counts are read directly from the released tables (see Section 6).
+Data and code for the systematic survey. The coded counts, rates, tests and tables in the paper are rebuilt from the files in `data/` by the scripts in `survey/`, and the tests check them against the numbers printed in the paper. A few descriptive counts are read directly from the released tables (see Section 6).
 
 ## Repository Map
 
@@ -18,7 +18,7 @@ survey/                    # All Code (Run as `python -m survey.<module>`), Stan
 ├── datasets.py            # Most Used Datasets and Dataset-Name Reuse
 ├── sensitivity.py         # Finding 3 Sensitivity, Author Overlap, Findings Without Own Papers, Selection
 ├── supplement.py          # All 261 Screened Papers by Lens and Technique Group, Tolerance, Mechanistic Evidence
-├── human_check.py         # Agreement of a Human Coder With the Shipped Codes (Templates in `data/human_check/`)
+├── human_check.py         # Agreement of a Human With the Shipped Codes (Templates in `data/human_check/`)
 └── reproduce.py           # Runs Every Step Above in Order
 checklist/                 # Fillable Alignment Claim Checklist and the Worked COMPASS Example
 tests/                     # Statistics Helpers and the Coded Numbers Quoted in the Paper
@@ -76,7 +76,7 @@ This takes a few seconds and writes every file listed below to `results/`.
 | Recall 7 of 46 (15%), Missed and ICLR Comparison (Table 7), Recall-Weighted Rates (§3.4, §8) | `python -m survey.recall` | `recall.json` |
 | Most Used Datasets (Table 16), 862 Distinct Names, 715 After Merging Variants (§6.4) | `python -m survey.datasets` | `datasets.csv`, `datasets.json` |
 | Supplementary Table of All 261 Screened Papers, Technique-Group Landscape (§5), Tolerance (§4.2), Mechanistic Evidence (Table 18), Lessons at Threshold 5 (§3.2) | `python -m survey.supplement` | `screened_papers.csv`, `landscape.json` |
-| Finding 3 Sensitivity, Author Overlap, Findings 1–5 Without Our Nine Papers (§3.2, §4.4, §8) | `python -m survey.sensitivity` | `sensitivity.json` |
+| Finding 3 Sensitivity (§4.4), Plus Author Overlap and Findings 1–5 Without the Authors' Own Papers (Not Reported in the Paper) | `python -m survey.sensitivity` | `sensitivity.json` |
 
 Figures 1, 2 and 5 are conceptual and need no data. Figure 4 (panel a) and Figure 6 count the `year`, `lens`, `technique_group` and `selected` columns of `data/screened_papers.csv`, and Figure 4 (panel b) also uses the `Lens(es)` column of `data/screening/records.csv`, which lists the primary lens first.
 
@@ -112,7 +112,7 @@ python -m survey.search openalex
 | `coding/mechanistic_codes.csv` | Method, Use and Location of the 62 Papers With Mechanistic Evidence |
 | `coding/lessons_threshold5.csv` | Whether Each of the 84 Papers Scoring 5 Supports (S), Contradicts (C) or Does Not Address (N) Each of the Four Cross-Lens Lessons of Section 5 (Compression, Scale, Surface Form, Evaluator, Where the Paper Calls Surface Form Wording), With the Evidence for Each Code |
 | `coding/number_check.csv` | Independent Check of the 278 Numbers and Facts Section 5 Attributes to 54 Papers, Against Their Anthology PDFs, With the Correction Made for Each (Section 3.3) |
-| `coding/author_overlap_ids.txt` | Papers Co-Authored by Authors of the Review (Flagged With † in the Paper) |
+| `coding/author_overlap_ids.txt` | Papers Co-Authored by Authors of the Survey (Not Flagged in the Paper) |
 | `recall/gold_set.json` | 90 Papers Sampled With Seed 20261215 From the 1,692-Paper Frame, With Relevance and Query Outcome |
 | `recall/missed_codes.csv`, `recall/iclr_codes.csv` | Codes of the Missed Relevant Papers and of the ICLR 2025–2026 Sample |
 | `human_check/` | Blank Templates for an Independent Human Re-Check (Section 3.3) |
@@ -123,7 +123,7 @@ Lens `Reasoning` in the screening sheet was renamed Factuality and later removed
 
 Everything used to compute the paper's numbers is released: the search snapshot, every screening decision and reason, every abstract and full-text code, the second LLM coding pass, the quality scores, the recall gold set and the scripts. The tests check the coded statistics quoted in the paper against them. A few descriptive counts (for example venue and model-family counts) are read directly from the released tables.
 
-The only exception is the human checking records. Screening and coding were drafted with LLM assistance and verified by human screeners, as described in Section 3. Every LLM step (screening, abstract and full-text coding, the second coding pass, the recall relevance labels and the number check) used Claude Opus 5.5 in November 2026. The human screener overrode 3 of the 428 LLM-drafted screening decisions, and the released screening sheet holds the final, verified decision for every paper. Two authors independently re-scored Q1–Q7 for the 43 selected papers and 30 random papers scoring 5 (κ = 0.71) and resolved disagreements by discussion. We report these results in the paper but do not release the individual screener and coder records, because they are personal judgments made by named members of the author team, kept as working notes rather than as a curated dataset. They are available from the authors on request. The paper reports only summary figures from them: the override count of 3, the re-scoring κ of 0.71, 28 of 28 matching item scores for our own papers, 3 of 90 disagreements on the recall gold set, 57 of 60 matching blind re-screens, the human form and failure-type κ of 0.84 and 0.79, and over-refusal found in 9 of 48 papers.
+The only exception is the human checking records. Screening and coding were drafted with LLM assistance and verified by human screeners, as described in Section 3. Every LLM step (screening, abstract and full-text coding, the second coding pass, the recall relevance labels and the number check) used Claude Opus 5.5 in November 2026. The human screener overrode 3 of the 428 LLM-drafted screening decisions, and the released screening sheet holds the final, verified decision for every paper. Two humans independently re-scored Q1–Q7 for the 43 selected papers and 30 random papers scoring 5 (κ = 0.71) and resolved disagreements by discussion. We report these results in the paper but do not release the individual screener and coder records, because they are personal judgments made by named volunteers from the authors' lab, none of whom is an author of the survey, kept as working notes rather than as a curated dataset. They are available from the authors on request. The paper reports only summary figures from them: the override count of 3, the re-scoring κ of 0.71, 3 of 90 disagreements on the recall gold set, 57 of 60 matching blind re-screens, the human form and failure-type κ of 0.84 and 0.79, and over-refusal found in 9 of 48 papers.
 
 The workbooks in `data/human_check/` are blank templates. Anyone can use them to re-score the papers independently and measure their own agreement with the released codes:
 

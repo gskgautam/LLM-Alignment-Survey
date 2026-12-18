@@ -3,7 +3,7 @@
 data/human_check/ holds two blank workbooks:
   abstract_check_template.csv     30 random papers, abstract-level DEF, FORM, STD, EVID, FAIL
   fulltext_rescoring_template.csv 56 papers, every full-text variable ('|'-separated)
-A human coder fills the empty code columns without looking at data/coding/. Then:
+A human fills the empty code columns without looking at data/coding/. Then:
 
   python -m survey.human_check abstract FILLED.csv
   python -m survey.human_check fulltext FILLED.csv
