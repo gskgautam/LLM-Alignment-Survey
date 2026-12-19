@@ -1,4 +1,5 @@
 # LLM Alignment in 2025-2026: A Systematic Survey
+Understanding Large Language Model Alignment: A Systematic Survey of Perspectives, Methods, and Evaluation
 
 Data and code for the systematic survey. The coded counts, rates, tests and tables in the paper are rebuilt from the files in `data/` by the scripts in `survey/`, and the tests check them against the numbers printed in the paper. A few descriptive counts are read directly from the released tables (see Section 6).
 
